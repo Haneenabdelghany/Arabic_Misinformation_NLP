@@ -1,0 +1,143 @@
+{
+    "random_seed": 42,
+    "partition_method": "CONSTRAINED_CONNECTED_GROUP_OPTIMIZATION",
+    "optimization_status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "missing_value_grouping_prevented": true,
+    "target_split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "label_mappings": {
+        "claim_credibility": {
+            "SUPPORTED": 0,
+            "REFUTED": 1
+        },
+        "document_relevance": {
+            "UNRELATED": 0,
+            "RELEVANT": 1
+        },
+        "document_verification": {
+            "SUPPORTED": 0,
+            "REFUTED": 1,
+            "INSUFFICIENT_EVIDENCE": 2
+        },
+        "project_global_labels": {
+            "SUPPORTED": 0,
+            "REFUTED": 1,
+            "MISLEADING_CONTEXT": 2,
+            "INSUFFICIENT_EVIDENCE": 3
+        }
+    },
+    "class_weights": {
+        "claim_credibility": {
+            "1": 0.5289106866288075,
+            "0": 9.147321428571429
+        },
+        "document_relevance": {
+            "0": 0.9128175519630485,
+            "1": 1.1055944055944056
+        },
+        "document_verification": {
+            "2": 0.552732871439569,
+            "0": 1.2798573975044563,
+            "1": 2.442176870748299
+        }
+    },
+    "split_summary": [
+        {
+            "Collection": "claim_credibility",
+            "Split": "train",
+            "Records": 2049,
+            "Percentage": 70.0
+        },
+        {
+            "Collection": "claim_credibility",
+            "Split": "validation",
+            "Records": 439,
+            "Percentage": 15.0
+        },
+        {
+            "Collection": "claim_credibility",
+            "Split": "test",
+            "Records": 439,
+            "Percentage": 15.0
+        },
+        {
+            "Collection": "document_relevance",
+            "Split": "train",
+            "Records": 1581,
+            "Percentage": 70.02
+        },
+        {
+            "Collection": "document_relevance",
+            "Split": "validation",
+            "Records": 339,
+            "Percentage": 15.01
+        },
+        {
+            "Collection": "document_relevance",
+            "Split": "test",
+            "Records": 338,
+            "Percentage": 14.97
+        },
+        {
+            "Collection": "document_verification",
+            "Split": "train",
+            "Records": 1436,
+            "Percentage": 70.01
+        },
+        {
+            "Collection": "document_verification",
+            "Split": "validation",
+            "Records": 308,
+            "Percentage": 15.02
+        },
+        {
+            "Collection": "document_verification",
+            "Split": "test",
+            "Records": 307,
+            "Percentage": 14.97
+        }
+    ],
+    "leakage_summary": [
+        {
+            "First Split": "train",
+            "Second Split": "validation",
+            "Shared Claims": 0,
+            "Shared Documents": 0,
+            "Shared Groups": 0,
+            "Shared Texts Across Roles": 0
+        },
+        {
+            "First Split": "train",
+            "Second Split": "test",
+            "Shared Claims": 0,
+            "Shared Documents": 0,
+            "Shared Groups": 0,
+            "Shared Texts Across Roles": 0
+        },
+        {
+            "First Split": "validation",
+            "Second Split": "test",
+            "Shared Claims": 0,
+            "Shared Documents": 0,
+            "Shared Groups": 0,
+            "Shared Texts Across Roles": 0
+        }
+    ],
+    "supervision_quality": {
+        "claim_credibility": "Inherited credibility labels",
+        "document_relevance": "Inherited relevance labels",
+        "document_verification": "Weak stance-based labels"
+    },
+    "limitations": [
+        "No independently approved four-class dataset.",
+        "Contextual annotation proposals remain separate.",
+        "Document verification contains three classes.",
+        "Semantic near-duplicate detection is not performed.",
+        "Normalized overlap checks do not eliminate all leakage risks.",
+        "Actual split proportions depend on group constraints.",
+        "Class presence does not guarantee sufficient evaluation samples."
+    ]
+}
