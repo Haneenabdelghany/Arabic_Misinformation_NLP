@@ -1,0 +1,36 @@
+# Local Python environments and generated caches
+.venv*/
+venv/
+.python312-runtime/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Local review submissions, drafts, and internal-only audit material
+data/annotations/haneen_human_review.jsonl
+data/annotations/haneen_human_review_audit.jsonl
+data/annotations/haneen_review_progress.json
+reports/human_review_internal_mapping.json
+reports/human_review_package_audit.md
+
+# Original artifacts containing a withheld private invitation. Keep the
+# original files unchanged and transfer them only through an approved channel.
+data/annotations/haneen_review_sampling_manifest_v2.json
+data/annotations/haneen_review_sampling_manifest_v3.json
+data/annotations/haneen_review_sampling_manifest_v4.json
+data/processed/arafacts_encoding_repaired.csv
+data/processed/canonical_record_index.jsonl
+data/processed/claim_credibility_source_records.jsonl
+data/processed/standardized_candidates.jsonl
+data/raw/arafacts_original.csv
+data/recovered/arafacts_2022/arafacts_encoding_repaired.csv
+data/recovered/arafacts_2022/arafacts_original.csv
+data/recovered/arafacts_2022/train-00000-of-00001-09119bcab074e0b9.parquet

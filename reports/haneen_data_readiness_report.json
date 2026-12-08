@@ -1,0 +1,387 @@
+{
+  "overall_data_handoff": "READY WITH LIMITATIONS",
+  "fully_ready_for_final_model_evaluation": false,
+  "tasks": {
+    "Traditional NLP baselines": {
+      "status": "READY WITH LIMITATIONS",
+      "reason": "Existing AraStance pair splits and checksummed exports are available; factual labels remain weak and no independent ground-truth test set exists."
+    },
+    "Three-class claim-evidence verification": {
+      "status": "READY WITH LIMITATIONS",
+      "reason": "2,051 supplied-document pairs cover all three weak classes in each existing split; source stance mappings are not factual ground truth."
+    },
+    "AraBERT/MARBERT fine-tuning": {
+      "status": "READY WITH LIMITATIONS",
+      "reason": "Pair text and weak labels are available; tokenizer/truncation validation and an independently reviewed evaluation set remain required."
+    },
+    "Claim-only versus claim-evidence experiments": {
+      "status": "NOT READY",
+      "reason": "The three claim-credibility project split exports are missing and AraFacts split assignments are unknown; matched task comparisons cannot be established."
+    },
+    "Context Analysis Layer evaluation": {
+      "status": "NOT READY",
+      "reason": "Original claim-presentation context and independently reviewed context ground truth are unavailable; proposals are not labels."
+    }
+  },
+  "integrity": {
+    "available_export_validation": "PASS",
+    "available_split_leakage": "PASS",
+    "AraStance_source_linkage": "PASS",
+    "AraFacts_source_and_repair_hashes": "PASS",
+    "missing_claim_credibility_splits": "FAIL"
+  },
+  "human_review": {
+    "sampled": 300,
+    "reviewed_records": 0,
+    "review_count": 0,
+    "reviewer_count": 0,
+    "quality_report_status": "INSUFFICIENT_REVIEWS",
+    "second_reviewer_available": false,
+    "independent_final_evaluation": false
+  },
+  "duplicate_analysis": {
+    "arastance_original_claims": {
+      "duplicate_groups": 466,
+      "extra_rows": 3595
+    },
+    "arastance_original_documents": {
+      "duplicate_groups": 1641,
+      "extra_rows": 1765
+    },
+    "arastance_exact_claim_document_pairs": {
+      "duplicate_groups": 1672,
+      "extra_rows": 1711
+    },
+    "arastance_source_record_ids": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    },
+    "arafacts_original_claims": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    },
+    "arafacts_factcheck_source_instances": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    },
+    "cross_dataset_normalized_claim_overlap": 0,
+    "arastance_source_id_values_reused_across_splits": 646,
+    "arastance_source_rows_not_in_project_exports": 1805,
+    "arastance_sample_exact_claim_document_pairs": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    }
+  },
+  "source_recovery": {
+    "rows": 6222,
+    "corrections": 25947,
+    "raw_sha256": "5623e8e4cdbbb187823c0ed73c3d1ee723369df70e332f8b04e58adcea2b783f",
+    "repaired_sha256": "f078140e0038671675e31815c6720dee5036b93dd31e729522167dc3fd019a24"
+  },
+  "next_phase_contract": "The future NLP_Modeling_and_Evaluation.ipynb may consume only the checksummed processed split exports with their separate task/provenance fields; AraFacts records have unknown splits and no inferred project factual labels.",
+  "exports": {
+    "data/processed/splits/document_relevance_train.jsonl": {
+      "rows": 1581,
+      "sha256": "a35ff4ac3ee19afbef131d8a159e8d372085792f8304c7583c12f9c000622ed1",
+      "schema": [
+        "claim",
+        "dataset",
+        "document",
+        "evidence_availability",
+        "group_id",
+        "label",
+        "label_id",
+        "label_provenance",
+        "label_quality",
+        "model_ready_claim",
+        "model_ready_document",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_document",
+        "project_split",
+        "record_id",
+        "source_file",
+        "source_original_split",
+        "source_record_id",
+        "source_stance",
+        "split",
+        "task",
+        "weak_factual_label"
+      ],
+      "source_split_file": "data/splits/document_relevance_train.jsonl",
+      "split_assignment_changed": false
+    },
+    "data/processed/splits/document_relevance_validation.jsonl": {
+      "rows": 339,
+      "sha256": "09ff601ccf0067e10c5ab6e77dd3d74f49cef5e3ddff25a448e2c9fe9cb8c099",
+      "schema": [
+        "claim",
+        "dataset",
+        "document",
+        "evidence_availability",
+        "group_id",
+        "label",
+        "label_id",
+        "label_provenance",
+        "label_quality",
+        "model_ready_claim",
+        "model_ready_document",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_document",
+        "project_split",
+        "record_id",
+        "source_file",
+        "source_original_split",
+        "source_record_id",
+        "source_stance",
+        "split",
+        "task",
+        "weak_factual_label"
+      ],
+      "source_split_file": "data/splits/document_relevance_validation.jsonl",
+      "split_assignment_changed": false
+    },
+    "data/processed/splits/document_relevance_test.jsonl": {
+      "rows": 338,
+      "sha256": "005a8f192030f6683dd2b99dc6d29616f371ca279499422e602b3e47039515e4",
+      "schema": [
+        "claim",
+        "dataset",
+        "document",
+        "evidence_availability",
+        "group_id",
+        "label",
+        "label_id",
+        "label_provenance",
+        "label_quality",
+        "model_ready_claim",
+        "model_ready_document",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_document",
+        "project_split",
+        "record_id",
+        "source_file",
+        "source_original_split",
+        "source_record_id",
+        "source_stance",
+        "split",
+        "task",
+        "weak_factual_label"
+      ],
+      "source_split_file": "data/splits/document_relevance_test.jsonl",
+      "split_assignment_changed": false
+    },
+    "data/processed/splits/document_verification_train.jsonl": {
+      "rows": 1436,
+      "sha256": "9ef363580229154787d4244f751a445fc78aee584a0c83a30419e404445f3c04",
+      "schema": [
+        "claim",
+        "dataset",
+        "document",
+        "evidence_availability",
+        "evidence_scope",
+        "global_label_id",
+        "group_id",
+        "label",
+        "label_id",
+        "label_provenance",
+        "label_quality",
+        "model_ready_claim",
+        "model_ready_document",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_document",
+        "project_split",
+        "record_id",
+        "source_file",
+        "source_original_split",
+        "source_record_id",
+        "source_stance",
+        "split",
+        "task",
+        "weak_factual_label"
+      ],
+      "source_split_file": "data/splits/document_verification_train.jsonl",
+      "split_assignment_changed": false
+    },
+    "data/processed/splits/document_verification_validation.jsonl": {
+      "rows": 308,
+      "sha256": "ca5ab899f231a6ff7666b59ca8c4b33ff100f79694bf0c516595820b56e6a629",
+      "schema": [
+        "claim",
+        "dataset",
+        "document",
+        "evidence_availability",
+        "evidence_scope",
+        "global_label_id",
+        "group_id",
+        "label",
+        "label_id",
+        "label_provenance",
+        "label_quality",
+        "model_ready_claim",
+        "model_ready_document",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_document",
+        "project_split",
+        "record_id",
+        "source_file",
+        "source_original_split",
+        "source_record_id",
+        "source_stance",
+        "split",
+        "task",
+        "weak_factual_label"
+      ],
+      "source_split_file": "data/splits/document_verification_validation.jsonl",
+      "split_assignment_changed": false
+    },
+    "data/processed/splits/document_verification_test.jsonl": {
+      "rows": 307,
+      "sha256": "2fa659a0004a6f4ff0e859a2fb15707c85d11d2ac3e23dd961dacce3242d1347",
+      "schema": [
+        "claim",
+        "dataset",
+        "document",
+        "evidence_availability",
+        "evidence_scope",
+        "global_label_id",
+        "group_id",
+        "label",
+        "label_id",
+        "label_provenance",
+        "label_quality",
+        "model_ready_claim",
+        "model_ready_document",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_document",
+        "project_split",
+        "record_id",
+        "source_file",
+        "source_original_split",
+        "source_record_id",
+        "source_stance",
+        "split",
+        "task",
+        "weak_factual_label"
+      ],
+      "source_split_file": "data/splits/document_verification_test.jsonl",
+      "split_assignment_changed": false
+    },
+    "data/processed/canonical_record_index.jsonl": {
+      "rows": 10285,
+      "sha256": "b765f4357405a79ecce1292c28ae6d911697e9e87d9c69512aea32370b699ac0",
+      "schema": [
+        "canonical_record_id",
+        "dataset",
+        "document_relevance_label",
+        "evidence_availability",
+        "group_id",
+        "label_provenance",
+        "normalized_claim",
+        "normalized_document",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_document",
+        "original_stance",
+        "pair_fingerprint",
+        "project_record_id",
+        "project_split",
+        "provenance_status",
+        "source_csv_row",
+        "source_file",
+        "source_record_id",
+        "source_split",
+        "weak_factual_label"
+      ]
+    },
+    "data/processed/claim_credibility_source_records.jsonl": {
+      "rows": 6222,
+      "sha256": "911a2f32b8431db1eeaa6dec530d3ad0f9ba1f77be7e6e1796f527dfe13855d1",
+      "schema": [
+        "canonical_record_id",
+        "claim_urls",
+        "context_integrity_label",
+        "dataset",
+        "date",
+        "encoding_repaired_fields",
+        "evidence_availability",
+        "evidence_urls",
+        "fact_check_description",
+        "fact_checker",
+        "factual_verification_label",
+        "group_id",
+        "label_provenance",
+        "normalized_claim",
+        "normalized_source_label",
+        "original_claim",
+        "original_claim_presentation_available",
+        "original_label",
+        "project_record_id",
+        "project_split",
+        "provenance_status",
+        "raw_original_label",
+        "repaired_claim",
+        "source_csv_row",
+        "source_file",
+        "source_record_id",
+        "source_split",
+        "source_url"
+      ]
+    },
+    "data/annotations/haneen_review_sampling_manifest_v4.json": {
+      "rows": 300,
+      "sha256": "97227d3f9c706b9198c17b4ab9712901e2ef9a8e28b8661b580e9a9968f88103",
+      "schema": [
+        "eligible_count",
+        "eligible_splits",
+        "input_sha256",
+        "limitations",
+        "method",
+        "representative",
+        "seed",
+        "selected_count",
+        "selected_records",
+        "strata",
+        "supersedes_for_new_reviews",
+        "target",
+        "version"
+      ]
+    },
+    "data/annotations/haneen_human_review.jsonl": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "schema": []
+    },
+    "data/annotations/haneen_review_progress.json": {
+      "rows": 0,
+      "sha256": "0d6628489b90deb09e430a146724ce8ecb38d106b339e8d603e207e4384a1e56",
+      "schema": [
+        "drafts",
+        "version"
+      ]
+    },
+    "data/processed/metadata/modeling_handoff_manifest.json": {
+      "rows": null,
+      "sha256": "86f4ccd9f7c745ae214b31886e05de2c69dd24297b7a86510db57611a28a1037",
+      "schema": [
+        "duplicate_analysis",
+        "exports",
+        "human_review",
+        "known_limitations",
+        "label_definitions",
+        "notebook",
+        "source_artifacts_sha256",
+        "source_revisions",
+        "source_split_files_sha256",
+        "source_stance_distribution",
+        "split_contract",
+        "supporting_artifacts"
+      ]
+    }
+  }
+}

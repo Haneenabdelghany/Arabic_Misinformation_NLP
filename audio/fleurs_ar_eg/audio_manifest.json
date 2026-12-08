@@ -1,0 +1,170 @@
+{
+    "dataset": "google/fleurs",
+    "configuration": "ar_eg",
+    "split": "test",
+    "revision": "6989e5bd2dc37546a93ae5d857bc04325e6a3738",
+    "source_url": "https://huggingface.co/datasets/google/fleurs/resolve/6989e5bd2dc37546a93ae5d857bc04325e6a3738/ar_eg/test-00000-of-00001.parquet",
+    "sampling_method": "First 20 valid records in dataset order",
+    "records": [
+        {
+            "sample_id": "sample_01",
+            "dataset_record_id": "1993",
+            "source_index": 0,
+            "audio_file": "sample_01.wav",
+            "reference": "تشكلت في المحيط الأطلسي اليوم عاشر عاصفة مُسماة لموسم الأعاصير الأطلسية، العاصفة شبه الاستوائية جيري.",
+            "sha256": "40d979a6239fc08951f387c671fb5fc46fffdc5df823ed1dbdb809bc75e26620"
+        },
+        {
+            "sample_id": "sample_02",
+            "dataset_record_id": "1730",
+            "source_index": 1,
+            "audio_file": "sample_02.wav",
+            "reference": "تغادر الحافلات المحطة الداخلية بين المناطق (عبر النهر) في خلال اليوم على الرغم من أن معظمها وخاصة المتجهة منها إلى الشرق وجاكار/بومثانج تغادر بين 06:30 و 07:30.",
+            "sha256": "318e95704f15e5050d5f3703172415c5e9d7f83495c3589590e8c4ca8b2628f6"
+        },
+        {
+            "sample_id": "sample_03",
+            "dataset_record_id": "1995",
+            "source_index": 2,
+            "audio_file": "sample_03.wav",
+            "reference": "يتمُّ دعْم التعلُّم التفاعليّ في البرنامج داخليًا ويهدف إلى طرح الأسئلة والتحفيز وشرح الإجراءاتِ التي قد يكون من الصعب على الطالب التعامل معها بمفرده.",
+            "sha256": "cca59df14be2fc8fd0f064dd7ad524878db5e976b03634db7833f0268e18a058"
+        },
+        {
+            "sample_id": "sample_04",
+            "dataset_record_id": "1942",
+            "source_index": 3,
+            "audio_file": "sample_04.wav",
+            "reference": "نصنع بيوتنا وملابسنا من النباتات . معظم الطعام الذي نتناوله من النباتات كذلك. بدون النباتات، لا يمكن للحيوانات البقاء.",
+            "sha256": "4290bcfb2743b45c4979244cb2c960b3c64c90ce6c1a443d76ca41d24de9a77b"
+        },
+        {
+            "sample_id": "sample_05",
+            "dataset_record_id": "1740",
+            "source_index": 4,
+            "audio_file": "sample_05.wav",
+            "reference": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال.",
+            "sha256": "efe924f7d50f237bf376a7d4a37113dfd993443c652ac81f8fb8af676365f121"
+        },
+        {
+            "sample_id": "sample_06",
+            "dataset_record_id": "1771",
+            "source_index": 5,
+            "audio_file": "sample_06.wav",
+            "reference": "تذكر أنه على الرغم من أن الموسيقى في المنصات الرئيسية قد تكون انتهت، إلا أن هناك أقسام من المهرجان قد تستمر في تشغيل الموسيقى حتى وقت متأخر من الليل.",
+            "sha256": "d39101a09481c7f037891768dc0892d7f433b9860de52ddd678fc1d6a02296e7"
+        },
+        {
+            "sample_id": "sample_07",
+            "dataset_record_id": "1976",
+            "source_index": 6,
+            "audio_file": "sample_07.wav",
+            "reference": "أدى ضاربا الكرة المتمركزين في الوسط، ساشين تيندولكار وراهول درافيد، جيدًا وأقاما شراكة أكسبت للفريق مائة نقطة.",
+            "sha256": "48eadc24269c1acbeb2385f125b74e9c6f59f5e19c3aed6e224faf3e647ed06a"
+        },
+        {
+            "sample_id": "sample_08",
+            "dataset_record_id": "1795",
+            "source_index": 7,
+            "audio_file": "sample_08.wav",
+            "reference": "ومنذ عام 1988، توجّب أن تكون صناديق الاقتراع شفافة بحيث يمكن للناخبين والمراقبين أن يتأكدوا من عدم وجود مغلفات في بداية التصويت، وأنه لا يتم إضافة مغلفات إلا مغلفات الناخبين المسجلين والمصرّح لهم حسب الأصول والمفوضين.",
+            "sha256": "206aaf4a941b7748ecb480cb56bb98e5c907c88818ae1c9ca212fc10b21e6b90"
+        },
+        {
+            "sample_id": "sample_09",
+            "dataset_record_id": "1947",
+            "source_index": 8,
+            "audio_file": "sample_09.wav",
+            "reference": "قبل وصول القوات، لم تواجه هايتي مشاكل متعلقة بالمرض منذ القرن التاسع عشر.",
+            "sha256": "0f610a5cfa0049daaaaae69ed7e9d218badbe83a85013d491313255acca890a9"
+        },
+        {
+            "sample_id": "sample_10",
+            "dataset_record_id": "1680",
+            "source_index": 9,
+            "audio_file": "sample_10.wav",
+            "reference": "بصفته رياضيّاً شاملاً، يمكن للنّمر التّسلق (وإن لم يكن ذلك بشكلٍ جيد) والسّباحة والقفز لمسافاتٍ طويلةٍ والسّحب بقوّة خمسة أضعاف قوّة الإنسان.",
+            "sha256": "1f0d1b39b89082a05f88f704710bdb8bfd72d3623920287457b411e2003d41cb"
+        },
+        {
+            "sample_id": "sample_11",
+            "dataset_record_id": "2000",
+            "source_index": 10,
+            "audio_file": "sample_11.wav",
+            "reference": "في حال كنت تعبر منطقة بحر البلطيق الشمالية في الشتاء، فيجب أن تفحص موقع الكابينة، إذ أن المرور عبر الجليد يسبب ضوضاء صاخبة للغاية للأشخاص الأكثر تضرراً.",
+            "sha256": "02e930da398ef77e87001caa322c7a351919d10d306165c55147eb8eb117c5d3"
+        },
+        {
+            "sample_id": "sample_12",
+            "dataset_record_id": "1714",
+            "source_index": 11,
+            "audio_file": "sample_12.wav",
+            "reference": "أُرسل القمر الصناعي إلى الفضاء بواسطة صاروخ. يستخدم العلماء التلسكوبات في الفضاء لأن الغلاف الجوي لكوكب الأرض يشوه بعض الضوء والرؤية.",
+            "sha256": "f803333ac8916553a993cd33e2b963ecdce76ba63dfeaecc4fc47ba022e65245"
+        },
+        {
+            "sample_id": "sample_13",
+            "dataset_record_id": "1667",
+            "source_index": 12,
+            "audio_file": "sample_13.wav",
+            "reference": "بصفة عامة، يمكن أن يظهر سلوكان عندما يبدأ المديرون في قيادة أقرانهم السابقين أحدهما هو محاولة البقاء \"مثل الآخرين\" (أو الأخريات).",
+            "sha256": "a9bb571c5d2b4797a1b481069fa668d34280abb1605d546b5febe14e9f9ee349"
+        },
+        {
+            "sample_id": "sample_14",
+            "dataset_record_id": "1778",
+            "source_index": 13,
+            "audio_file": "sample_14.wav",
+            "reference": "يتصاعد من المصنع دخاناً أبيض، وهذا ما أظهرته تقارير تلفزيونية.",
+            "sha256": "28aacbf6c32ae30aaed5671b13d81be9ea7bbef9a32244a5e754703395414361"
+        },
+        {
+            "sample_id": "sample_15",
+            "dataset_record_id": "1934",
+            "source_index": 14,
+            "audio_file": "sample_15.wav",
+            "reference": "يمكنك أن تسمع صوت السيّاح والبائعين هنا دائماً عادةً. فقصة الصوت والضوء تشبه قصة كتابٍ.",
+            "sha256": "8b82e2b49c13b9c60ead67647f9815bb4d485d0dbeb2cc7f995056c064e15887"
+        },
+        {
+            "sample_id": "sample_16",
+            "dataset_record_id": "1973",
+            "source_index": 15,
+            "audio_file": "sample_16.wav",
+            "reference": "لكن بسبب موقعها \"القريب من المناطق الاستوائية\" ببضع درجات فقط شمال الخط الاستوائي، فأنتم بحاجة للتعامل مع كلاهما: الحرارة العالية المستمرة والشمس اللافحة (وذلك نادراً عندما تكون السماء صافية).",
+            "sha256": "87e06f9dbc24c9657b3a7ddf2037e67034f05bc98e9c5dcfbf23a738bed10570"
+        },
+        {
+            "sample_id": "sample_17",
+            "dataset_record_id": "1833",
+            "source_index": 16,
+            "audio_file": "sample_17.wav",
+            "reference": "افترض الفيلسوف أرسطو أن كل شيء يتكون من مزيج من عنصر أو أكثر من أربعة عناصر هي الأرض والماء والهواء والنار.",
+            "sha256": "fbfe923ad7c01033761048d51589d2ce83f5c90bdbf38fd505b9ccc38fc35b1e"
+        },
+        {
+            "sample_id": "sample_18",
+            "dataset_record_id": "1703",
+            "source_index": 17,
+            "audio_file": "sample_18.wav",
+            "reference": "أدى مارتيلي أمس القسم في مجلس انتخابي مؤقت جديد مكون من تسعة أعضاء.",
+            "sha256": "340ad67af13dd88a6e86f7c3136374fb78bc900536a0be45084ff8f072cacb29"
+        },
+        {
+            "sample_id": "sample_19",
+            "dataset_record_id": "1688",
+            "source_index": 18,
+            "audio_file": "sample_19.wav",
+            "reference": "جرت التقاليد على أن وظيفة القوّات البحريّة هي ضمان قدرة بلدك على نقل شعبك وبضائعه، بينما في الوقت نفسه، اعتراض قدرة عدوّك على نقل شعبه وبضائعه.",
+            "sha256": "aa2b0a4d2278b896948a345d56f3ef9f2c5aeaf9527caaec2f566625b9a59259"
+        },
+        {
+            "sample_id": "sample_20",
+            "dataset_record_id": "1791",
+            "source_index": 19,
+            "audio_file": "sample_20.wav",
+            "reference": "لا تشوه الموقع بوضع علامات أو الكتابات الخادشة على الجدران في المباني.",
+            "sha256": "576202f8994ba0399a097450a1679ade46850f128446a1589f52f1708cd39ca6"
+        }
+    ]
+}
