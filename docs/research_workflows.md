@@ -71,10 +71,13 @@ reports\human_review_internal_mapping.json
 
 Human Review submissions, drafts, and the internal-only package audit are
 also excluded. The reviewer ZIP is a separately prepared blinded transport;
-do not give reviewers the internal mapping or audit. A Git checkout lacking
-these files is incomplete. Obtain any required protected files directly from
-the owner through an approved secure channel; do not regenerate, redact, or
-resplit the originals to make a checkout appear complete.
+do not give reviewers the internal mapping or audit. The repository and
+notebook may contain weak labels and other information that can compromise
+blinding, so do not substitute repository access for the reviewer ZIP.
+A Git checkout lacking these files is incomplete. Obtain any required
+protected files directly from the owner through an approved secure channel;
+do not regenerate, redact, or resplit the originals to make a checkout
+appear complete.
 
 ## Safe validation
 
