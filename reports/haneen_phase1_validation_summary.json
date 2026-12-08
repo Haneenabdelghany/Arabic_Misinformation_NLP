@@ -1,0 +1,1758 @@
+{
+  "generated_utc": "2026-12-08T16:32:47.708450+00:00",
+  "project_root": "D:\\term 7\\NLP\\Final project\\Arabic_Misinformation_NLP-main\\Arabic_Misinformation_NLP-main",
+  "files": {
+    "Data_and_Speech_Pipeline.ipynb": {
+      "exists": true,
+      "sha256": "a53f76659d9fec346a73ee789fdb9188093c346a67556d830af98c90a429df9a"
+    },
+    "haneen_phase1_validation.py": {
+      "exists": true,
+      "sha256": "16b2ea5750fdb860b1dd193c2eb883eb3e6513563270b5d52ff232895446cfc7"
+    },
+    "data/DATASET_ATTRIBUTION.md": {
+      "exists": true,
+      "sha256": "69fabe81e2f99623ec85985b598aa9f79129ad907fec3b2414b78e1b5c9c3db8"
+    },
+    "data/splits/dataset_metadata.json": {
+      "exists": true,
+      "sha256": "d39c36df0728a6942db169891027429f82089e94032c8b00d828453f72d29169"
+    },
+    "data/splits/claim_credibility_train.jsonl": {
+      "exists": true,
+      "sha256": "e89be566773b19140a14670ee59fe9cb894499201304e34e4d91fcdf9cd62906"
+    },
+    "data/splits/claim_credibility_validation.jsonl": {
+      "exists": true,
+      "sha256": "44e6e07d11fe9e4ceb778fb990cc1327fc8936a47c7036068c33bf346e6df24b"
+    },
+    "data/splits/claim_credibility_test.jsonl": {
+      "exists": true,
+      "sha256": "2d9ac18a3aeea0bc00a9ff160c66935e726005a48fbcd556942eeedc220dcff0"
+    },
+    "data/splits/document_relevance_train.jsonl": {
+      "exists": true,
+      "sha256": "f532d3a21d093149bf02f6add8aed4ad0be22049fabf6d03124c0fa101d5dbd4"
+    },
+    "data/splits/document_relevance_validation.jsonl": {
+      "exists": true,
+      "sha256": "4046c00004c7fffd1bfe7f78e620a0c23eb191bc0e176a2be2535c453cd32a64"
+    },
+    "data/splits/document_relevance_test.jsonl": {
+      "exists": true,
+      "sha256": "f88e783c288ee4a55cd78fd0b0eadfc8a875eb82c0a5141ea48c8124a8e245d8"
+    },
+    "data/splits/document_verification_train.jsonl": {
+      "exists": true,
+      "sha256": "15f81a363fa8873ade724817cd83a8e6b7f5fb8101cb043527e3620df2ddb5f9"
+    },
+    "data/splits/document_verification_validation.jsonl": {
+      "exists": true,
+      "sha256": "5bd8c82c28c4e896262500707649104a06737a117b552719beb6af2bca93ae26"
+    },
+    "data/splits/document_verification_test.jsonl": {
+      "exists": true,
+      "sha256": "ae6d38967a54d6c3ce026f1a86fef7fa01b87ab518d1ef7d3beefc8bcb4bc219"
+    },
+    "data/raw/arafacts_original.csv": {
+      "exists": true,
+      "sha256": "5623e8e4cdbbb187823c0ed73c3d1ee723369df70e332f8b04e58adcea2b783f"
+    },
+    "data/raw/arastance_train.csv": {
+      "exists": true,
+      "sha256": "6517c57b701d0df9d2800b8d275ac5fcedac323798c1632322062649670c582b"
+    },
+    "data/raw/arastance_valid.csv": {
+      "exists": true,
+      "sha256": "e4cd1b2c7ee96e3ed87810949e28d63186321075a5e7c0eff3254ab171865f67"
+    },
+    "data/raw/arastance_test.csv": {
+      "exists": true,
+      "sha256": "1f22ba28e9bb302ba8d4a61af764ee126a6c60fa77896f87bb5e590c9f11f240"
+    },
+    "data/processed/arafacts_encoding_repaired.csv": {
+      "exists": true,
+      "sha256": "f078140e0038671675e31815c6720dee5036b93dd31e729522167dc3fd019a24"
+    },
+    "data/processed/standardized_candidates.jsonl": {
+      "exists": true,
+      "sha256": "c93d7526a727a6a66dce94cf3e7d1ebea5a308abb1c84295a324ec47d80f69d8"
+    },
+    "data/annotations/arastance_quality_review.jsonl": {
+      "exists": true,
+      "sha256": "2654ea700846f76eca1ba88db36e71f469525717cdbf8afab93fc7fb9f8cf2ba"
+    },
+    "data/annotations/verification_annotation_pilot.jsonl": {
+      "exists": true,
+      "sha256": "68b9ae1f8717018ace41019398cbca8ba343cb58f8f5f031fa73c411e837e0a4"
+    },
+    "data/annotations/context_review_candidates.jsonl": {
+      "exists": true,
+      "sha256": "79f9ebf11e4bf9de654ad09b5fc941389e1b944313a8be925c6965f32a927d92"
+    },
+    "data/annotations/context_expansion_proposals.jsonl": {
+      "exists": true,
+      "sha256": "c6c2a35388a5c0e6e6a97bfa0bf97f613f46730fd8128c109bcaaa0ad51aa972"
+    },
+    "data/annotations/context_evaluation_candidates.csv": {
+      "exists": true,
+      "sha256": "44e2d664a7f7620fa5235beb55f93bbca49de1922548e50a3d4cf60182a994f7"
+    },
+    "results/current_evidence_batch.jsonl": {
+      "exists": true,
+      "sha256": "85cd322a7df52203d7562ac175d9662ba4266d9b24da7a754cd0135a6c879639"
+    },
+    "results/asr_evaluation_results.json": {
+      "exists": true,
+      "sha256": "023e789b03e57eb113f311a89c67d24a7f0d963e360eb39fa4e6f1df49924778"
+    },
+    "audio/fleurs_ar_eg/audio_manifest.json": {
+      "exists": true,
+      "sha256": "d7955c8f3d705a9f7fef1160b3319aa5c609aba3f7ac3326169e79d83c6d183f"
+    }
+  },
+  "missing_split_exports": [],
+  "metadata_label_mappings": {
+    "claim_credibility": {
+      "SUPPORTED": 0,
+      "REFUTED": 1
+    },
+    "document_relevance": {
+      "UNRELATED": 0,
+      "RELEVANT": 1
+    },
+    "document_verification": {
+      "SUPPORTED": 0,
+      "REFUTED": 1,
+      "INSUFFICIENT_EVIDENCE": 2
+    },
+    "project_global_labels": {
+      "SUPPORTED": 0,
+      "REFUTED": 1,
+      "MISLEADING_CONTEXT": 2,
+      "INSUFFICIENT_EVIDENCE": 3
+    }
+  },
+  "metadata_mapping_matches_notebook": {
+    "claim_credibility": true,
+    "document_relevance": true,
+    "document_verification": true,
+    "project_global_labels": true
+  },
+  "datasets": {
+    "claim_credibility_train": {
+      "rows": 2049,
+      "metadata_expected_rows": 2049,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 2049
+        },
+        "group_id": {
+          "str": 2049
+        },
+        "label": {
+          "str": 2049
+        },
+        "label_id": {
+          "int": 2049
+        },
+        "label_quality": {
+          "str": 2049
+        },
+        "record_id": {
+          "str": 2049
+        },
+        "split": {
+          "str": 2049
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 2049,
+          "with_latin_letters": 67,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "REFUTED": 1937,
+        "SUPPORTED": 112
+      },
+      "label_percentages": {
+        "REFUTED": 94.53,
+        "SUPPORTED": 5.47
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": null
+    },
+    "claim_credibility_validation": {
+      "rows": 439,
+      "metadata_expected_rows": 439,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 439
+        },
+        "group_id": {
+          "str": 439
+        },
+        "label": {
+          "str": 439
+        },
+        "label_id": {
+          "int": 439
+        },
+        "label_quality": {
+          "str": 439
+        },
+        "record_id": {
+          "str": 439
+        },
+        "split": {
+          "str": 439
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 439,
+          "with_latin_letters": 9,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "REFUTED": 415,
+        "SUPPORTED": 24
+      },
+      "label_percentages": {
+        "REFUTED": 94.53,
+        "SUPPORTED": 5.47
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": null
+    },
+    "claim_credibility_test": {
+      "rows": 439,
+      "metadata_expected_rows": 439,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 439
+        },
+        "group_id": {
+          "str": 439
+        },
+        "label": {
+          "str": 439
+        },
+        "label_id": {
+          "int": 439
+        },
+        "label_quality": {
+          "str": 439
+        },
+        "record_id": {
+          "str": 439
+        },
+        "split": {
+          "str": 439
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 439,
+          "with_latin_letters": 13,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "REFUTED": 415,
+        "SUPPORTED": 24
+      },
+      "label_percentages": {
+        "REFUTED": 94.53,
+        "SUPPORTED": 5.47
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": null
+    },
+    "document_relevance_train": {
+      "rows": 1581,
+      "metadata_expected_rows": 1581,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "document",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "document": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "document": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 1581
+        },
+        "document": {
+          "str": 1581
+        },
+        "group_id": {
+          "str": 1581
+        },
+        "label": {
+          "str": 1581
+        },
+        "label_id": {
+          "int": 1581
+        },
+        "label_quality": {
+          "str": 1581
+        },
+        "record_id": {
+          "str": 1581
+        },
+        "split": {
+          "str": 1581
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 1581,
+          "with_latin_letters": 11,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        },
+        "document": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 1581,
+          "with_latin_letters": 19,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 284,
+        "extra_rows": 1251
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 23,
+        "extra_rows": 43
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "RELEVANT": 715,
+        "UNRELATED": 866
+      },
+      "label_percentages": {
+        "RELEVANT": 45.22,
+        "UNRELATED": 54.78
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": null
+    },
+    "document_relevance_validation": {
+      "rows": 339,
+      "metadata_expected_rows": 339,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "document",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "document": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "document": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 339
+        },
+        "document": {
+          "str": 339
+        },
+        "group_id": {
+          "str": 339
+        },
+        "label": {
+          "str": 339
+        },
+        "label_id": {
+          "int": 339
+        },
+        "label_quality": {
+          "str": 339
+        },
+        "record_id": {
+          "str": 339
+        },
+        "split": {
+          "str": 339
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 339,
+          "with_latin_letters": 0,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        },
+        "document": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 339,
+          "with_latin_letters": 3,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 69,
+        "extra_rows": 259
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 3,
+        "extra_rows": 3
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "RELEVANT": 153,
+        "UNRELATED": 186
+      },
+      "label_percentages": {
+        "RELEVANT": 45.13,
+        "UNRELATED": 54.87
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": null
+    },
+    "document_relevance_test": {
+      "rows": 338,
+      "metadata_expected_rows": 338,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "document",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "document": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "document": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 338
+        },
+        "document": {
+          "str": 338
+        },
+        "group_id": {
+          "str": 338
+        },
+        "label": {
+          "str": 338
+        },
+        "label_id": {
+          "int": 338
+        },
+        "label_quality": {
+          "str": 338
+        },
+        "record_id": {
+          "str": 338
+        },
+        "split": {
+          "str": 338
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 338,
+          "with_latin_letters": 0,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        },
+        "document": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 338,
+          "with_latin_letters": 1,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 54,
+        "extra_rows": 283
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 1,
+        "extra_rows": 1
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "RELEVANT": 153,
+        "UNRELATED": 185
+      },
+      "label_percentages": {
+        "RELEVANT": 45.27,
+        "UNRELATED": 54.73
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": null
+    },
+    "document_verification_train": {
+      "rows": 1436,
+      "metadata_expected_rows": 1436,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "document",
+        "evidence_scope",
+        "global_label_id",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "document": 0,
+        "evidence_scope": 0,
+        "global_label_id": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "document": 0,
+        "evidence_scope": 0,
+        "global_label_id": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 1436
+        },
+        "document": {
+          "str": 1436
+        },
+        "evidence_scope": {
+          "str": 1436
+        },
+        "global_label_id": {
+          "int": 1436
+        },
+        "group_id": {
+          "str": 1436
+        },
+        "label": {
+          "str": 1436
+        },
+        "label_id": {
+          "int": 1436
+        },
+        "label_quality": {
+          "str": 1436
+        },
+        "record_id": {
+          "str": 1436
+        },
+        "split": {
+          "str": 1436
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 1436,
+          "with_latin_letters": 10,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        },
+        "document": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 1436,
+          "with_latin_letters": 18,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 278,
+        "extra_rows": 1109
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 21,
+        "extra_rows": 41
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "INSUFFICIENT_EVIDENCE": 866,
+        "REFUTED": 196,
+        "SUPPORTED": 374
+      },
+      "label_percentages": {
+        "INSUFFICIENT_EVIDENCE": 60.31,
+        "REFUTED": 13.65,
+        "SUPPORTED": 26.04
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": 0
+    },
+    "document_verification_validation": {
+      "rows": 308,
+      "metadata_expected_rows": 308,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "document",
+        "evidence_scope",
+        "global_label_id",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "document": 0,
+        "evidence_scope": 0,
+        "global_label_id": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "document": 0,
+        "evidence_scope": 0,
+        "global_label_id": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 308
+        },
+        "document": {
+          "str": 308
+        },
+        "evidence_scope": {
+          "str": 308
+        },
+        "global_label_id": {
+          "int": 308
+        },
+        "group_id": {
+          "str": 308
+        },
+        "label": {
+          "str": 308
+        },
+        "label_id": {
+          "int": 308
+        },
+        "label_quality": {
+          "str": 308
+        },
+        "record_id": {
+          "str": 308
+        },
+        "split": {
+          "str": 308
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 308,
+          "with_latin_letters": 0,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        },
+        "document": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 308,
+          "with_latin_letters": 3,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 67,
+        "extra_rows": 231
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 3,
+        "extra_rows": 3
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "INSUFFICIENT_EVIDENCE": 186,
+        "REFUTED": 42,
+        "SUPPORTED": 80
+      },
+      "label_percentages": {
+        "INSUFFICIENT_EVIDENCE": 60.39,
+        "REFUTED": 13.64,
+        "SUPPORTED": 25.97
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": 0
+    },
+    "document_verification_test": {
+      "rows": 307,
+      "metadata_expected_rows": 307,
+      "metadata_count_matches": true,
+      "columns": [
+        "claim",
+        "document",
+        "evidence_scope",
+        "global_label_id",
+        "group_id",
+        "label",
+        "label_id",
+        "label_quality",
+        "record_id",
+        "split"
+      ],
+      "missing_column_rows": {
+        "claim": 0,
+        "document": 0,
+        "evidence_scope": 0,
+        "global_label_id": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "null_values": {
+        "claim": 0,
+        "document": 0,
+        "evidence_scope": 0,
+        "global_label_id": 0,
+        "group_id": 0,
+        "label": 0,
+        "label_id": 0,
+        "label_quality": 0,
+        "record_id": 0,
+        "split": 0
+      },
+      "invalid_or_empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "empty_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "non_string_text": {
+        "record_id": 0,
+        "claim": 0,
+        "label": 0,
+        "label_quality": 0,
+        "group_id": 0,
+        "split": 0,
+        "document": 0,
+        "evidence_scope": 0
+      },
+      "field_types": {
+        "claim": {
+          "str": 307
+        },
+        "document": {
+          "str": 307
+        },
+        "evidence_scope": {
+          "str": 307
+        },
+        "global_label_id": {
+          "int": 307
+        },
+        "group_id": {
+          "str": 307
+        },
+        "label": {
+          "str": 307
+        },
+        "label_id": {
+          "int": 307
+        },
+        "label_quality": {
+          "str": 307
+        },
+        "record_id": {
+          "str": 307
+        },
+        "split": {
+          "str": 307
+        }
+      },
+      "text_quality": {
+        "claim": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 307,
+          "with_latin_letters": 0,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        },
+        "document": {
+          "without_arabic_or_latin_letters": 0,
+          "with_arabic_letters": 307,
+          "with_latin_letters": 1,
+          "replacement_character": 0,
+          "unexpected_control_character": 0,
+          "remaining_tatweel": 0
+        }
+      },
+      "malformed_json_lines": [],
+      "duplicate_record_ids": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "duplicate_claims": {
+        "duplicate_groups": 53,
+        "extra_rows": 254
+      },
+      "duplicate_documents": {
+        "duplicate_groups": 1,
+        "extra_rows": 1
+      },
+      "duplicate_pairs": {
+        "duplicate_groups": 0,
+        "extra_rows": 0
+      },
+      "conflicting_pair_labels": 0,
+      "label_counts": {
+        "INSUFFICIENT_EVIDENCE": 185,
+        "REFUTED": 42,
+        "SUPPORTED": 80
+      },
+      "label_percentages": {
+        "INSUFFICIENT_EVIDENCE": 60.26,
+        "REFUTED": 13.68,
+        "SUPPORTED": 26.06
+      },
+      "unexpected_labels": {},
+      "label_id_mismatches": 0,
+      "global_label_id_mismatches": 0,
+      "split_value_mismatches": 0,
+      "label_quality_mismatches": 0,
+      "evidence_scope_mismatches": 0
+    }
+  },
+  "relationships": {
+    "train": {
+      "verification_rows": 1436,
+      "relevance_rows": 1581,
+      "verification_without_relevance_id": 0,
+      "ambiguous_relevance_ids": 0,
+      "claim_or_document_mismatches": 0,
+      "group_mismatches": 0,
+      "relevance_verification_mapping_mismatches": 0,
+      "relevance_rows_without_verification_id": 145
+    },
+    "validation": {
+      "verification_rows": 308,
+      "relevance_rows": 339,
+      "verification_without_relevance_id": 0,
+      "ambiguous_relevance_ids": 0,
+      "claim_or_document_mismatches": 0,
+      "group_mismatches": 0,
+      "relevance_verification_mapping_mismatches": 0,
+      "relevance_rows_without_verification_id": 31
+    },
+    "test": {
+      "verification_rows": 307,
+      "relevance_rows": 338,
+      "verification_without_relevance_id": 0,
+      "ambiguous_relevance_ids": 0,
+      "claim_or_document_mismatches": 0,
+      "group_mismatches": 0,
+      "relevance_verification_mapping_mismatches": 0,
+      "relevance_rows_without_verification_id": 31
+    }
+  },
+  "leakage": {
+    "claim_credibility": [
+      {
+        "first": "train",
+        "second": "validation",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "train",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "validation",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      }
+    ],
+    "document_relevance": [
+      {
+        "first": "train",
+        "second": "validation",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "train",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "validation",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      }
+    ],
+    "document_verification": [
+      {
+        "first": "train",
+        "second": "validation",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "train",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "validation",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      }
+    ],
+    "all_tasks_combined": [
+      {
+        "first": "train",
+        "second": "validation",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "train",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      },
+      {
+        "first": "validation",
+        "second": "test",
+        "record_id": 0,
+        "group_id": 0,
+        "claim_exact": 0,
+        "document_exact": 0,
+        "claim_normalized": 0,
+        "document_normalized": 0,
+        "pair_exact": 0,
+        "pair_normalized": 0,
+        "text_across_roles_normalized": 0,
+        "shared_normalized_pairs_with_different_ids": 0
+      }
+    ]
+  },
+  "preprocessing": {
+    "method": "Actual notebook preprocessing function extracted by AST; no earlier notebook cells executed.",
+    "probes": [
+      {
+        "case": "presentation_forms",
+        "input": "ﺍﻟﻠﻘﺎﺡ آمن",
+        "expected": "اللقاح آمن",
+        "actual": "اللقاح آمن",
+        "passed": true
+      },
+      {
+        "case": "tatweel",
+        "input": "الـلقاح آمن",
+        "expected": "اللقاح آمن",
+        "actual": "اللقاح آمن",
+        "passed": true
+      },
+      {
+        "case": "whitespace",
+        "input": "اللقاح \n  آمن",
+        "expected": "اللقاح آمن",
+        "actual": "اللقاح آمن",
+        "passed": true
+      },
+      {
+        "case": "negation_and_diacritics",
+        "input": "اللقاح ليس آمناً",
+        "expected": "اللقاح ليس آمناً",
+        "actual": "اللقاح ليس آمناً",
+        "passed": true
+      },
+      {
+        "case": "punctuation_and_digits",
+        "input": "لا، 20%!",
+        "expected": "لا، 20%!",
+        "actual": "لا، 20%!",
+        "passed": true
+      },
+      {
+        "case": "mixed_language",
+        "input": "شركة Pfizer",
+        "expected": "شركة Pfizer",
+        "actual": "شركة Pfizer",
+        "passed": true
+      },
+      {
+        "case": "missing",
+        "input": null,
+        "expected": null,
+        "actual": null,
+        "passed": true
+      }
+    ],
+    "idempotence": {
+      "claim_checked": 7236,
+      "document_checked": 4309
+    },
+    "original_comparison": {
+      "available": true,
+      "matched": 7236,
+      "missing_ids": 0,
+      "mismatches": 0,
+      "duplicate_original_ids": 0,
+      "malformed_records": []
+    },
+    "interpretation": "Presentation forms and NFC are normalized; tatweel and selected invisible controls are removed; whitespace is collapsed. Diacritics and punctuation are intentionally retained. Probes cannot prove preservation of meaning for every claim."
+  },
+  "readiness": {
+    "Traditional NLP baselines": {
+      "status": "READY WITH LIMITATIONS",
+      "reason": "Pair-based exploratory baselines can use the available document exports only; supervision is weak, not independently verified. Claim-only export is missing."
+    },
+    "Three-class claim-evidence verification": {
+      "status": "READY WITH LIMITATIONS",
+      "reason": "All three document-scoped labels are available with supplied documents, but stance-derived labels are weak and original annotations are unavailable for verification."
+    },
+    "AraBERT/MARBERT fine-tuning": {
+      "status": "READY WITH LIMITATIONS",
+      "reason": "The pair exports provide text and weak labels; original text, independent test labels, and model-specific tokenization/truncation validation are not established."
+    },
+    "Claim-only vs. claim-evidence pair experiments": {
+      "status": "READY WITH LIMITATIONS",
+      "reason": "Match task populations and label definitions explicitly; document-scoped labels remain weak."
+    },
+    "Context Analysis Layer evaluation": {
+      "status": "NOT READY",
+      "reason": "Independent context ground truth and collected evidence have not been verified. Proposals are not supervised labels; check the file inventory for missing evaluation and annotation files."
+    }
+  },
+  "checks": {
+    "split_export_completeness": "PASS",
+    "available_export_integrity": "PASS",
+    "cross_split_leakage_available_exports": "PASS",
+    "cross_task_relationship_consistency": "PASS",
+    "preprocessing_probes": "PASS",
+    "exported_text_idempotence": "PASS",
+    "verification_classes_in_every_split": "PASS",
+    "metadata_label_mappings": "PASS",
+    "original_text_comparison": "PASS",
+    "source_or_publisher_leakage": "UNVERIFIED",
+    "semantic_near_duplicate_leakage": "UNVERIFIED",
+    "independent_pair_truth_and_context_ground_truth": "UNVERIFIED"
+  },
+  "limitations": [
+    "Exports contain cleaned text only, not original and cleaned side-by-side; raw and standardized source files may be absent.",
+    "Exported record_id links tasks; separate claim/document identifiers and source/publisher identifiers are not provided.",
+    "Checking text linkage and heuristic consistency cannot establish factual correctness or independently validate source stance annotations.",
+    "UNRELATED maps to INSUFFICIENT_EVIDENCE only for the supplied document, not a global lack of evidence; discuss is not mapped.",
+    "Group IDs represent connected text groups, not verified publisher/source independence; semantic near-duplicates were not checked.",
+    "The local three-class label ID 2 means INSUFFICIENT_EVIDENCE; project global ID 2 means MISLEADING_CONTEXT and global ID 3 means INSUFFICIENT_EVIDENCE.",
+    "Context analysis is separate from factual verification; no fusion rule or independently approved context labels are inferred."
+  ],
+  "leakage_recommendation": "No exact or normalized overlap was found among the available exports; reassess when missing exports and source identifiers are restored.",
+  "phase1_extension": {
+    "updated_utc": "2026-12-08T16:32:52.278510+00:00",
+    "baseline_note": "All original Phase 1 fields above are retained as the historical baseline; this section is the current extension.",
+    "recovered_and_verified": {
+      "arastance_raw_csv_files": 3,
+      "source_rows": 4063,
+      "exported_records_linked": 2258,
+      "source_text_mismatches": 0,
+      "arafacts_parquet_rows": 6222
+    },
+    "reconstructed": {
+      "arafacts_original_csv_rows": 6222,
+      "arafacts_encoding_repaired_csv_rows": 6222,
+      "arafacts_csvs_match_notebook_sha256": true,
+      "record_level_source_mappings": 2258,
+      "notebook_proposal_definitions": 16
+    },
+    "missing": [
+      "claim credibility split files and assignments",
+      "full project standardized dataset",
+      "complete annotation files and review history",
+      "independent context ground truth"
+    ],
+    "human_review": {
+      "sampled": 300,
+      "sampled_by_dataset": {
+        "AraFacts": 196,
+        "AraStance": 104
+      },
+      "manifest": "data/annotations/haneen_review_sampling_manifest_v4.json",
+      "reviewed_records": 0,
+      "review_count": 0,
+      "reviewer_count": 0,
+      "remaining_unique_records": 300,
+      "independent_final_evaluation": false
+    },
+    "weak_supervision": "2051 document-scoped verification labels are rule mappings of human stance, not human factual verification.",
+    "updated_readiness": {
+      "Traditional NLP baselines": "READY WITH LIMITATIONS: existing pair exports support exploratory work, but verified factual ground truth is unavailable.",
+      "Three-class claim-evidence verification": "READY WITH LIMITATIONS: labels are weak stance mappings; human factual review is pending.",
+      "AraBERT/MARBERT fine-tuning": "READY WITH LIMITATIONS: weak pair labels exist; model-specific input validation and independent ground truth remain needed.",
+      "Claim-only vs. claim-evidence pair experiments": "NOT READY for matched experiments: claim credibility split exports and original assignments are missing; recovered source labels do not establish matched splits.",
+      "Context Analysis Layer evaluation": "NOT READY: context presentation and independently reviewed context labels are unavailable."
+    },
+    "quality_analysis_status": "INSUFFICIENT_REVIEWS",
+    "second_reviewer": "No second reviewer has submitted reviews.",
+    "second_reviewer_available": false,
+    "human_review_quality_report": null
+  }
+}

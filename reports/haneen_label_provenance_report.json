@@ -1,0 +1,449 @@
+{
+  "generated_utc": "2026-12-08T16:32:52.258679+00:00",
+  "source": {
+    "dataset": "AraStance",
+    "revision": "08c220ebcca353ac76fb681fa2224aa8ce2641ef",
+    "license": "CC BY 4.0",
+    "dataset_card": "https://huggingface.co/datasets/strombergnlp/ara-stance",
+    "definitions": "https://ar5iv.labs.arxiv.org/html/2104.13559",
+    "annotation_type": "Human-annotated stance; dataset card describes crowdsourcing.",
+    "original_annotations_available": true,
+    "separate_factual_human_review": false
+  },
+  "observed_mappings": [
+    {
+      "original_label": "Agree",
+      "original_definition": "Document explicitly agrees with the claim.",
+      "project_relevance_label": "RELEVANT",
+      "project_verification_label": "SUPPORTED",
+      "mapping_type": "Rule-generated from inherited human stance",
+      "human_review_of_project_verification": "NOT_ESTABLISHED",
+      "records": 534
+    },
+    {
+      "original_label": "Disagree",
+      "original_definition": "Document explicitly disagrees with the claim.",
+      "project_relevance_label": "RELEVANT",
+      "project_verification_label": "REFUTED",
+      "mapping_type": "Rule-generated from inherited human stance",
+      "human_review_of_project_verification": "NOT_ESTABLISHED",
+      "records": 280
+    },
+    {
+      "original_label": "Discuss",
+      "original_definition": "Document discusses the event without taking a position on validity.",
+      "project_relevance_label": "RELEVANT",
+      "project_verification_label": null,
+      "mapping_type": "Rule-generated from inherited human stance",
+      "human_review_of_project_verification": "NOT_ESTABLISHED",
+      "records": 207
+    },
+    {
+      "original_label": "Unrelated",
+      "original_definition": "Document concerns a different event, even if superficially similar.",
+      "project_relevance_label": "UNRELATED",
+      "project_verification_label": "INSUFFICIENT_EVIDENCE",
+      "mapping_type": "Rule-generated from inherited human stance",
+      "human_review_of_project_verification": "NOT_ESTABLISHED",
+      "records": 1237
+    }
+  ],
+  "observed_transition_counts": [
+    {
+      "source_stance": "Agree",
+      "relevance": "RELEVANT",
+      "weak_verification": "SUPPORTED",
+      "records": 534
+    },
+    {
+      "source_stance": "Disagree",
+      "relevance": "RELEVANT",
+      "weak_verification": "REFUTED",
+      "records": 280
+    },
+    {
+      "source_stance": "Discuss",
+      "relevance": "RELEVANT",
+      "weak_verification": "NOT_MAPPED",
+      "records": 207
+    },
+    {
+      "source_stance": "Unrelated",
+      "relevance": "UNRELATED",
+      "weak_verification": "INSUFFICIENT_EVIDENCE",
+      "records": 1237
+    }
+  ],
+  "record_level_mapping": "data/recovered/arastance_export_source_mapping.jsonl",
+  "canonical_record_index": "data/processed/canonical_record_index.jsonl",
+  "records_linked": 2258,
+  "source_text_matches": 2258,
+  "claim_credibility": {
+    "dataset": "AraFacts",
+    "source_revision": "a33b6be24c79b6df9b472ee1bbc57bf9a40b4917",
+    "license": "CC BY-NC 4.0",
+    "license_source": "https://gitlab.com/bigirqu/AraFacts/-/raw/master/LICENSE",
+    "paper": "https://aclanthology.org/2021.wanlp-1.26/",
+    "records": 6222,
+    "original_source_labels_available": true,
+    "source_label_origin": "Inherited fact-checking outlet judgments; normalized categories are supplied by the dataset. The detailed original review history is not recovered.",
+    "normalized_label_definitions": "Source categories False, Partly-false, True, Sarcasm and Unverifiable are retained as named; precise outlet-specific definitions and original normalization decisions were not recovered.",
+    "source_to_normalized_counts": [
+      {
+        "original_label": " إثارة ",
+        "normalized_label": "Partly-false",
+        "records": 6
+      },
+      {
+        "original_label": " انتقائي ",
+        "normalized_label": "True",
+        "records": 2
+      },
+      {
+        "original_label": " خرافة ",
+        "normalized_label": "False",
+        "records": 1
+      },
+      {
+        "original_label": " زائف ",
+        "normalized_label": "False",
+        "records": 61
+      },
+      {
+        "original_label": " ساخر ",
+        "normalized_label": "Sarcasm",
+        "records": 3
+      },
+      {
+        "original_label": " صحيح ",
+        "normalized_label": "True",
+        "records": 4
+      },
+      {
+        "original_label": " مضلل ",
+        "normalized_label": "Partly-false",
+        "records": 122
+      },
+      {
+        "original_label": "correct",
+        "normalized_label": "True",
+        "records": 70
+      },
+      {
+        "original_label": "deceptive",
+        "normalized_label": "False",
+        "records": 2
+      },
+      {
+        "original_label": "fake",
+        "normalized_label": "False",
+        "records": 749
+      },
+      {
+        "original_label": "misleading",
+        "normalized_label": "False",
+        "records": 53
+      },
+      {
+        "original_label": "misleading-title",
+        "normalized_label": "False",
+        "records": 420
+      },
+      {
+        "original_label": "missing-content",
+        "normalized_label": "Partly-false",
+        "records": 8
+      },
+      {
+        "original_label": "nan",
+        "normalized_label": "False",
+        "records": 707
+      },
+      {
+        "original_label": "opinion",
+        "normalized_label": "Unverifiable",
+        "records": 6
+      },
+      {
+        "original_label": "partially-fake",
+        "normalized_label": "Partly-false",
+        "records": 160
+      },
+      {
+        "original_label": "sarcastic",
+        "normalized_label": "Sarcasm",
+        "records": 35
+      },
+      {
+        "original_label": "إثارة",
+        "normalized_label": "Partly-false",
+        "records": 63
+      },
+      {
+        "original_label": "احتيال",
+        "normalized_label": "False",
+        "records": 1
+      },
+      {
+        "original_label": "انتقائي",
+        "normalized_label": "True",
+        "records": 30
+      },
+      {
+        "original_label": "حقيقة",
+        "normalized_label": "True",
+        "records": 1
+      },
+      {
+        "original_label": "خرافة",
+        "normalized_label": "False",
+        "records": 19
+      },
+      {
+        "original_label": "خطأ",
+        "normalized_label": "False",
+        "records": 882
+      },
+      {
+        "original_label": "زائف",
+        "normalized_label": "False",
+        "records": 1031
+      },
+      {
+        "original_label": "ساخر",
+        "normalized_label": "Sarcasm",
+        "records": 52
+      },
+      {
+        "original_label": "صحيح",
+        "normalized_label": "True",
+        "records": 85
+      },
+      {
+        "original_label": "صحيح جزئياً",
+        "normalized_label": "Partly-false",
+        "records": 23
+      },
+      {
+        "original_label": "غير دقيق",
+        "normalized_label": "Partly-false",
+        "records": 1
+      },
+      {
+        "original_label": "غير صحيح",
+        "normalized_label": "False",
+        "records": 44
+      },
+      {
+        "original_label": "مجتزأ",
+        "normalized_label": "True",
+        "records": 6
+      },
+      {
+        "original_label": "مركب",
+        "normalized_label": "False",
+        "records": 62
+      },
+      {
+        "original_label": "مركّب",
+        "normalized_label": "False",
+        "records": 2
+      },
+      {
+        "original_label": "مركّبة",
+        "normalized_label": "False",
+        "records": 3
+      },
+      {
+        "original_label": "مشكوك فيه",
+        "normalized_label": "Partly-false",
+        "records": 26
+      },
+      {
+        "original_label": "مضلل",
+        "normalized_label": "Partly-false",
+        "records": 1481
+      },
+      {
+        "original_label": "معلومات علميّة ناقصة",
+        "normalized_label": "Partly-false",
+        "records": 1
+      }
+    ],
+    "original_source_label_counts": {
+      " زائف ": 61,
+      " مضلل ": 122,
+      "correct": 70,
+      "misleading-title": 420,
+      "fake": 749,
+      "misleading": 53,
+      " إثارة ": 6,
+      "مركّبة": 3,
+      "خطأ": 882,
+      "sarcastic": 35,
+      " صحيح ": 4,
+      "غير صحيح": 44,
+      " ساخر ": 3,
+      "missing-content": 8,
+      " انتقائي ": 2,
+      " خرافة ": 1,
+      "صحيح": 85,
+      "مضلل": 1481,
+      "مركّب": 2,
+      "معلومات علميّة ناقصة": 1,
+      "صحيح جزئياً": 23,
+      "مجتزأ": 6,
+      "زائف": 1031,
+      "ساخر": 52,
+      "nan": 707,
+      "إثارة": 63,
+      "partially-fake": 160,
+      "انتقائي": 30,
+      "خرافة": 19,
+      "مركب": 62,
+      "احتيال": 1,
+      "مشكوك فيه": 26,
+      "opinion": 6,
+      "deceptive": 2,
+      "غير دقيق": 1,
+      "حقيقة": 1
+    },
+    "raw_original_source_label_counts": {
+      " Ø²Ø§Ø¦Ù ": 61,
+      " ÙØ¶ÙÙ ": 122,
+      "correct": 70,
+      "misleading-title": 420,
+      "fake": 749,
+      "misleading": 53,
+      " Ø¥Ø«Ø§Ø±Ø© ": 6,
+      "ÙØ±ÙÙØ¨Ø©": 3,
+      "Ø®Ø·Ø£": 882,
+      "sarcastic": 35,
+      " ØµØ­ÙØ­ ": 4,
+      "ØºÙØ± ØµØ­ÙØ­": 44,
+      " Ø³Ø§Ø®Ø± ": 3,
+      "missing-content": 8,
+      " Ø§ÙØªÙØ§Ø¦Ù ": 2,
+      " Ø®Ø±Ø§ÙØ© ": 1,
+      "ØµØ­ÙØ­": 85,
+      "ÙØ¶ÙÙ": 1481,
+      "ÙØ±ÙÙØ¨": 2,
+      "ÙØ¹ÙÙÙØ§Øª Ø¹ÙÙÙÙØ© ÙØ§ÙØµØ©": 1,
+      "ØµØ­ÙØ­ Ø¬Ø²Ø¦ÙØ§Ù": 23,
+      "ÙØ¬ØªØ²Ø£": 6,
+      "Ø²Ø§Ø¦Ù": 1031,
+      "Ø³Ø§Ø®Ø±": 52,
+      "nan": 707,
+      "Ø¥Ø«Ø§Ø±Ø©": 63,
+      "partially-fake": 160,
+      "Ø§ÙØªÙØ§Ø¦Ù": 30,
+      "Ø®Ø±Ø§ÙØ©": 19,
+      "ÙØ±ÙØ¨": 62,
+      "Ø§Ø­ØªÙØ§Ù": 1,
+      "ÙØ´ÙÙÙ ÙÙÙ": 26,
+      "opinion": 6,
+      "deceptive": 2,
+      "ØºÙØ± Ø¯ÙÙÙ": 1,
+      "Ø­ÙÙÙØ©": 1
+    },
+    "normalized_label_counts": {
+      "False": 4037,
+      "Partly-false": 1891,
+      "True": 198,
+      "Sarcasm": 90,
+      "Unverifiable": 6
+    },
+    "missing_claims": 0,
+    "missing_fact_check_descriptions": 5,
+    "evidence_reference_availability": {
+      "EVIDENCE_URLS_NOT_FETCHED": 4941,
+      "NO_EVIDENCE_URLS": 1281
+    },
+    "normalized_claim_overlap_with_arastance_splits": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "notebook_mapping": "The notebook prioritizes context indicators; only explicit supported indicators with normalized True map to SUPPORTED, and explicit refuted indicators with normalized False map to REFUTED. Other rows require review. No such project labels are reconstructed in this review sample.",
+    "project_exported_records_available": false,
+    "project_split_assignments": "UNKNOWN",
+    "evidence": "Fact-check descriptions and URL strings are available; linked evidence documents were not retrieved or verified."
+  },
+  "context": {
+    "label_space": [
+      "FAITHFUL",
+      "MISLEADING",
+      "UNCLEAR",
+      "NOT_ASSESSABLE"
+    ],
+    "independently_approved_training_labels_available": false,
+    "notebook_proposal_definitions_recovered": 16,
+    "review_history_available": false
+  },
+  "semantic_limitations": [
+    "Stance is not factual truth: agreement does not prove a claim; disagreement does not disprove it.",
+    "Unrelated to one supplied document does not establish that the overall evidence is insufficient.",
+    "A discussed event has no automatically assigned factual verification label.",
+    "Context integrity is separate from factual truth; a true claim can be misleading and a false claim is not automatically misleading."
+  ],
+  "input_sha256": {
+    "data/recovered/arastance_2022/arastance_train.csv": "6517c57b701d0df9d2800b8d275ac5fcedac323798c1632322062649670c582b",
+    "data/recovered/arastance_2022/arastance_valid.csv": "e4cd1b2c7ee96e3ed87810949e28d63186321075a5e7c0eff3254ab171865f67",
+    "data/recovered/arastance_2022/arastance_test.csv": "1f22ba28e9bb302ba8d4a61af764ee126a6c60fa77896f87bb5e590c9f11f240",
+    "data/splits/document_relevance_train.jsonl": "f532d3a21d093149bf02f6add8aed4ad0be22049fabf6d03124c0fa101d5dbd4",
+    "data/splits/document_verification_train.jsonl": "15f81a363fa8873ade724817cd83a8e6b7f5fb8101cb043527e3620df2ddb5f9",
+    "data/splits/document_relevance_validation.jsonl": "4046c00004c7fffd1bfe7f78e620a0c23eb191bc0e176a2be2535c453cd32a64",
+    "data/splits/document_verification_validation.jsonl": "5bd8c82c28c4e896262500707649104a06737a117b552719beb6af2bca93ae26",
+    "data/splits/document_relevance_test.jsonl": "f88e783c288ee4a55cd78fd0b0eadfc8a875eb82c0a5141ea48c8124a8e245d8",
+    "data/splits/document_verification_test.jsonl": "ae6d38967a54d6c3ce026f1a86fef7fa01b87ab518d1ef7d3beefc8bcb4bc219",
+    "data/recovered/arafacts_2022/arafacts_encoding_repaired.csv": "f078140e0038671675e31815c6720dee5036b93dd31e729522167dc3fd019a24",
+    "data/recovered/arafacts_2022/train-00000-of-00001-09119bcab074e0b9.parquet": "01e06be3ca6d28124102c00f36006f00a1870e728a00dd414b5a9189cecded61",
+    "data/recovered/arafacts_2022/arafacts_original.csv": "5623e8e4cdbbb187823c0ed73c3d1ee723369df70e332f8b04e58adcea2b783f"
+  },
+  "canonical_source_records": 10285,
+  "source_record_coverage": {
+    "AraStance": {
+      "source_rows": 4063,
+      "linked_to_project_exports": 2258,
+      "unmatched_source_rows_retained": 1805
+    },
+    "AraFacts": {
+      "source_rows": 6222,
+      "project_split_assignments": "UNKNOWN",
+      "project_factual_labels_inferred": false
+    }
+  },
+  "duplicate_analysis": {
+    "arastance_original_claims": {
+      "duplicate_groups": 466,
+      "extra_rows": 3595
+    },
+    "arastance_original_documents": {
+      "duplicate_groups": 1641,
+      "extra_rows": 1765
+    },
+    "arastance_exact_claim_document_pairs": {
+      "duplicate_groups": 1672,
+      "extra_rows": 1711
+    },
+    "arastance_source_record_ids": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    },
+    "arafacts_original_claims": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    },
+    "arafacts_factcheck_source_instances": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    },
+    "cross_dataset_normalized_claim_overlap": 0,
+    "arastance_source_id_values_reused_across_splits": 646,
+    "arastance_source_rows_not_in_project_exports": 1805,
+    "arastance_sample_exact_claim_document_pairs": {
+      "duplicate_groups": 0,
+      "extra_rows": 0
+    }
+  }
+}

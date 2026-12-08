@@ -1,0 +1,264 @@
+{
+  "source": "Literal proposal definitions in the existing notebook; not complete original annotation files or review history.",
+  "proposal_definitions": [
+    {
+      "notebook_cell_index": 56,
+      "notebook_variable": "batch_decisions",
+      "record": {
+        "record_id": "ARASTANCE_train_1272_1272",
+        "proposed_label": "REFUTED",
+        "evidence_summary": "نفت الشركة السعودية للكهرباء صحة الأخبار المتداولة بشأن سداد فواتير الكهرباء عن المتقاعدين الذين تقل دخولهم عن خمسة آلاف ريال، وكان الخبر السابق يتعلق بمقترح وليس بقرار نافذ.",
+        "evidence_sources": [
+          "https://sabq.org/article/W0cx6jY",
+          "https://www.okaz.com.sa/local/na/1608631"
+        ],
+        "annotation_reason": "The associated article reports a company denial. Additional reporting distinguishes an earlier proposal from an approved payment decision.",
+        "evidence_scope": "Historical reports concerning the circulated electricity bill payment announcement.",
+        "limitations": "The original company social media response was not independently inspected. The exact circulation date is unavailable in AraStance."
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 56,
+      "notebook_variable": "batch_decisions",
+      "record": {
+        "record_id": "ARASTANCE_train_923_923",
+        "proposed_label": null,
+        "evidence_summary": "المقال المرتبط بالادعاء يناقش العلاقات الدبلوماسية مع إيران ولا يتناول صور القمر في الأقصر.",
+        "evidence_sources": [
+          "AraStance associated article: ARASTANCE_train_923_923"
+        ],
+        "annotation_reason": "The candidate document is unrelated. The original photographs and their provenance are required to investigate the claim.",
+        "evidence_scope": "Assessment of the complete supplied article.",
+        "limitations": "The original images, capture date, and location metadata are unavailable. No factual verification label is assigned."
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 56,
+      "notebook_variable": "batch_decisions",
+      "record": {
+        "record_id": "ARASTANCE_train_266_266",
+        "proposed_label": "REFUTED",
+        "evidence_summary": "نفت الجهات الحكومية في آيسلندا وجود برنامج يمنح المهاجرين خمسة آلاف دولار مقابل الزواج من نساء آيسلنديات، والخبر المتداول شائعة ظهرت منذ عام 2016.",
+        "evidence_sources": [
+          "https://factcheck.afp.com/icelands-government-has-repeatedly-refuted-hoax-which-has-circulated-least-2016",
+          "https://grapevine.is/news/2016/07/01/no-the-government-will-not-pay-you-to-marry-an-icelander/"
+        ],
+        "annotation_reason": "The reported government grant is contradicted by independent fact-checking and Icelandic reporting.",
+        "evidence_scope": "The alleged Icelandic government marriage grant circulated since 2016.",
+        "limitations": "The original government statement is represented through secondary reporting. Independent human review is pending."
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 56,
+      "notebook_variable": "batch_decisions",
+      "record": {
+        "record_id": "ARAFACTS_MIS_508",
+        "proposed_label": null,
+        "evidence_summary": "أفادت تقارير طبية بتغير لون بشرة طبيبين صينيين بعد تلقي العلاج من كوفيد-19، وربطت تقارير لاحقة تغير اللون بالأدوية المستخدمة أثناء العلاج.",
+        "evidence_sources": [
+          "https://www.standard.co.uk/news/health/chinese-doctor-skin-dark-coronavirus-normal-a4438896.html",
+          "https://www.standard.co.uk/news/world/wuhan-china-doctors-skin-colour-change-coronavirus-treatment-a4420071.html"
+        ],
+        "annotation_reason": "The reported pigmentation event is supported by contemporary reporting, but the causal attribution requires clarification. The wording may refer to the infection indirectly or imply a direct viral effect.",
+        "evidence_scope": "April and May 2020 reporting concerning the two Chinese doctors.",
+        "limitations": "The complete clinical records and original presentation were not inspected. Causal interpretation remains unresolved."
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 56,
+      "notebook_variable": "batch_decisions",
+      "record": {
+        "record_id": "ARAFACTS_MIS_734",
+        "proposed_label": "REFUTED",
+        "evidence_summary": "نفت رئاسة مدغشقر التصريحات المنسوبة إلى الرئيس بشأن عرض منظمة الصحة العالمية عشرين مليون دولار لإضافة مواد سامة إلى المشروب العشبي المروج لعلاج كورونا.",
+        "evidence_sources": [
+          "https://factuel.afp.com/loms-propose-20-millions-de-dollars-madagascar-pour-empoisonner-une-tisane-censee-guerir-le"
+        ],
+        "annotation_reason": "AFP contacted the Madagascan presidency, which explicitly denied the attributed statements. The reported product was a herbal drink rather than a validated vaccine.",
+        "evidence_scope": "May 2020 reporting and the presidential office's denial reported by AFP.",
+        "limitations": "The presidency's response is represented through AFP reporting. Independent human review remains pending."
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_AFP_905",
+        "presentation_context": "تداول تصريح مقتطع يوحي بأن مدير شركة فايزر لا يرى ضرورة لتلقي اللقاح.",
+        "evidence_summary": "أوضح مدير شركة فايزر في مقابلة في ديسمبر 2020 أنه ينوي تلقي اللقاح عند حلول دوره وفق أولويات التطعيم.",
+        "missing_context": "تأجيل التطعيم كان مرتبطاً بأولوية الفئات الأكثر عرضة للخطر، وليس رفض اللقاح.",
+        "evidence_sources": [
+          "https://factcheck.afp.com/pfizers-ceo-said-he-will-get-covid-19-jab-when-its-his-rightful-turn",
+          "https://www.factcheck.org/2021/03/scicheck-pfizer-ceo-got-vaccinated-contrary-to-claim-in-video/"
+        ],
+        "context_type": "OMITTED_ELIGIBILITY_CONDITION"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_FAT_1351",
+        "presentation_context": "نُشرت صورة الطفل مروان باعتبارها دليلاً على عبوره الحدود بمفرده.",
+        "evidence_summary": "كان الطفل ضمن مجموعة من اللاجئين وانفصل عن أسرته مؤقتاً أثناء عبور الحدود، ثم ساعده موظفو الأمم المتحدة.",
+        "missing_context": "لم يكن الطفل يقوم برحلة اللجوء كاملة بمفرده، وكانت أسرته بالقرب منه.",
+        "evidence_sources": [
+          "https://www.theguardian.com/world/2014/feb/18/image-syrian-boy-desert-un-refugees-tweet",
+          "https://www.independent.co.uk/news/world/middle-east/syria-crisis-image-of-fouryearold-boy-marwan-crossing-into-jordan-captures-plight-of-refugees-9136290.html"
+        ],
+        "context_type": "OMITTED_EVENT_CONTEXT"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_MIS_2165",
+        "presentation_context": "تداول خبر المكافأة المالية بما يوحي بأنها إجراء دائم لجميع المواليد.",
+        "evidence_summary": "أُعلن عن مكافأة قدرها مئة ألف روبل مرتبطة بمواليد مناسبة دينية محددة في أكتوبر 2020.",
+        "missing_context": "المكافأة مرتبطة بفترة ومناسبة محددتين وليست سياسة دائمة.",
+        "evidence_sources": [
+          "https://meduza.io/en/news/2020/10/28/kadyrov-s-foundation-offers-payments-for-families-that-name-newborns-after-islamic-prophet",
+          "https://www.interfax.ru/russia/734613"
+        ],
+        "context_type": "OMITTED_TEMPORAL_RESTRICTION"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_MIS_2405",
+        "presentation_context": "تداول جزء قصير من تصريح مسؤول ملف كورونا في الأردن دون السؤال والسياق الكامل.",
+        "evidence_summary": "جاء التصريح في سياق الإجابة عن سؤال يتعلق بمدى اختلاف الفيروس في الأردن واستجابة الأردنيين للقاح مقارنة بالسكان في الدول الأخرى.",
+        "missing_context": "كان المقصود مقارنة الاستجابة للقاح بين السكان في الأردن وبقية دول العالم.",
+        "evidence_sources": [
+          "https://www.misbar.com/factcheck/2020/12/15/خبر-انتقائي-عن-استجابة-الأردنيين-للقاح-كورونا"
+        ],
+        "context_type": "SELECTIVE_QUOTATION"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_AFP_416",
+        "presentation_context": "تداول مقطع مصور باعتباره فتوى صادرة عن رجل دين.",
+        "evidence_summary": "كان المتحدث يعرض مثالاً على آراء دينية ينتقدها، ولم يكن يطرحها باعتبارها رأياً يؤيده.",
+        "missing_context": "حُذف السياق الذي يوضح أن المتحدث كان ينتقد هذه الآراء.",
+        "evidence_sources": [
+          "https://factcheckarabic.afp.com/CHEIKH%20aNWAR%20MOUSSAAD%206-20"
+        ],
+        "context_type": "REMOVED_SPEAKER_INTENTION"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_MIS_949",
+        "presentation_context": "ركز الخبر المتداول على السياح الجزائريين دون توضيح نطاق الإجراءات.",
+        "evidence_summary": "أُعلنت إجراءات صحية احترازية لدخول السياح الأجانب إلى تونس خلال جائحة كورونا في يونيو 2020.",
+        "missing_context": "الإجراءات المعلنة لم تكن موجهة إلى السياح الجزائريين وحدهم.",
+        "evidence_sources": [
+          "https://www.misbar.com/factcheck/2020/06/17/تونس-تفرض-على-السياح-الجزائريين-شهادة-عدم-الإصابة-بكورونا-خبر-انتقائي"
+        ],
+        "context_type": "SELECTIVE_POPULATION_SCOPE"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_AFP_57",
+        "presentation_context": "تداول مقطع مختصر من مقابلة سياسية باعتباره إساءة عامة للشعب التونسي.",
+        "evidence_summary": "ناقشت المقابلة مظاهر الفساد والمشكلات الاجتماعية وربط المتحدث هذه المشكلات بطبيعة النظام السياسي.",
+        "missing_context": "تضمن الحديث الكامل تفسيراً سياسياً للمشكلات بدلاً من اعتبارها صفات متأصلة في الشعب التونسي.",
+        "evidence_sources": [
+          "https://factcheckarabic.afp.com/Tunis82019"
+        ],
+        "context_type": "SELECTIVE_QUOTATION"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 68,
+      "notebook_variable": "context_assessments",
+      "record": {
+        "record_id": "ARAFACTS_AFP_6",
+        "presentation_context": "تداول خبر يوحي بأن قانون نيويورك يسمح بالإجهاض المتأخر دون قيود.",
+        "evidence_summary": "يسمح قانون ولاية نيويورك بالإجهاض بعد الأسبوع الرابع والعشرين في حالات عدم قابلية الجنين للحياة أو عند ضرورة حماية حياة الحامل أو صحتها.",
+        "missing_context": "توجد شروط قانونية محددة للإجهاض بعد الأسبوع الرابع والعشرين.",
+        "evidence_sources": [
+          "https://www.health.ny.gov/health_care/abortion_services/",
+          "https://www.factcheck.org/2019/02/addressing-new-yorks-new-abortion-law/"
+        ],
+        "context_type": "OMITTED_LEGAL_CONDITIONS"
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 96,
+      "notebook_variable": "additional_assessments",
+      "record": {
+        "record_id": "ARAFACTS_MIS_2782",
+        "proposed_label": "MISLEADING_CONTEXT",
+        "proposed_evidence_summary": "صنف تقرير Sensor Tower تطبيق تيليغرام في المرتبة الأولى عالمياً خلال يناير 2021 ضمن التطبيقات غير المخصصة للألعاب.",
+        "proposed_evidence_sources": [
+          "https://sensortower.com/blog/top-apps-worldwide-january-2021-by-downloads"
+        ],
+        "missing_context": "التصنيف يستثني تطبيقات الألعاب.",
+        "context_type": "OMITTED_RANKING_SCOPE",
+        "annotation_reason": "The claim generalizes a ranking restricted to non-gaming applications.",
+        "evidence_limitations": "The complete original publications require independent inspection."
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 96,
+      "notebook_variable": "additional_assessments",
+      "record": {
+        "record_id": "ARAFACTS_FAT_1348",
+        "proposed_label": "MISLEADING_CONTEXT",
+        "proposed_evidence_summary": "تصاميم أرض العمالقة هي تصاميم هندسية مقترحة لأبراج الكهرباء على هيئة البشر. لم تكن الصور المتداولة صوراً لأبراج منفذة وقت انتشار الادعاء.",
+        "proposed_evidence_sources": [
+          "https://factcheck.afp.com/doc.afp.com.9WY262",
+          "https://www.metalocus.es/en/news/land-giants-winner-bsa"
+        ],
+        "missing_context": "الصور لتصاميم مقترحة وليست لأبراج منفذة على أرض الواقع.",
+        "context_type": "PROPOSAL_PRESENTED_AS_REALITY",
+        "annotation_reason": "The architectural designs were real, but presenting them as completed structures would create a misleading impression.",
+        "evidence_limitations": "The label depends on the original visual presentation implying actual construction."
+      },
+      "review_history": "NOT_RECOVERED"
+    },
+    {
+      "notebook_cell_index": 96,
+      "notebook_variable": "additional_assessments",
+      "record": {
+        "record_id": "ARAFACTS_AFP_113",
+        "proposed_label": "MISLEADING_CONTEXT",
+        "proposed_evidence_summary": "أهدت مصر معبد ديبود إلى إسبانيا عام 1968 تقديراً لمساهمتها في جهود إنقاذ المعابد والآثار المصرية المهددة بالغرق.",
+        "proposed_evidence_sources": [
+          "https://directoriomuseos.mcu.es/dirmuseos/mostrarDetalleMuseo.do?idMuseo=902&orderBy=&orderType=&pag=0&pestania=descripcion"
+        ],
+        "missing_context": "إهداء المعبد كان تقديراً للمساهمة في إنقاذ الآثار المصرية.",
+        "context_type": "OMITTED_HISTORICAL_CONTEXT",
+        "annotation_reason": "The donation occurred, but its historical purpose may have been omitted from the original presentation.",
+        "evidence_limitations": "The literal claim is factually supported. The misleading label requires confirmation that the omitted context materially changed the original presentation."
+      },
+      "review_history": "NOT_RECOVERED"
+    }
+  ]
+}
