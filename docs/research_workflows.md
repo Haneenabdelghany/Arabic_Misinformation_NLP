@@ -53,15 +53,6 @@ subset, source revision, sample IDs, and hashes; its
 [dataset card](https://huggingface.co/datasets/google/fleurs) states CC BY 4.0.
 The audio files are existing fixtures, not proof of Arabic ASR accuracy.
 
-The held-out ASR comparison in section 10 uses the tracked
-`results/asr_final_heldout_evaluation.json` and works in text-only mode.
-Playback needs the original `audio/fleurs_ar_eg_optimization/optimization_manifest.json`
-and its recordings. They are not included in this checkout or interchangeable
-with the baseline fixtures under `audio/fleurs_ar_eg`. Recover the original
-files and verify their hashes against the saved evidence before using them
-for reproduction. The [pinned FLEURS source Parquet](https://huggingface.co/datasets/google/fleurs/resolve/6989e5bd2dc37546a93ae5d857bc04325e6a3738/ar_eg/test-00000-of-00001.parquet)
-is an upstream input, not a copy of the missing manifest or its curated audio.
-
 ## Protected local artifacts
 
 The owner snapshot and its verified backup retain all original files. The
