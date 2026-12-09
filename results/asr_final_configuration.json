@@ -1,0 +1,20 @@
+{
+    "primary_model": "large-v3",
+    "device": "cuda",
+    "compute_type": "float16",
+    "beam_size": 5,
+    "temperature": 0.0,
+    "vad_filter": false,
+    "condition_on_previous_text": false,
+    "language": "ar",
+    "cpu_fallback_model": "small",
+    "cpu_fallback_compute_type": "int8",
+    "selection_partition": "development",
+    "development_WER_percent": 14.56,
+    "development_CER_percent": 4.41,
+    "development_noise_WER_percent": 40.1,
+    "adaptive_cross_model_routing": false,
+    "user_confirmation_required": true,
+    "agent_recovery_integration_tested": false,
+    "evaluation_manifest_sha256": "3735b31cdd299b009195cd993d916825753189831c1059410cf0e3f47ba79908"
+}

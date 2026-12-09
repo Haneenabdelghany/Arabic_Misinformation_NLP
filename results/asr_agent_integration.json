@@ -1,0 +1,1020 @@
+{
+    "primary_model": "large-v3",
+    "primary_device": "cuda",
+    "primary_compute_type": "float16",
+    "fallback_model": "small",
+    "configuration_sha256": "a0934fcc8fc0c5f63de3d7cf673e3d9587e0cab940d2358a85415f1392a98fba",
+    "public_interface": "run_input_agent_v3",
+    "confirmation_interface": "confirm_audio_claim",
+    "tests": [
+        {
+            "test": "Written Arabic routing",
+            "passed": true
+        },
+        {
+            "test": "Arabic negation preservation",
+            "passed": true
+        },
+        {
+            "test": "No GPU initialization for written input",
+            "passed": true
+        },
+        {
+            "test": "Invalid input: ",
+            "passed": true
+        },
+        {
+            "test": "Invalid input: None",
+            "passed": true
+        },
+        {
+            "test": "Invalid input: Hello world",
+            "passed": true
+        },
+        {
+            "test": "Invalid input: nonexistent_audio.wav",
+            "passed": true
+        },
+        {
+            "test": "Invalid input: unsupported_document.pdf",
+            "passed": true
+        },
+        {
+            "test": "Real Large-v3 GPU inference",
+            "passed": true
+        },
+        {
+            "test": "GPU audio confirmation gate",
+            "passed": true
+        },
+        {
+            "test": "Forced CPU compatibility mode",
+            "passed": true
+        },
+        {
+            "test": "GPU initialization failure automatic CPU fallback",
+            "passed": true
+        },
+        {
+            "test": "GPU inference failure automatic CPU fallback",
+            "passed": true
+        },
+        {
+            "test": "Noisy audio cannot bypass confirmation",
+            "passed": true
+        },
+        {
+            "test": "Bounded recovery attempts",
+            "passed": true
+        },
+        {
+            "test": "Automatic recovery triggered",
+            "passed": true
+        },
+        {
+            "test": "Recovery parameters and GPU execution verified",
+            "passed": true
+        },
+        {
+            "test": "Recovery cannot bypass confirmation",
+            "passed": true
+        },
+        {
+            "test": "Simulated explicit confirmation",
+            "passed": true
+        },
+        {
+            "test": "Simulated correction and negation preservation",
+            "passed": true
+        },
+        {
+            "test": "Invalid confirmation rejected",
+            "passed": true
+        },
+        {
+            "test": "Original pending message preserved",
+            "passed": true
+        },
+        {
+            "test": "JSON compatibility",
+            "passed": true
+        },
+        {
+            "test": "Original datasets preserved",
+            "passed": true
+        },
+        {
+            "test": "Frozen ASR configuration unchanged",
+            "passed": true
+        },
+        {
+            "test": "Original CPU model preserved",
+            "passed": true
+        }
+    ],
+    "all_tests_passed": true,
+    "sample_messages": [
+        {
+            "schema_version": "1.0",
+            "message_id": "3d028dd2-0985-47e0-b756-ae9a1b4c88ce",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "TEXT",
+            "status": "READY",
+            "claim": "هذا الدواء ليس فعالا",
+            "next_agent": "CLAIM_VERIFICATION_AGENT",
+            "reason": "Arabic text processed successfully.",
+            "metadata": {
+                "asr_attempts": [],
+                "recovery_triggered": false,
+                "confirmation_required": false,
+                "user_confirmed": false,
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": null,
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "TEXT"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "ARABIC_PREPROCESSING"
+                },
+                {
+                    "action": "VALIDATE_CLAIM",
+                    "passed": true
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                }
+            ],
+            "processing_time_seconds": 0.0044
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "6ddde2e9-7b6c-4bf5-95fb-40457f941a12",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "NEEDS_CONFIRMATION",
+            "claim": null,
+            "next_agent": null,
+            "reason": "Confirm or correct the transcription before claim verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -0.047712055345376335
+                        ],
+                        "no_speech_probabilities": [
+                            0.025115966796875
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "large-v3",
+                        "asr_device": "cuda",
+                        "asr_compute_type": "float16",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": null,
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": true,
+                        "minimum_log_probability": -0.047712055345376335,
+                        "maximum_no_speech_probability": 0.025115966796875,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_05.wav",
+                "audio_duration_seconds": 8.34,
+                "audio_rms": 0.04123408037461014,
+                "selected_attempt": 1,
+                "confirmation_required": true,
+                "user_confirmed": false,
+                "proposed_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "large-v3",
+                    "device": "cuda",
+                    "compute_type": "float16"
+                },
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                }
+            ],
+            "processing_time_seconds": 5.3578
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "6527aee3-71fa-438a-ad73-d10e3bf974d6",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "NEEDS_CONFIRMATION",
+            "claim": null,
+            "next_agent": null,
+            "reason": "Confirm or correct the transcription before claim verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -0.19719830373438393
+                        ],
+                        "no_speech_probabilities": [
+                            0.029233602806925774
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "small",
+                        "asr_device": "cpu",
+                        "asr_compute_type": "int8_float32",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": "CPU_MODE_REQUESTED",
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": true,
+                        "minimum_log_probability": -0.19719830373438393,
+                        "maximum_no_speech_probability": 0.029233602806925774,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_05.wav",
+                "audio_duration_seconds": 8.34,
+                "audio_rms": 0.04123408037461014,
+                "selected_attempt": 1,
+                "confirmation_required": true,
+                "user_confirmed": false,
+                "proposed_claim": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "small",
+                    "device": "cpu",
+                    "compute_type": "int8_float32"
+                },
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                }
+            ],
+            "processing_time_seconds": 2.1152
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "275549ab-2d9d-4c9f-b1fb-fd10c7428d02",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "NEEDS_CONFIRMATION",
+            "claim": null,
+            "next_agent": null,
+            "reason": "Confirm or correct the transcription before claim verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "بصفة رياضيين شاملة من كل النمو التسلق وإن الموطن يلي بكثير جيد فالتباح والحبس بمكافحة طويلة واستخدام قوة خمسة أضعاف طويلة الإنسان",
+                        "language": "ar",
+                        "segment_count": 2,
+                        "log_probabilities": [
+                            -0.49590776080176946,
+                            -0.49590776080176946
+                        ],
+                        "no_speech_probabilities": [
+                            0.02423095703125,
+                            0.02423095703125
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "large-v3",
+                        "asr_device": "cuda",
+                        "asr_compute_type": "float16",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": null,
+                        "normalized_claim": "بصفة رياضيين شاملة من كل النمو التسلق وإن الموطن يلي بكثير جيد فالتباح والحبس بمكافحة طويلة واستخدام قوة خمسة أضعاف طويلة الإنسان",
+                        "reliable": true,
+                        "minimum_log_probability": -0.49590776080176946,
+                        "maximum_no_speech_probability": 0.02423095703125,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_10.wav",
+                "audio_duration_seconds": 10.92,
+                "audio_rms": 0.18963090080489686,
+                "selected_attempt": 1,
+                "confirmation_required": true,
+                "user_confirmed": false,
+                "proposed_claim": "بصفة رياضيين شاملة من كل النمو التسلق وإن الموطن يلي بكثير جيد فالتباح والحبس بمكافحة طويلة واستخدام قوة خمسة أضعاف طويلة الإنسان",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "large-v3",
+                    "device": "cuda",
+                    "compute_type": "float16"
+                },
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                }
+            ],
+            "processing_time_seconds": 1.578
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "4e745a3d-33f7-4aaf-a80a-63c4840ce9bc",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "NEEDS_CONFIRMATION",
+            "claim": null,
+            "next_agent": null,
+            "reason": "Confirm or correct the transcription before claim verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -5.0
+                        ],
+                        "no_speech_probabilities": [
+                            0.025115966796875
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "large-v3",
+                        "asr_device": "cuda",
+                        "asr_compute_type": "float16",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": null,
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": false,
+                        "minimum_log_probability": -5.0,
+                        "maximum_no_speech_probability": 0.025115966796875,
+                        "reliability_status": "LOW_RELIABILITY",
+                        "reasons": [
+                            "Low segment log probability."
+                        ]
+                    },
+                    {
+                        "attempt": 2,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -0.04113188412572656
+                        ],
+                        "no_speech_probabilities": [
+                            0.00780487060546875
+                        ],
+                        "beam_size": 10,
+                        "vad_filter": true,
+                        "asr_model": "large-v3",
+                        "asr_device": "cuda",
+                        "asr_compute_type": "float16",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": null,
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": true,
+                        "minimum_log_probability": -0.04113188412572656,
+                        "maximum_no_speech_probability": 0.00780487060546875,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": true,
+                "audio_file": "sample_05.wav",
+                "audio_duration_seconds": 8.34,
+                "audio_rms": 0.04123408037461014,
+                "selected_attempt": 2,
+                "confirmation_required": true,
+                "user_confirmed": false,
+                "proposed_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "large-v3",
+                    "device": "cuda",
+                    "compute_type": "float16"
+                },
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "LOW_RELIABILITY"
+                },
+                {
+                    "action": "RECOVER_TRANSCRIPTION",
+                    "strategy": "LARGER_BEAM_AND_VAD"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 2,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                }
+            ],
+            "processing_time_seconds": 1.9172
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "6ddde2e9-7b6c-4bf5-95fb-40457f941a12",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "READY",
+            "claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+            "next_agent": "CLAIM_VERIFICATION_AGENT",
+            "reason": "User-confirmed Arabic claim is ready for verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -0.047712055345376335
+                        ],
+                        "no_speech_probabilities": [
+                            0.025115966796875
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "large-v3",
+                        "asr_device": "cuda",
+                        "asr_compute_type": "float16",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": null,
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": true,
+                        "minimum_log_probability": -0.047712055345376335,
+                        "maximum_no_speech_probability": 0.025115966796875,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_05.wav",
+                "audio_duration_seconds": 8.34,
+                "audio_rms": 0.04123408037461014,
+                "selected_attempt": 1,
+                "confirmation_required": false,
+                "user_confirmed": true,
+                "proposed_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "large-v3",
+                    "device": "cuda",
+                    "compute_type": "float16"
+                },
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false,
+                "transcription_corrected": false
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                },
+                {
+                    "action": "USER_CONFIRMED_CLAIM",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "AUTHORIZE_HANDOFF",
+                    "result": "READY"
+                }
+            ],
+            "processing_time_seconds": 5.3578
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "275549ab-2d9d-4c9f-b1fb-fd10c7428d02",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "READY",
+            "claim": "هذا الدواء ليس فعالا",
+            "next_agent": "CLAIM_VERIFICATION_AGENT",
+            "reason": "User-confirmed Arabic claim is ready for verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "بصفة رياضيين شاملة من كل النمو التسلق وإن الموطن يلي بكثير جيد فالتباح والحبس بمكافحة طويلة واستخدام قوة خمسة أضعاف طويلة الإنسان",
+                        "language": "ar",
+                        "segment_count": 2,
+                        "log_probabilities": [
+                            -0.49590776080176946,
+                            -0.49590776080176946
+                        ],
+                        "no_speech_probabilities": [
+                            0.02423095703125,
+                            0.02423095703125
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "large-v3",
+                        "asr_device": "cuda",
+                        "asr_compute_type": "float16",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": null,
+                        "normalized_claim": "بصفة رياضيين شاملة من كل النمو التسلق وإن الموطن يلي بكثير جيد فالتباح والحبس بمكافحة طويلة واستخدام قوة خمسة أضعاف طويلة الإنسان",
+                        "reliable": true,
+                        "minimum_log_probability": -0.49590776080176946,
+                        "maximum_no_speech_probability": 0.02423095703125,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_10.wav",
+                "audio_duration_seconds": 10.92,
+                "audio_rms": 0.18963090080489686,
+                "selected_attempt": 1,
+                "confirmation_required": false,
+                "user_confirmed": true,
+                "proposed_claim": "بصفة رياضيين شاملة من كل النمو التسلق وإن الموطن يلي بكثير جيد فالتباح والحبس بمكافحة طويلة واستخدام قوة خمسة أضعاف طويلة الإنسان",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "large-v3",
+                    "device": "cuda",
+                    "compute_type": "float16"
+                },
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false,
+                "transcription_corrected": true
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                },
+                {
+                    "action": "USER_CONFIRMED_CLAIM",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "AUTHORIZE_HANDOFF",
+                    "result": "READY"
+                }
+            ],
+            "processing_time_seconds": 1.578
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "6ddde2e9-7b6c-4bf5-95fb-40457f941a12",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "NEEDS_CONFIRMATION",
+            "claim": null,
+            "next_agent": null,
+            "reason": "Input must contain text.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -0.047712055345376335
+                        ],
+                        "no_speech_probabilities": [
+                            0.025115966796875
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "large-v3",
+                        "asr_device": "cuda",
+                        "asr_compute_type": "float16",
+                        "hardware_fallback_used": false,
+                        "fallback_reason": null,
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": true,
+                        "minimum_log_probability": -0.047712055345376335,
+                        "maximum_no_speech_probability": 0.025115966796875,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_05.wav",
+                "audio_duration_seconds": 8.34,
+                "audio_rms": 0.04123408037461014,
+                "selected_attempt": 1,
+                "confirmation_required": true,
+                "user_confirmed": false,
+                "proposed_claim": "إن عرض الصوت والضوء الهرمي واحدا من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "large-v3",
+                    "device": "cuda",
+                    "compute_type": "float16"
+                },
+                "hardware_fallback_events": [],
+                "hardware_fallback_used": false
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                },
+                {
+                    "action": "VALIDATE_CONFIRMED_TEXT",
+                    "result": "FAILED"
+                }
+            ],
+            "processing_time_seconds": 5.3578
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "1038a666-4725-432f-b9b8-f00d0f606744",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "NEEDS_CONFIRMATION",
+            "claim": null,
+            "next_agent": null,
+            "reason": "Confirm or correct the transcription before claim verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -0.19719830373438393
+                        ],
+                        "no_speech_probabilities": [
+                            0.029233602806925774
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "small",
+                        "asr_device": "cpu",
+                        "asr_compute_type": "int8_float32",
+                        "hardware_fallback_used": true,
+                        "fallback_reason": "GPU_ERROR:RuntimeError",
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": true,
+                        "minimum_log_probability": -0.19719830373438393,
+                        "maximum_no_speech_probability": 0.029233602806925774,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_05.wav",
+                "audio_duration_seconds": 8.34,
+                "audio_rms": 0.04123408037461014,
+                "selected_attempt": 1,
+                "confirmation_required": true,
+                "user_confirmed": false,
+                "proposed_claim": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "small",
+                    "device": "cpu",
+                    "compute_type": "int8_float32"
+                },
+                "hardware_fallback_events": [
+                    "GPU_ERROR:RuntimeError"
+                ],
+                "hardware_fallback_used": true
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                }
+            ],
+            "processing_time_seconds": 1.6734
+        },
+        {
+            "schema_version": "1.0",
+            "message_id": "3981ad26-84c6-4805-85df-9dd5d1c1fcff",
+            "agent": "INPUT_AND_DATA_AGENT",
+            "input_type": "AUDIO",
+            "status": "NEEDS_CONFIRMATION",
+            "claim": null,
+            "next_agent": null,
+            "reason": "Confirm or correct the transcription before claim verification.",
+            "metadata": {
+                "asr_attempts": [
+                    {
+                        "attempt": 1,
+                        "raw_transcription": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "language": "ar",
+                        "segment_count": 1,
+                        "log_probabilities": [
+                            -0.19719830373438393
+                        ],
+                        "no_speech_probabilities": [
+                            0.029233602806925774
+                        ],
+                        "beam_size": 5,
+                        "vad_filter": false,
+                        "asr_model": "small",
+                        "asr_device": "cpu",
+                        "asr_compute_type": "int8_float32",
+                        "hardware_fallback_used": true,
+                        "fallback_reason": "GPU_ERROR:RuntimeError",
+                        "normalized_claim": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                        "reliable": true,
+                        "minimum_log_probability": -0.19719830373438393,
+                        "maximum_no_speech_probability": 0.029233602806925774,
+                        "reliability_status": "ACCEPTABLE",
+                        "reasons": []
+                    }
+                ],
+                "recovery_triggered": false,
+                "audio_file": "sample_05.wav",
+                "audio_duration_seconds": 8.34,
+                "audio_rms": 0.04123408037461014,
+                "selected_attempt": 1,
+                "confirmation_required": true,
+                "user_confirmed": false,
+                "proposed_claim": "إن عرض الصوت والضوء الهرمي واحد من أمتع الأشياء الموجودة بالمنطقة للأطفال",
+                "previous_status": "READY",
+                "agent_implementation_version": "3.0",
+                "selected_asr_backend": {
+                    "model": "small",
+                    "device": "cpu",
+                    "compute_type": "int8_float32"
+                },
+                "hardware_fallback_events": [
+                    "GPU_ERROR:RuntimeError"
+                ],
+                "hardware_fallback_used": true
+            },
+            "execution_trace": [
+                {
+                    "action": "RECOGNIZE_INPUT",
+                    "result": "AUDIO"
+                },
+                {
+                    "action": "SELECT_TOOL",
+                    "tool": "WHISPER_ASR"
+                },
+                {
+                    "action": "DECODE_AUDIO",
+                    "result": "SUCCESS"
+                },
+                {
+                    "action": "VALIDATE_AUDIO",
+                    "result": "PASSED"
+                },
+                {
+                    "action": "ASSESS_TRANSCRIPTION",
+                    "attempt": 1,
+                    "result": "ACCEPTABLE"
+                },
+                {
+                    "action": "PREPARE_HANDOFF",
+                    "result": "READY"
+                },
+                {
+                    "action": "REQUIRE_USER_CONFIRMATION",
+                    "result": "HANDOFF_BLOCKED"
+                }
+            ],
+            "processing_time_seconds": 1.6407
+        }
+    ],
+    "simulated_confirmation": true,
+    "simulated_gpu_failures": true,
+    "simulated_recovery_trigger": true,
+    "live_multi_agent_integration": false,
+    "additional_model_training": false
+}
