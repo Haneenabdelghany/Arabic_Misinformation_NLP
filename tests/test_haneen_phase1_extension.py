@@ -162,7 +162,7 @@ class ExtensionTests(unittest.TestCase):
 
 
 def notebook_review_functions():
-    notebook_path = Path(__file__).resolve().parents[1] / "Data_and_Speech_Pipeline.ipynb"
+    notebook_path = Path(__file__).resolve().parents[1] / "Data_and_Speech_Pipeline_Reorganized.ipynb"
     notebook = json.loads(notebook_path.read_text(encoding="utf-8"))
     cells = {cell.get("id"): cell for cell in notebook["cells"]}
     namespace = {"__name__": "__notebook_review_test__"}

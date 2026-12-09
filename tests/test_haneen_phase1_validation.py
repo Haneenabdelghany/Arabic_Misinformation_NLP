@@ -7,6 +7,11 @@ import haneen_phase1_validation as validation
 
 
 class ValidationTests(unittest.TestCase):
+    def test_preprocessor_reads_reorganized_notebook(self):
+        root = Path(__file__).resolve().parents[1]
+        result = validation.preprocessing_checks(root, {})
+        self.assertTrue(all(probe["passed"] for probe in result["probes"]), result["probes"])
+
     def test_normalized_pair_leakage_with_different_ids_across_tasks(self):
         first = {"record_id": "a", "claim": "\u0646\u064e\u0635", "document": "document", "group_id": "g1"}
         second = {"record_id": "b", "claim": "\u0646\u0635", "document": "document", "group_id": "g2"}

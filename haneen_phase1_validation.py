@@ -86,7 +86,7 @@ def duplicate_count(values):
 
 
 def read_preprocessor(notebook_path):
-    """Extract the original function and its dependencies without running other cells."""
+    """Extract notebook preprocessing definitions without running other cells."""
     import pandas as pd
 
     notebook = json.loads(notebook_path.read_text(encoding="utf-8"))
@@ -95,8 +95,6 @@ def read_preprocessor(notebook_path):
         if cell.get("cell_type") != "code":
             continue
         source = "".join(cell.get("source", []))
-        if "def preprocess_arabic_text" not in source and "def is_missing_value" not in source:
-            continue
         tree = ast.parse(source)
         for node in tree.body:
             if isinstance(node, ast.FunctionDef) and node.name in {"preprocess_arabic_text", "is_missing_value"}:
@@ -111,7 +109,7 @@ def read_preprocessor(notebook_path):
              "is_missing_value", "preprocess_arabic_text")
     missing = [name for name in names if name not in nodes]
     if missing:
-        raise ValueError(f"Original preprocessing definitions not found: {missing}")
+        raise ValueError(f"Notebook preprocessing definitions not found: {missing}")
     namespace = {"pd": pd, "re": re, "unicodedata": unicodedata}
     module = ast.fix_missing_locations(ast.Module(body=[nodes[name] for name in names], type_ignores=[]))
     exec(compile(module, str(notebook_path), "exec"), namespace)
@@ -119,7 +117,7 @@ def read_preprocessor(notebook_path):
 
 
 def preprocessing_checks(root, records):
-    preprocess = read_preprocessor(root / "Data_and_Speech_Pipeline.ipynb")
+    preprocess = read_preprocessor(root / "Data_and_Speech_Pipeline_Reorganized.ipynb")
     cases = [
         ("presentation_forms", "ﺍﻟﻠﻘﺎﺡ آمن", "اللقاح آمن"),
         ("tatweel", "الـلقاح آمن", "اللقاح آمن"),
@@ -336,7 +334,7 @@ def relationship_checks(records):
 def run_validation(root=None, save=True):
     root = Path(root or Path.cwd()).resolve()
     metadata_path = root / "data" / "splits" / "dataset_metadata.json"
-    notebook_path = root / "Data_and_Speech_Pipeline.ipynb"
+    notebook_path = root / "Data_and_Speech_Pipeline_Reorganized.ipynb"
     if not notebook_path.is_file():
         raise FileNotFoundError(f"Run from the project directory containing {notebook_path.name}: {root}")
     if not metadata_path.is_file():

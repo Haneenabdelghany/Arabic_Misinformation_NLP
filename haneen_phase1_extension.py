@@ -193,7 +193,7 @@ def arafacts_pool(root):
 
 def verified_pool(root):
     originals = source_lookup(root)
-    preprocess = read_preprocessor(root / "Data_and_Speech_Pipeline.ipynb")
+    preprocess = read_preprocessor(root / "Data_and_Speech_Pipeline_Reorganized.ipynb")
     pool, mappings, transitions = [], [], Counter()
     input_hashes = {}
     for name, _, _ in SOURCE_FILES.values():
@@ -262,7 +262,7 @@ def verified_pool(root):
 
 
 def notebook_proposals(root):
-    notebook = json.loads((root / "Data_and_Speech_Pipeline.ipynb").read_text(encoding="utf-8"))
+    notebook = json.loads((root / "Data_and_Speech_Pipeline_Reorganized.ipynb").read_text(encoding="utf-8"))
     wanted = {"batch_decisions", "context_assessments", "additional_assessments"}
     recovered = []
     for index, cell in enumerate(notebook["cells"]):

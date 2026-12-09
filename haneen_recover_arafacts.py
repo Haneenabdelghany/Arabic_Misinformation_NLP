@@ -24,12 +24,12 @@ def recover_arafacts(root=ROOT):
     source = directory / "train-00000-of-00001-09119bcab074e0b9.parquet"
     if sha256(source) != SOURCE_SHA256:
         raise ValueError(f"Unexpected AraFacts parquet fingerprint: {source}")
-    notebook = json.loads((root / "Data_and_Speech_Pipeline.ipynb").read_text(encoding="utf-8"))
+    notebook = json.loads((root / "Data_and_Speech_Pipeline_Reorganized.ipynb").read_text(encoding="utf-8"))
     nodes = []
     for cell in notebook["cells"]:
-        text = "".join(cell.get("source", []))
-        if cell.get("cell_type") != "code" or "def diagnose_encoding" not in text:
+        if cell.get("cell_type") != "code":
             continue
+        text = "".join(cell.get("source", []))
         for node in ast.parse(text).body:
             if isinstance(node, ast.Assign) and any(
                 isinstance(target, ast.Name) and target.id == "encoding_markers" for target in node.targets
@@ -38,7 +38,7 @@ def recover_arafacts(root=ROOT):
             elif isinstance(node, ast.FunctionDef) and node.name in {"contains_arabic_letters", "diagnose_encoding"}:
                 nodes.append(node)
     if len(nodes) != 3:
-        raise ValueError("The original notebook encoding-repair definitions were not found uniquely.")
+        raise ValueError("Notebook encoding-repair definitions were not found uniquely.")
     namespace = {"re": re, "unicodedata": unicodedata}
     exec(compile(ast.fix_missing_locations(ast.Module(body=nodes, type_ignores=[])), "notebook", "exec"), namespace)
     source_frame = pd.read_parquet(source)

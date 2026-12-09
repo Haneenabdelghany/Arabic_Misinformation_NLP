@@ -20,19 +20,20 @@ for the affected paths and secure-transfer requirement.
 
 | Path | Purpose |
 |---|---|
-| `Data_and_Speech_Pipeline.ipynb` | Existing integrated data, speech, context, review, and Input & Data Agent workflow; saved outputs are historical. |
+| `Data_and_Speech_Pipeline_Reorganized.ipynb` | Integrated data, speech, context, review, and Input & Data Agent workflow; saved outputs are historical. |
 | `haneen_phase1_validation.py` | Dataset, label, relationship, preprocessing, and leakage checks. |
-| `haneen_phase1_extension.py` | Testable provenance and review helpers; the notebook is the authority for its newer review interface. |
+| `haneen_phase1_extension.py` | Testable provenance and Human Review workflow helpers. |
 | `haneen_recover_arafacts.py` | Checksum-guarded source reconstruction; do not run it as part of routine validation. |
 | `data\raw`, `data\recovered`, `data\processed`, `data\splits` | Source, provenance, derived artifacts, and existing split assignments. Some protected files are local-only. |
 | `data\annotations`, `Human_Review_Package.zip` | Existing review material; do not submit or rebuild reviews during setup. |
 | `audio\fleurs_ar_eg`, `results`, `reports` | Existing audio fixtures, results, and dated historical evidence. |
 | `tests` | Independent dataset and Human Review unit tests. |
 
-The notebook remains at its original path because its cells and supporting
-tests rely on existing names and paths. It has not been split or rewritten.
-See [research workflows](docs/research_workflows.md) for section boundaries,
-data provenance, taxonomy, and safe execution guidance.
+The reorganized notebook replaces the original filename. It separates imports,
+configuration, and research sections while retaining historical outputs.
+See [the refactoring report](NOTEBOOK_REFACTORING_REPORT.md) and
+[research workflows](docs/research_workflows.md) for limitations, provenance,
+taxonomy, and safe execution guidance.
 
 ## Environment and validation
 

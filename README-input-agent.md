@@ -46,7 +46,7 @@ Optional NVIDIA GPU dependencies are provided in requirements-gpu-windows.txt.
 
 ## Usage
 
-Main notebook: Data_and_Speech_Pipeline.ipynb
+Main notebook: Data_and_Speech_Pipeline_Reorganized.ipynb
 
 Keep RUN_ASR_RESEARCH = False for standard deployment.
 

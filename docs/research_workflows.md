@@ -2,18 +2,23 @@
 
 ## Existing workflow boundaries
 
-`Data_and_Speech_Pipeline.ipynb` is the single existing integrated notebook.
-Its 131 cells and 317 saved output objects were retained. Splitting or moving
-it would change paths and execution state dependencies, so the existing
-workflow is documented rather than duplicated or rewritten.
+`Data_and_Speech_Pipeline_Reorganized.ipynb` is the current integrated notebook.
+It has 13 research sections and preserves the earlier notebook's saved outputs
+as historical evidence; no results were regenerated during reorganization.
+The original notebook filename was removed at the owner's request. See
+[`NOTEBOOK_REFACTORING_REPORT.md`](../NOTEBOOK_REFACTORING_REPORT.md) for the
+source checksum, structural changes, and validation limits.
 
-| One-based cells | Workflow | Safe-use boundary |
+| Sections | Workflow | Safe-use boundary |
 |---|---|---|
-| 1-86 | Dataset acquisition, auditing, Arabic preprocessing, annotation preparation, splitting, and exports | Many cells download or write data. Use existing files and assignments; do not rerun preparation or splits. |
-| 87-94 | Speech-to-text and ASR evaluation | Model initialization and evaluation have side effects and checkpoint requirements. Saved results are historical. |
-| 95-111 | Context proposals, NLI-based context analysis, and evaluation collection | Proposals are not independently reviewed labels. Configured model weights and review are prerequisites for actual evaluation. |
-| 112-117 | Haneen Phase 1 validation, provenance, and Human Review | The standalone validator supports `save=False`; review and export cells can write files and must not be run as routine checks. |
-| 118-131 | Shaza Input & Data Agent and tests | The agent depends on existing preprocessing and audio functions. Isolated synthetic tests do not establish ASR accuracy. |
+| 01-02 | Overview, imports, configuration, and environment | Use the documented Python environment; do not rerun package installation. |
+| 03-05 | Dataset acquisition, integrity, and unified construction | Many cells download or write data. Use existing files and assignments; do not rerun preparation. |
+| 06 | Evidence annotation and validation | Review proposals are not approved annotations; do not submit or rebuild reviews. |
+| 07-09 | Arabic preprocessing, exploration, and leakage-aware splitting | Existing split manifests are authoritative; do not regenerate final splits. |
+| 10 | Speech-to-text and ASR research | Model loading and evaluation have side effects and checkpoint requirements; optional research remains guarded. |
+| 11 | Context proposals, NLI, and evaluation collection | Proposals are not independently reviewed labels. Model weights and review are prerequisites for actual evaluation. |
+| 12 | Shaza Input & Data Agent and tests | The agent depends on existing preprocessing and audio functions. Synthetic tests do not establish ASR accuracy. |
+| 13 | Final validation and research summary | Saved findings are historical, not a new end-to-end execution. |
 
 The evidence-related notebook code inspects supplied records and prepares
 batches; it is not evidence that a standalone production retrieval system
