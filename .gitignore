@@ -14,18 +14,8 @@ __pycache__/
 *.key
 *.p12
 
-# Local review submissions, drafts, and internal-only audit material
-data/annotations/haneen_human_review.jsonl
-data/annotations/haneen_human_review_audit.jsonl
-data/annotations/haneen_review_progress.json
-reports/human_review_internal_mapping.json
-reports/human_review_package_audit.md
-
 # Original artifacts containing a withheld private invitation. Keep the
 # original files unchanged and transfer them only through an approved channel.
-data/annotations/haneen_review_sampling_manifest_v2.json
-data/annotations/haneen_review_sampling_manifest_v3.json
-data/annotations/haneen_review_sampling_manifest_v4.json
 data/processed/arafacts_encoding_repaired.csv
 data/processed/canonical_record_index.jsonl
 data/processed/claim_credibility_source_records.jsonl

@@ -1,4 +1,8 @@
-﻿# Arabic Misinformation Detection and Evidence Retrieval
+﻿# Input and Data Agent
+
+The main project entry point is [README.md](README.md). This page is a concise
+agent-specific guide; [ASR configuration](ASR_CONFIGURATION.md) is authoritative
+for the current runtime and reproducibility limits.
 
 ## Input and Data Agent
 
@@ -13,9 +17,14 @@ The agent processes written and spoken Arabic claims and prepares them for verif
 - Autonomous transcription recovery.
 - Mandatory audio confirmation.
 - Structured JSON handoff.
-- Context analysis.
+- Structured handoff to a separate verification workflow; the Input Agent does
+  not itself issue a factual or context verdict.
 
 ## Final ASR Results
+
+These are saved historical results, not a fresh evaluation from this checkout.
+The original optimization manifest and pinned Parquet are currently unavailable;
+see [ASR configuration and reproducibility notes](ASR_CONFIGURATION.md).
 
 | Metric | Before | After |
 |---|---|---|
@@ -36,26 +45,33 @@ The agent processes written and spoken Arabic claims and prepares them for verif
 - Primary model: Whisper Large-v3 GPU FP16.
 - CPU fallback: Whisper Small INT8.
 - Tested GPU: NVIDIA GeForce RTX 5050 Laptop GPU.
-- Maximum logical transcription attempts: 2.
+- Maximum logical transcription attempts: 2 total (the initial call plus one
+  recovery attempt); GPU-to-CPU fallback can add backend work within an attempt.
 
 ## Installation
 
 Use Python 3.12 and the recorded dependencies in requirements.txt.
 
-Optional NVIDIA GPU dependencies are provided in requirements-gpu-windows.txt.
+The four NVIDIA packages in `requirements-gpu-windows.txt` are also included in
+`requirements.txt`; the GPU file alone is not a complete environment.
 
 ## Usage
 
-Main notebook: Data_and_Speech_Pipeline_Reorganized.ipynb
+Main notebook: [current annotated notebook](Data_and_Speech_Pipeline_Reorganized_110_cells.ipynb)
 
-Keep RUN_ASR_RESEARCH = False for standard deployment.
+See [notebook structure](NOTEBOOK_STRUCTURE.md) and
+[ASR configuration](ASR_CONFIGURATION.md) for workflow order, explicit
+initialization, and reproducibility limitations. The former
+`RUN_ASR_RESEARCH` experiment workflow is not in the current notebook.
 
 Public agent functions:
 
 - run_input_agent_v3(user_input)
 - confirm_audio_claim(agent_message, confirmed_text)
 
-Required datasets, test recordings and pretrained models must be available locally.
+Written claims do not need a model. Explicit speech processing requires a
+locally cached CPU checkpoint; call `initialize_speech(use_gpu=True)` to
+request GPU setup. Checkpoints are not downloaded by these loaders.
 
 ## Limitations
 
