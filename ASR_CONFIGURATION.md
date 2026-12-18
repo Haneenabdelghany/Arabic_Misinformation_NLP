@@ -2,7 +2,7 @@
 
 ## Source of truth
 
-In the [current annotated notebook](Data_and_Speech_Pipeline_Reorganized_110_cells.ipynb),
+In the [current annotated notebook](Arabic_Misinformation_Agentic_Pipeline.ipynb),
 the static settings are in cell `020bb03e` and the speech implementation is in
 cell `mig-speech-pipeline`. Shaza's historical implementation reference is
 commit [`edaf122f49c6fe7d93773748ce1771b01f363b0f`](https://github.com/Haneenabdelghany/Arabic_Misinformation_NLP/commit/edaf122f49c6fe7d93773748ce1771b01f363b0f),
@@ -101,7 +101,7 @@ INT8-FP16 on clean audio, and Turbo/Large-v3 GPU FP16 across clean, 0 dB, and
 for model selection. The current notebook reads the saved summary; it does not
 validate the missing optimization manifest or rerun that evaluation.
 
-## Input Agent validation, recovery, and confirmation
+## Input Agent validation, recovery, and abstention
 
 | Setting | Value |
 |---|---:|
@@ -121,11 +121,13 @@ The implementation loops from attempt number 1 through `maximum_attempts`
 inclusive; the value `2` allows one initial call and at most one recovery
 attempt. A GPU-to-CPU fallback
 can also result in more than one backend call within a logical attempt.
-`run_input_agent_v3` delegates to the confirmation-enabled interface. Audio
-transcriptions are proposed, not automatically handed off: `confirm_audio_claim`
-validates a user's confirmed or corrected Arabic text before marking the
-message ready for downstream verification. The agent produces no factual
-verification label and does not itself dispatch a downstream agent.
+The runtime uses `run_input_agent_autonomous`: a transcript that passes the
+reliability checks is handed off directly; one that still fails them after
+recovery returns `ABSTAINED_UNRELIABLE_INPUT`. No person is asked to confirm or
+correct it. `run_input_agent_v3` and `confirm_audio_claim` (the earlier
+confirmation-enabled interface) remain only as legacy helpers and are not called
+by the runtime. The agent produces no factual verification label and does not
+itself dispatch a downstream agent.
 
 The notebook's deployment mapping and module defaults record the selected
 model/device/precision; the removed historical `FINAL_ASR_SETTINGS` is not a

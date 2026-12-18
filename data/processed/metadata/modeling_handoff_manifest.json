@@ -205,7 +205,7 @@
     },
     "data/processed/canonical_record_index.jsonl": {
       "rows": 10285,
-      "sha256": "b765f4357405a79ecce1292c28ae6d911697e9e87d9c69512aea32370b699ac0",
+      "sha256": "43fb863937fa266057c9e48a32cd0e843a808f0aaedabef5e8d2d53a9d61d84f",
       "schema": [
         "canonical_record_id",
         "dataset",
@@ -226,8 +226,7 @@
         "source_csv_row",
         "source_file",
         "source_record_id",
-        "source_split",
-        "weak_factual_label"
+        "source_split"
       ]
     },
     "data/processed/claim_credibility_source_records.jsonl": {

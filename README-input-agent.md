@@ -15,7 +15,7 @@ The agent processes written and spoken Arabic claims and prepares them for verif
 - Automatic GPU and CPU selection.
 - Automatic CPU fallback after GPU failures.
 - Autonomous transcription recovery.
-- Mandatory audio confirmation.
+- Automatic abstention when a transcript stays unreliable (no human confirmation).
 - Structured JSON handoff.
 - Structured handoff to a separate verification workflow; the Input Agent does
   not itself issue a factual or context verdict.
@@ -57,7 +57,7 @@ The four NVIDIA packages in `requirements-gpu-windows.txt` are also included in
 
 ## Usage
 
-Main notebook: [current annotated notebook](Data_and_Speech_Pipeline_Reorganized_110_cells.ipynb)
+Main notebook: [current annotated notebook](Arabic_Misinformation_Agentic_Pipeline.ipynb)
 
 See [notebook structure](NOTEBOOK_STRUCTURE.md) and
 [ASR configuration](ASR_CONFIGURATION.md) for workflow order, explicit
@@ -66,8 +66,10 @@ initialization, and reproducibility limitations. The former
 
 Public agent functions:
 
-- run_input_agent_v3(user_input)
-- confirm_audio_claim(agent_message, confirmed_text)
+- run_input_agent_autonomous(user_input) — runtime path used by the Orchestrator and Supervisor
+
+Legacy helpers kept for earlier ASR experiments (not called by the runtime):
+`run_input_agent_v3(user_input)`, `confirm_audio_claim(agent_message, confirmed_text)`.
 
 Written claims do not need a model. Explicit speech processing requires a
 locally cached CPU checkpoint; call `initialize_speech(use_gpu=True)` to
@@ -76,7 +78,7 @@ request GPU setup. Checkpoints are not downloaded by these loaders.
 ## Limitations
 
 - Severe background noise affects transcription accuracy.
-- User confirmation is mandatory for spoken claims.
+- Spoken claims whose transcript stays below the reliability checks are not analyzed (automatic abstention).
 - No additional model training was performed.
 - Full reproduction on another computer remains unverified.
 - Live multi-agent integration remains pending.

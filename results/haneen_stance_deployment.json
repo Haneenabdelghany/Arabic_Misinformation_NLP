@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "task": "AraStance original four-way article-to-claim stance",
+  "labels": [
+    "Agree",
+    "Disagree",
+    "Discuss",
+    "Unrelated"
+  ],
+  "run_path": "results/haneen_arastance_full_data_20261218T141130608574Z/standard_cross_entropy",
+  "checkpoint_path": "results/haneen_arastance_full_data_20261218T141130608574Z/standard_cross_entropy/best_checkpoint",
+  "selection_metric": "eligible Development macro F1",
+  "best_epoch": 18,
+  "completed_epochs": 20,
+  "validation_macro_f1_pct": 60.89197669206633,
+  "train_rows": 2848,
+  "validation_rows": 111,
+  "train_source_rows_sha256": "e477495906bb382d8f8d2c348403610da24a416863040cd9fcbe31f3b223197e",
+  "validation_source_rows_sha256": "1fb2797c9c0d16d3775b2cfa5b7af2e6a25f07fa87ce43f6cc962944fd972391",
+  "test_used": false,
+  "selection_frozen_before_test": true,
+  "source_integrity_sha256": "b07e9fded7daf0fc074ba83c7a7e8a13d388587c9d0c8fbd3fd63a73e03eb502",
+  "experiment_sha256": "53afe66187480262441f15215ca5af562936087308be2e8b2003db91cbb7f087",
+  "history_sha256": "81447986875768a47669ed07f22c823a7a439ec44f8d784317a43f0123708ddd",
+  "checkpoint_config_sha256": "5a832655ed3b144c9378cab0fb65f7a9c4f4c78e941da7717f2a295eeff9d43a",
+  "weights_sha256": "0bc2cdc8606d36111bae1600c8338fe08c3e8e1f988e05190f8cfc4d72fb109c",
+  "tokenizer_sha256": "f425d552e134c24ff12ec029ace314f6e2a82b0a30780522ce1eab22367099d2",
+  "tokenizer_config_sha256": "a1130bde511e0b8654f0563e97930746c9e84385778ee9ce95f829f4b7359582"
+}

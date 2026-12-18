@@ -1,0 +1,1555 @@
+{
+  "protocol": {
+    "task": "AraStance four-way stance; not factual truth",
+    "base_checkpoint": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c",
+    "labels": [
+      "Agree",
+      "Disagree",
+      "Discuss",
+      "Unrelated"
+    ],
+    "prompts": [
+      "المقال يؤيد الادعاء.",
+      "المقال يعارض الادعاء.",
+      "المقال يناقش الادعاء دون تأييده أو معارضته.",
+      "المقال لا يتعلق بالادعاء."
+    ],
+    "nli_entailment_index": 0,
+    "nli_other_indices": [
+      2,
+      1
+    ],
+    "seed": 42,
+    "batch_size": 16,
+    "device": "cuda",
+    "maximum_length": 256,
+    "bfloat16": true,
+    "tokenizer_sha256": "8ee9aa011170d9aec13ba61f2c683d4a4724132f29748a539364839f9f62fe44",
+    "training_source_rows_sha256": "e477495906bb382d8f8d2c348403610da24a416863040cd9fcbe31f3b223197e",
+    "validation_source_rows": [
+      "validation:16",
+      "validation:31",
+      "validation:49",
+      "validation:50",
+      "validation:51",
+      "validation:67",
+      "validation:68",
+      "validation:69",
+      "validation:82",
+      "validation:99",
+      "validation:100",
+      "validation:101",
+      "validation:102",
+      "validation:103",
+      "validation:104",
+      "validation:152",
+      "validation:153",
+      "validation:182",
+      "validation:183",
+      "validation:184",
+      "validation:185",
+      "validation:186",
+      "validation:246",
+      "validation:247",
+      "validation:252",
+      "validation:253",
+      "validation:254",
+      "validation:255",
+      "validation:256",
+      "validation:257",
+      "validation:258",
+      "validation:259",
+      "validation:260",
+      "validation:264",
+      "validation:265",
+      "validation:266",
+      "validation:267",
+      "validation:273",
+      "validation:274",
+      "validation:275",
+      "validation:276",
+      "validation:277",
+      "validation:278",
+      "validation:279",
+      "validation:280",
+      "validation:281",
+      "validation:282",
+      "validation:378",
+      "validation:384",
+      "validation:385",
+      "validation:386",
+      "validation:387",
+      "validation:388",
+      "validation:420",
+      "validation:421",
+      "validation:422",
+      "validation:424",
+      "validation:425",
+      "validation:476",
+      "validation:477",
+      "validation:478",
+      "validation:479",
+      "validation:480",
+      "validation:481",
+      "validation:482",
+      "validation:484",
+      "validation:485",
+      "validation:486",
+      "validation:487",
+      "validation:488",
+      "validation:489",
+      "validation:490",
+      "validation:491",
+      "validation:492",
+      "validation:493",
+      "validation:494",
+      "validation:495",
+      "validation:496",
+      "validation:497",
+      "validation:498",
+      "validation:518",
+      "validation:519",
+      "validation:520",
+      "validation:521",
+      "validation:522",
+      "validation:523",
+      "validation:524",
+      "validation:525",
+      "validation:526",
+      "validation:527",
+      "validation:538",
+      "validation:539",
+      "validation:540",
+      "validation:541",
+      "validation:542",
+      "validation:544",
+      "validation:545",
+      "validation:546",
+      "validation:547",
+      "validation:548",
+      "validation:549",
+      "validation:556",
+      "validation:557",
+      "validation:558",
+      "validation:559",
+      "validation:560",
+      "validation:561",
+      "validation:562",
+      "validation:563",
+      "validation:564",
+      "validation:565"
+    ],
+    "validation_content_sha256": "73ac7548dd011b54ef78a2fdf0cc5136f053a549b0133a5881ff6466e262830a",
+    "validation_encoding_sha256": "6cd1f876a171a6722034c7a9b33881fffde7ee0f272721ab9a2ffad031348625",
+    "test_used": false,
+    "comparison_used": false
+  },
+  "metrics": {
+    "loss": 3.4969358701963684,
+    "accuracy": 0.3153153153153153,
+    "macro_precision": 0.3104694784382284,
+    "macro_recall": 0.32643418207493047,
+    "macro_f1": 0.2849851902483481
+  },
+  "per_class": {
+    "Agree": {
+      "precision": 0.328125,
+      "recall": 0.6774193548387096,
+      "f1": 0.4421052631578947,
+      "support": 31
+    },
+    "Disagree": {
+      "precision": 0.3076923076923077,
+      "recall": 0.23529411764705882,
+      "f1": 0.26666666666666666,
+      "support": 17
+    },
+    "Discuss": {
+      "precision": 0.2727272727272727,
+      "recall": 0.3,
+      "f1": 0.2857142857142857,
+      "support": 20
+    },
+    "Unrelated": {
+      "precision": 0.3333333333333333,
+      "recall": 0.09302325581395349,
+      "f1": 0.14545454545454545,
+      "support": 43
+    }
+  },
+  "confusion_matrix": [
+    [
+      21,
+      3,
+      2,
+      5
+    ],
+    [
+      6,
+      4,
+      5,
+      2
+    ],
+    [
+      10,
+      3,
+      6,
+      1
+    ],
+    [
+      27,
+      3,
+      9,
+      4
+    ]
+  ],
+  "predictions": [
+    {
+      "source_row": "validation:16",
+      "source_id": "14",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.4466922879219055,
+        "Disagree": 0.13695088028907776,
+        "Discuss": 0.06559138745069504,
+        "Unrelated": 0.3507654666900635
+      }
+    },
+    {
+      "source_row": "validation:31",
+      "source_id": "29",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9995818734169006,
+        "Disagree": 1.1021293175872415e-05,
+        "Discuss": 0.0003709072188939899,
+        "Unrelated": 3.613694934756495e-05
+      }
+    },
+    {
+      "source_row": "validation:49",
+      "source_id": "47",
+      "actual": "Agree",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.034475985914468765,
+        "Disagree": 0.8678605556488037,
+        "Discuss": 0.009694216772913933,
+        "Unrelated": 0.08796931803226471
+      }
+    },
+    {
+      "source_row": "validation:50",
+      "source_id": "48",
+      "actual": "Agree",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.28713977336883545,
+        "Disagree": 0.6318201422691345,
+        "Discuss": 0.04209443926811218,
+        "Unrelated": 0.038945604115724564
+      }
+    },
+    {
+      "source_row": "validation:51",
+      "source_id": "49",
+      "actual": "Agree",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.09559398144483566,
+        "Disagree": 0.7867329716682434,
+        "Discuss": 4.100569185538916e-06,
+        "Unrelated": 0.11766891926527023
+      }
+    },
+    {
+      "source_row": "validation:67",
+      "source_id": "65",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9999477863311768,
+        "Disagree": 3.724580892594531e-05,
+        "Discuss": 7.4466261139605194e-06,
+        "Unrelated": 7.580350484204246e-06
+      }
+    },
+    {
+      "source_row": "validation:68",
+      "source_id": "66",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.999984622001648,
+        "Disagree": 6.888294592499733e-06,
+        "Discuss": 5.1978718147438485e-06,
+        "Unrelated": 3.2049404126155423e-06
+      }
+    },
+    {
+      "source_row": "validation:69",
+      "source_id": "67",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 6.916544225532562e-05,
+        "Disagree": 0.1576540321111679,
+        "Discuss": 0.8421493172645569,
+        "Unrelated": 0.00012747752771247178
+      }
+    },
+    {
+      "source_row": "validation:82",
+      "source_id": "80",
+      "actual": "Disagree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9738979935646057,
+        "Disagree": 0.009151778183877468,
+        "Discuss": 0.012689370661973953,
+        "Unrelated": 0.004260845482349396
+      }
+    },
+    {
+      "source_row": "validation:99",
+      "source_id": "97",
+      "actual": "Discuss",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.04137669503688812,
+        "Disagree": 0.4272426962852478,
+        "Discuss": 0.5310870409011841,
+        "Unrelated": 0.000293572957161814
+      }
+    },
+    {
+      "source_row": "validation:100",
+      "source_id": "98",
+      "actual": "Discuss",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.03241393715143204,
+        "Disagree": 0.1951148808002472,
+        "Discuss": 0.7488079071044922,
+        "Unrelated": 0.023663293570280075
+      }
+    },
+    {
+      "source_row": "validation:101",
+      "source_id": "99",
+      "actual": "Discuss",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.16350756585597992,
+        "Disagree": 0.7899455428123474,
+        "Discuss": 0.00852497760206461,
+        "Unrelated": 0.03802186995744705
+      }
+    },
+    {
+      "source_row": "validation:102",
+      "source_id": "100",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.11995060741901398,
+        "Disagree": 0.15463216602802277,
+        "Discuss": 0.7159470319747925,
+        "Unrelated": 0.009470200166106224
+      }
+    },
+    {
+      "source_row": "validation:103",
+      "source_id": "101",
+      "actual": "Unrelated",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.1546545922756195,
+        "Disagree": 0.5302343368530273,
+        "Discuss": 0.26419326663017273,
+        "Unrelated": 0.05091783031821251
+      }
+    },
+    {
+      "source_row": "validation:104",
+      "source_id": "102",
+      "actual": "Discuss",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.16368205845355988,
+        "Disagree": 0.18133457005023956,
+        "Discuss": 0.4379483759403229,
+        "Unrelated": 0.2170349806547165
+      }
+    },
+    {
+      "source_row": "validation:152",
+      "source_id": "150",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9981673955917358,
+        "Disagree": 0.0006849333876743913,
+        "Discuss": 0.0009070484666153789,
+        "Unrelated": 0.0002405222039669752
+      }
+    },
+    {
+      "source_row": "validation:153",
+      "source_id": "151",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9818395376205444,
+        "Disagree": 0.0019926687236875296,
+        "Discuss": 0.015180777758359909,
+        "Unrelated": 0.0009870053036138415
+      }
+    },
+    {
+      "source_row": "validation:182",
+      "source_id": "180",
+      "actual": "Disagree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.8350681066513062,
+        "Disagree": 0.11640333384275436,
+        "Discuss": 0.03782867267727852,
+        "Unrelated": 0.010699880309402943
+      }
+    },
+    {
+      "source_row": "validation:183",
+      "source_id": "181",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9993353486061096,
+        "Disagree": 0.00045942055294290185,
+        "Discuss": 0.00010256900714011863,
+        "Unrelated": 0.0001025903329718858
+      }
+    },
+    {
+      "source_row": "validation:184",
+      "source_id": "182",
+      "actual": "Disagree",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.030668087303638458,
+        "Disagree": 0.9691474437713623,
+        "Discuss": 0.00017034569464158267,
+        "Unrelated": 1.414752932760166e-05
+      }
+    },
+    {
+      "source_row": "validation:185",
+      "source_id": "183",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.998606264591217,
+        "Disagree": 0.00023176806280389428,
+        "Discuss": 0.001149630406871438,
+        "Unrelated": 1.2418025107763242e-05
+      }
+    },
+    {
+      "source_row": "validation:186",
+      "source_id": "184",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.998490571975708,
+        "Disagree": 0.0008274288265965879,
+        "Discuss": 0.00037254439666867256,
+        "Unrelated": 0.0003093791310675442
+      }
+    },
+    {
+      "source_row": "validation:246",
+      "source_id": "244",
+      "actual": "Disagree",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.2458106279373169,
+        "Disagree": 0.1467542052268982,
+        "Discuss": 0.2168295979499817,
+        "Unrelated": 0.39060550928115845
+      }
+    },
+    {
+      "source_row": "validation:247",
+      "source_id": "245",
+      "actual": "Disagree",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.19454748928546906,
+        "Disagree": 0.14713560044765472,
+        "Discuss": 0.6396907567977905,
+        "Unrelated": 0.018626069650053978
+      }
+    },
+    {
+      "source_row": "validation:252",
+      "source_id": "250",
+      "actual": "Disagree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.8918034434318542,
+        "Disagree": 0.06727629154920578,
+        "Discuss": 0.03779394552111626,
+        "Unrelated": 0.003126284573227167
+      }
+    },
+    {
+      "source_row": "validation:253",
+      "source_id": "251",
+      "actual": "Disagree",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.0019352496601641178,
+        "Disagree": 0.9832475781440735,
+        "Discuss": 0.008327954448759556,
+        "Unrelated": 0.006489245221018791
+      }
+    },
+    {
+      "source_row": "validation:254",
+      "source_id": "252",
+      "actual": "Disagree",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.05329180136322975,
+        "Disagree": 0.8706554174423218,
+        "Discuss": 0.07222486287355423,
+        "Unrelated": 0.0038279674481600523
+      }
+    },
+    {
+      "source_row": "validation:255",
+      "source_id": "253",
+      "actual": "Disagree",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.0024256519973278046,
+        "Disagree": 6.774780922569335e-05,
+        "Discuss": 0.9975051283836365,
+        "Unrelated": 1.4714146345795598e-06
+      }
+    },
+    {
+      "source_row": "validation:256",
+      "source_id": "254",
+      "actual": "Disagree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9999939203262329,
+        "Disagree": 2.3250706817634637e-06,
+        "Discuss": 1.8623869664224912e-06,
+        "Unrelated": 1.8981504581461195e-06
+      }
+    },
+    {
+      "source_row": "validation:257",
+      "source_id": "255",
+      "actual": "Disagree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9993870258331299,
+        "Disagree": 0.00035660737194120884,
+        "Discuss": 0.0002267130184918642,
+        "Unrelated": 2.964686973427888e-05
+      }
+    },
+    {
+      "source_row": "validation:258",
+      "source_id": "256",
+      "actual": "Disagree",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.36843886971473694,
+        "Disagree": 0.14852988719940186,
+        "Discuss": 0.48198384046554565,
+        "Unrelated": 0.001047361409291625
+      }
+    },
+    {
+      "source_row": "validation:259",
+      "source_id": "257",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9375721216201782,
+        "Disagree": 0.0162320826202631,
+        "Discuss": 0.038139708340168,
+        "Unrelated": 0.008056031540036201
+      }
+    },
+    {
+      "source_row": "validation:260",
+      "source_id": "258",
+      "actual": "Disagree",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.09112788736820221,
+        "Disagree": 0.1457507461309433,
+        "Discuss": 0.7522209286689758,
+        "Unrelated": 0.010900452733039856
+      }
+    },
+    {
+      "source_row": "validation:264",
+      "source_id": "262",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.6197507977485657,
+        "Disagree": 0.10288380086421967,
+        "Discuss": 0.25669237971305847,
+        "Unrelated": 0.020672982558608055
+      }
+    },
+    {
+      "source_row": "validation:265",
+      "source_id": "263",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.5726513862609863,
+        "Disagree": 0.11549395322799683,
+        "Discuss": 0.19761541485786438,
+        "Unrelated": 0.11423928290605545
+      }
+    },
+    {
+      "source_row": "validation:266",
+      "source_id": "264",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.8186662793159485,
+        "Disagree": 0.17987845838069916,
+        "Discuss": 0.0014518651878461242,
+        "Unrelated": 3.3731787425494986e-06
+      }
+    },
+    {
+      "source_row": "validation:267",
+      "source_id": "265",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9816213250160217,
+        "Disagree": 0.004966977518051863,
+        "Discuss": 0.004499230533838272,
+        "Unrelated": 0.008912429213523865
+      }
+    },
+    {
+      "source_row": "validation:273",
+      "source_id": "271",
+      "actual": "Agree",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.44054725766181946,
+        "Disagree": 0.045786842703819275,
+        "Discuss": 2.703797008507536e-06,
+        "Unrelated": 0.5136631727218628
+      }
+    },
+    {
+      "source_row": "validation:274",
+      "source_id": "272",
+      "actual": "Agree",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.0850604847073555,
+        "Disagree": 0.3685055375099182,
+        "Discuss": 0.04783979803323746,
+        "Unrelated": 0.49859413504600525
+      }
+    },
+    {
+      "source_row": "validation:275",
+      "source_id": "273",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.957631528377533,
+        "Disagree": 0.03939446061849594,
+        "Discuss": 0.002818692708387971,
+        "Unrelated": 0.00015533385158050805
+      }
+    },
+    {
+      "source_row": "validation:276",
+      "source_id": "274",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9987781643867493,
+        "Disagree": 0.0007338086725212634,
+        "Discuss": 0.00038564077112823725,
+        "Unrelated": 0.00010232739441562444
+      }
+    },
+    {
+      "source_row": "validation:277",
+      "source_id": "275",
+      "actual": "Agree",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.13108311593532562,
+        "Disagree": 0.058942362666130066,
+        "Discuss": 0.0004923929227516055,
+        "Unrelated": 0.8094820976257324
+      }
+    },
+    {
+      "source_row": "validation:278",
+      "source_id": "276",
+      "actual": "Agree",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.06348762661218643,
+        "Disagree": 0.011546680703759193,
+        "Discuss": 0.0015633247094228864,
+        "Unrelated": 0.9234024286270142
+      }
+    },
+    {
+      "source_row": "validation:279",
+      "source_id": "277",
+      "actual": "Discuss",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.21511401236057281,
+        "Disagree": 0.08295245468616486,
+        "Discuss": 0.042645957320928574,
+        "Unrelated": 0.6592876315116882
+      }
+    },
+    {
+      "source_row": "validation:280",
+      "source_id": "278",
+      "actual": "Agree",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.25836074352264404,
+        "Disagree": 0.14613386988639832,
+        "Discuss": 0.558781087398529,
+        "Unrelated": 0.03672429919242859
+      }
+    },
+    {
+      "source_row": "validation:281",
+      "source_id": "279",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.6073698997497559,
+        "Disagree": 0.25840118527412415,
+        "Discuss": 0.006147881504148245,
+        "Unrelated": 0.12808094918727875
+      }
+    },
+    {
+      "source_row": "validation:282",
+      "source_id": "280",
+      "actual": "Agree",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.14655591547489166,
+        "Disagree": 0.006183248944580555,
+        "Discuss": 0.00013419636525213718,
+        "Unrelated": 0.8471266627311707
+      }
+    },
+    {
+      "source_row": "validation:378",
+      "source_id": "376",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.7458846569061279,
+        "Disagree": 0.24722905457019806,
+        "Discuss": 3.559097876859596e-06,
+        "Unrelated": 0.006882730405777693
+      }
+    },
+    {
+      "source_row": "validation:384",
+      "source_id": "382",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.8286217451095581,
+        "Disagree": 0.13379955291748047,
+        "Discuss": 0.0034962682984769344,
+        "Unrelated": 0.03408235311508179
+      }
+    },
+    {
+      "source_row": "validation:385",
+      "source_id": "383",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9971169233322144,
+        "Disagree": 0.0024207523092627525,
+        "Discuss": 2.4004242732189596e-05,
+        "Unrelated": 0.00043833558447659016
+      }
+    },
+    {
+      "source_row": "validation:386",
+      "source_id": "384",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.39493274688720703,
+        "Disagree": 0.30955052375793457,
+        "Discuss": 0.23638218641281128,
+        "Unrelated": 0.05913449823856354
+      }
+    },
+    {
+      "source_row": "validation:387",
+      "source_id": "385",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.37068697810173035,
+        "Disagree": 0.3628913462162018,
+        "Discuss": 0.18082059919834137,
+        "Unrelated": 0.0856010839343071
+      }
+    },
+    {
+      "source_row": "validation:388",
+      "source_id": "386",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.49647057056427,
+        "Disagree": 0.17345166206359863,
+        "Discuss": 0.2612472474575043,
+        "Unrelated": 0.06883053481578827
+      }
+    },
+    {
+      "source_row": "validation:420",
+      "source_id": "418",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9982709884643555,
+        "Disagree": 0.0006296793580986559,
+        "Discuss": 0.0008700985345058143,
+        "Unrelated": 0.000229136276175268
+      }
+    },
+    {
+      "source_row": "validation:421",
+      "source_id": "419",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9833816289901733,
+        "Disagree": 0.014711486175656319,
+        "Discuss": 0.0018075420521199703,
+        "Unrelated": 9.93110443232581e-05
+      }
+    },
+    {
+      "source_row": "validation:422",
+      "source_id": "420",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.4752138555049896,
+        "Disagree": 0.09172801673412323,
+        "Discuss": 0.342923641204834,
+        "Unrelated": 0.09013447165489197
+      }
+    },
+    {
+      "source_row": "validation:424",
+      "source_id": "422",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.7526832222938538,
+        "Disagree": 0.1321975588798523,
+        "Discuss": 0.10746031999588013,
+        "Unrelated": 0.007658826652914286
+      }
+    },
+    {
+      "source_row": "validation:425",
+      "source_id": "423",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.3238469064235687,
+        "Disagree": 0.05089159682393074,
+        "Discuss": 0.342784583568573,
+        "Unrelated": 0.28247693181037903
+      }
+    },
+    {
+      "source_row": "validation:476",
+      "source_id": "474",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9963755011558533,
+        "Disagree": 0.0032114244531840086,
+        "Discuss": 0.0003806384338531643,
+        "Unrelated": 3.236284828744829e-05
+      }
+    },
+    {
+      "source_row": "validation:477",
+      "source_id": "475",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.7992300987243652,
+        "Disagree": 0.10021195560693741,
+        "Discuss": 0.009580513462424278,
+        "Unrelated": 0.09097744524478912
+      }
+    },
+    {
+      "source_row": "validation:478",
+      "source_id": "476",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.7098440527915955,
+        "Disagree": 0.28998661041259766,
+        "Discuss": 0.00014615060354117304,
+        "Unrelated": 2.315227538929321e-05
+      }
+    },
+    {
+      "source_row": "validation:479",
+      "source_id": "477",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.6761720180511475,
+        "Disagree": 0.18542778491973877,
+        "Discuss": 0.1342492401599884,
+        "Unrelated": 0.004150931257754564
+      }
+    },
+    {
+      "source_row": "validation:480",
+      "source_id": "478",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.968738853931427,
+        "Disagree": 0.029504066333174706,
+        "Discuss": 0.0016223174752667546,
+        "Unrelated": 0.00013483830844052136
+      }
+    },
+    {
+      "source_row": "validation:481",
+      "source_id": "479",
+      "actual": "Unrelated",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.28536298871040344,
+        "Disagree": 0.6968182325363159,
+        "Discuss": 0.013880322687327862,
+        "Unrelated": 0.003938504494726658
+      }
+    },
+    {
+      "source_row": "validation:482",
+      "source_id": "480",
+      "actual": "Unrelated",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.12829111516475677,
+        "Disagree": 0.21724534034729004,
+        "Discuss": 0.09657157212495804,
+        "Unrelated": 0.5578920245170593
+      }
+    },
+    {
+      "source_row": "validation:484",
+      "source_id": "482",
+      "actual": "Disagree",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 3.266864223405719e-05,
+        "Disagree": 8.681010513100773e-05,
+        "Discuss": 0.9998512268066406,
+        "Unrelated": 2.927702917077113e-05
+      }
+    },
+    {
+      "source_row": "validation:485",
+      "source_id": "483",
+      "actual": "Discuss",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.11524298787117004,
+        "Disagree": 0.10837661474943161,
+        "Discuss": 0.6501511931419373,
+        "Unrelated": 0.1262291818857193
+      }
+    },
+    {
+      "source_row": "validation:486",
+      "source_id": "484",
+      "actual": "Unrelated",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.09523051232099533,
+        "Disagree": 0.11648357659578323,
+        "Discuss": 0.30741843581199646,
+        "Unrelated": 0.480867475271225
+      }
+    },
+    {
+      "source_row": "validation:487",
+      "source_id": "485",
+      "actual": "Unrelated",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.12989726662635803,
+        "Disagree": 0.08785811066627502,
+        "Discuss": 0.161575049161911,
+        "Unrelated": 0.6206695437431335
+      }
+    },
+    {
+      "source_row": "validation:488",
+      "source_id": "486",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.09506507217884064,
+        "Disagree": 0.09507673233747482,
+        "Discuss": 0.43911680579185486,
+        "Unrelated": 0.37074145674705505
+      }
+    },
+    {
+      "source_row": "validation:489",
+      "source_id": "487",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9993365406990051,
+        "Disagree": 0.00012020341091556475,
+        "Discuss": 0.0005381751689128578,
+        "Unrelated": 5.000271357857855e-06
+      }
+    },
+    {
+      "source_row": "validation:490",
+      "source_id": "488",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.39967310428619385,
+        "Disagree": 0.23982422053813934,
+        "Discuss": 0.3208981156349182,
+        "Unrelated": 0.03960452601313591
+      }
+    },
+    {
+      "source_row": "validation:491",
+      "source_id": "489",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.34834158420562744,
+        "Disagree": 0.2240358144044876,
+        "Discuss": 0.35347506403923035,
+        "Unrelated": 0.074147529900074
+      }
+    },
+    {
+      "source_row": "validation:492",
+      "source_id": "490",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.5100265145301819,
+        "Disagree": 0.36803263425827026,
+        "Discuss": 0.08169187605381012,
+        "Unrelated": 0.04024895653128624
+      }
+    },
+    {
+      "source_row": "validation:493",
+      "source_id": "491",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9635683298110962,
+        "Disagree": 0.023854054510593414,
+        "Discuss": 0.0038806276861578226,
+        "Unrelated": 0.008697040379047394
+      }
+    },
+    {
+      "source_row": "validation:494",
+      "source_id": "492",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9883637428283691,
+        "Disagree": 0.00804552249610424,
+        "Discuss": 0.0035703289322555065,
+        "Unrelated": 2.0292975023039617e-05
+      }
+    },
+    {
+      "source_row": "validation:495",
+      "source_id": "493",
+      "actual": "Discuss",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.3191341757774353,
+        "Disagree": 0.3842795193195343,
+        "Discuss": 0.2728676497936249,
+        "Unrelated": 0.023718738928437233
+      }
+    },
+    {
+      "source_row": "validation:496",
+      "source_id": "494",
+      "actual": "Agree",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.3280499279499054,
+        "Disagree": 0.17610684037208557,
+        "Discuss": 0.4790590703487396,
+        "Unrelated": 0.01678423397243023
+      }
+    },
+    {
+      "source_row": "validation:497",
+      "source_id": "495",
+      "actual": "Unrelated",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.1988692581653595,
+        "Disagree": 0.2675861418247223,
+        "Discuss": 0.19576889276504517,
+        "Unrelated": 0.33777573704719543
+      }
+    },
+    {
+      "source_row": "validation:498",
+      "source_id": "496",
+      "actual": "Disagree",
+      "prediction": "Unrelated",
+      "stance_scores": {
+        "Agree": 0.19265997409820557,
+        "Disagree": 0.23641982674598694,
+        "Discuss": 0.25181958079338074,
+        "Unrelated": 0.31910058856010437
+      }
+    },
+    {
+      "source_row": "validation:518",
+      "source_id": "516",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.6334304809570312,
+        "Disagree": 0.011290174908936024,
+        "Discuss": 0.0005142908776178956,
+        "Unrelated": 0.35476502776145935
+      }
+    },
+    {
+      "source_row": "validation:519",
+      "source_id": "517",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9980109333992004,
+        "Disagree": 0.0008730057743377984,
+        "Discuss": 0.00039247830864042044,
+        "Unrelated": 0.0007236088276840746
+      }
+    },
+    {
+      "source_row": "validation:520",
+      "source_id": "518",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9578883051872253,
+        "Disagree": 0.0017192293889820576,
+        "Discuss": 2.332045551156625e-05,
+        "Unrelated": 0.04036923870444298
+      }
+    },
+    {
+      "source_row": "validation:521",
+      "source_id": "519",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9492090940475464,
+        "Disagree": 0.03613565117120743,
+        "Discuss": 0.006133898627012968,
+        "Unrelated": 0.008521396666765213
+      }
+    },
+    {
+      "source_row": "validation:522",
+      "source_id": "520",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.2064688354730606,
+        "Disagree": 0.2565510869026184,
+        "Discuss": 0.45743876695632935,
+        "Unrelated": 0.07954132556915283
+      }
+    },
+    {
+      "source_row": "validation:523",
+      "source_id": "521",
+      "actual": "Unrelated",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.09061455726623535,
+        "Disagree": 0.5032339692115784,
+        "Discuss": 0.2658076286315918,
+        "Unrelated": 0.14034387469291687
+      }
+    },
+    {
+      "source_row": "validation:524",
+      "source_id": "522",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.20484165847301483,
+        "Disagree": 0.0020793185103684664,
+        "Discuss": 0.7930682301521301,
+        "Unrelated": 1.083957886294229e-05
+      }
+    },
+    {
+      "source_row": "validation:525",
+      "source_id": "523",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.828042209148407,
+        "Disagree": 0.060046158730983734,
+        "Discuss": 0.008199485950171947,
+        "Unrelated": 0.10371217131614685
+      }
+    },
+    {
+      "source_row": "validation:526",
+      "source_id": "524",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.6805859208106995,
+        "Disagree": 0.10954345762729645,
+        "Discuss": 0.19372253119945526,
+        "Unrelated": 0.016148081049323082
+      }
+    },
+    {
+      "source_row": "validation:527",
+      "source_id": "525",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.7238621115684509,
+        "Disagree": 0.037528034299612045,
+        "Discuss": 0.05529347062110901,
+        "Unrelated": 0.1833164095878601
+      }
+    },
+    {
+      "source_row": "validation:538",
+      "source_id": "536",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.8184843063354492,
+        "Disagree": 0.11196400970220566,
+        "Discuss": 0.059990495443344116,
+        "Unrelated": 0.009561141952872276
+      }
+    },
+    {
+      "source_row": "validation:539",
+      "source_id": "537",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9998199343681335,
+        "Disagree": 0.00012608109682332724,
+        "Discuss": 4.83121293655131e-05,
+        "Unrelated": 5.68630093766842e-06
+      }
+    },
+    {
+      "source_row": "validation:540",
+      "source_id": "538",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.024276738986372948,
+        "Disagree": 0.04768514633178711,
+        "Discuss": 0.9271787405014038,
+        "Unrelated": 0.0008593678358010948
+      }
+    },
+    {
+      "source_row": "validation:541",
+      "source_id": "539",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.36480966210365295,
+        "Disagree": 0.36181727051734924,
+        "Discuss": 0.24439187347888947,
+        "Unrelated": 0.028981151059269905
+      }
+    },
+    {
+      "source_row": "validation:542",
+      "source_id": "540",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.8606493473052979,
+        "Disagree": 0.12298204749822617,
+        "Discuss": 0.015591331757605076,
+        "Unrelated": 0.0007772693643346429
+      }
+    },
+    {
+      "source_row": "validation:544",
+      "source_id": "542",
+      "actual": "Unrelated",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.0008014393970370293,
+        "Disagree": 0.0019302802393212914,
+        "Discuss": 0.9972596168518066,
+        "Unrelated": 8.746776984480675e-06
+      }
+    },
+    {
+      "source_row": "validation:545",
+      "source_id": "543",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.4241828918457031,
+        "Disagree": 0.25838348269462585,
+        "Discuss": 0.24162092804908752,
+        "Unrelated": 0.07581271976232529
+      }
+    },
+    {
+      "source_row": "validation:546",
+      "source_id": "544",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.982144832611084,
+        "Disagree": 0.016477925702929497,
+        "Discuss": 0.001304392353631556,
+        "Unrelated": 7.286488107638434e-05
+      }
+    },
+    {
+      "source_row": "validation:547",
+      "source_id": "545",
+      "actual": "Discuss",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 1.2433156371116638e-05,
+        "Disagree": 0.9996598958969116,
+        "Discuss": 0.00012912855891045183,
+        "Unrelated": 0.0001984857372008264
+      }
+    },
+    {
+      "source_row": "validation:548",
+      "source_id": "546",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9290154576301575,
+        "Disagree": 0.049209728837013245,
+        "Discuss": 0.016110338270664215,
+        "Unrelated": 0.005664544645696878
+      }
+    },
+    {
+      "source_row": "validation:549",
+      "source_id": "547",
+      "actual": "Discuss",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.3445979952812195,
+        "Disagree": 0.19347718358039856,
+        "Discuss": 0.43662649393081665,
+        "Unrelated": 0.02529827505350113
+      }
+    },
+    {
+      "source_row": "validation:556",
+      "source_id": "554",
+      "actual": "Disagree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9998906850814819,
+        "Disagree": 7.903158257249743e-05,
+        "Discuss": 1.9822537069558166e-05,
+        "Unrelated": 1.0457244570716284e-05
+      }
+    },
+    {
+      "source_row": "validation:557",
+      "source_id": "555",
+      "actual": "Discuss",
+      "prediction": "Discuss",
+      "stance_scores": {
+        "Agree": 0.26810309290885925,
+        "Disagree": 0.00026726399664767087,
+        "Discuss": 0.7316235899925232,
+        "Unrelated": 6.107270110078389e-06
+      }
+    },
+    {
+      "source_row": "validation:558",
+      "source_id": "556",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9701759815216064,
+        "Disagree": 5.242108090897091e-05,
+        "Discuss": 0.029720738530158997,
+        "Unrelated": 5.085372322355397e-05
+      }
+    },
+    {
+      "source_row": "validation:559",
+      "source_id": "557",
+      "actual": "Disagree",
+      "prediction": "Disagree",
+      "stance_scores": {
+        "Agree": 0.0016766187036409974,
+        "Disagree": 0.6516540050506592,
+        "Discuss": 0.3465404212474823,
+        "Unrelated": 0.00012893731764052063
+      }
+    },
+    {
+      "source_row": "validation:560",
+      "source_id": "558",
+      "actual": "Discuss",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.8269310593605042,
+        "Disagree": 0.013836599886417389,
+        "Discuss": 0.15479664504528046,
+        "Unrelated": 0.004435721319168806
+      }
+    },
+    {
+      "source_row": "validation:561",
+      "source_id": "559",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9953012466430664,
+        "Disagree": 9.295705240219831e-06,
+        "Discuss": 0.004683984909206629,
+        "Unrelated": 5.389415491663385e-06
+      }
+    },
+    {
+      "source_row": "validation:562",
+      "source_id": "560",
+      "actual": "Agree",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9557835459709167,
+        "Disagree": 9.828217116591986e-06,
+        "Discuss": 0.044199805706739426,
+        "Unrelated": 6.758823019481497e-06
+      }
+    },
+    {
+      "source_row": "validation:563",
+      "source_id": "561",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.7778130769729614,
+        "Disagree": 0.17659151554107666,
+        "Discuss": 0.0291967261582613,
+        "Unrelated": 0.016398649662733078
+      }
+    },
+    {
+      "source_row": "validation:564",
+      "source_id": "562",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9007331728935242,
+        "Disagree": 0.08710623532533646,
+        "Discuss": 0.008736939169466496,
+        "Unrelated": 0.0034236714709550142
+      }
+    },
+    {
+      "source_row": "validation:565",
+      "source_id": "563",
+      "actual": "Unrelated",
+      "prediction": "Agree",
+      "stance_scores": {
+        "Agree": 0.9679916501045227,
+        "Disagree": 0.02771063521504402,
+        "Discuss": 0.003997873514890671,
+        "Unrelated": 0.00029979817918501794
+      }
+    }
+  ],
+  "inference_seconds": 3.1300467000110075,
+  "predicted_class_distribution": {
+    "Agree": 64,
+    "Disagree": 13,
+    "Discuss": 22,
+    "Unrelated": 12
+  },
+  "parameter_audit": {
+    "trainable_parameters": 0,
+    "total_parameters": 278811651,
+    "trainable_parameter_names": [],
+    "policy": "fully frozen"
+  },
+  "stage": "pretrained before any fine-tuning"
+}

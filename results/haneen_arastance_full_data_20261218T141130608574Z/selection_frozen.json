@@ -1,0 +1,71 @@
+{
+  "selected_experiment": "standard_cross_entropy",
+  "selected_checkpoint": "results\\haneen_arastance_full_data_20261218T141130608574Z\\standard_cross_entropy\\best_checkpoint",
+  "selection_metric": "eligible Development macro F1",
+  "selected_epoch": 18,
+  "highest_development_accuracy_pct": 71.17117117117117,
+  "highest_development_accuracy_epoch": 18,
+  "selected_development_metrics": {
+    "loss": 1.0625828236072987,
+    "accuracy": 0.7117117117117117,
+    "macro_precision": 0.698678118908382,
+    "macro_recall": 0.6335013900533957,
+    "macro_f1": 0.6089197669206633
+  },
+  "selected_per_class_metrics": {
+    "Agree": {
+      "precision": 0.7368421052631579,
+      "recall": 0.9032258064516129,
+      "f1": 0.8115942028985508,
+      "support": 31
+    },
+    "Disagree": {
+      "precision": 0.6875,
+      "recall": 0.6470588235294118,
+      "f1": 0.6666666666666666,
+      "support": 17
+    },
+    "Discuss": {
+      "precision": 0.6666666666666666,
+      "recall": 0.1,
+      "f1": 0.17391304347826086,
+      "support": 20
+    },
+    "Unrelated": {
+      "precision": 0.7037037037037037,
+      "recall": 0.8837209302325582,
+      "f1": 0.7835051546391752,
+      "support": 43
+    }
+  },
+  "selected_confusion_matrix": [
+    [
+      28,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      11,
+      0,
+      6
+    ],
+    [
+      7,
+      2,
+      2,
+      9
+    ],
+    [
+      3,
+      1,
+      1,
+      38
+    ]
+  ],
+  "primary_run_frozen": true,
+  "selection_frozen_before_comparison_or_test": true,
+  "test_accessed": false,
+  "comparison_predictions_accessed": false
+}

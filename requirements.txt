@@ -4,6 +4,8 @@
 av==18.1.1
 ctranslate2==4.9.2
 datasets==5.2.0
+# Module 07 online search: free metasearch package, no API key or paid service.
+ddgs==9.16.1
 faster-whisper==1.2.1
 huggingface-hub==2.6.0
 ipykernel==7.4.0
@@ -30,4 +32,6 @@ seaborn==0.13.2
 sentencepiece==0.2.3
 torch @ https://download-r2.pytorch.org/whl/cu132/torch-2.15.0%2Bcu132-cp312-cp312-win_amd64.whl#sha256=14424b1514fc10a8a2352710234869c9af86a9223b582c3767b7512ec038f979
 tqdm==4.70.1
+# Module 07 web-page text and metadata extraction.
+trafilatura==2.4.0
 transformers==5.26.0

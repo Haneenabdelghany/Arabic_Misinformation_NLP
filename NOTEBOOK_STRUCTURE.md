@@ -1,29 +1,31 @@
 # Notebook structure
 
-The [current annotated notebook](Data_and_Speech_Pipeline_Reorganized_110_cells.ipynb)
-has 151 cells, with a Markdown explanation directly above each code cell.
+The [current annotated notebook](Arabic_Misinformation_Agentic_Pipeline.ipynb)
+has 193 cells, with a Markdown explanation directly above each code cell.
 Stable cell IDs identify the notebook entry points; numeric positions can change.
-It has six runtime modules and a supporting training and checkpoint subsystem.
+It has seven runtime modules and a supporting training and checkpoint subsystem.
 Earlier experiment artifacts are separate from the current notebook.
 
 | Module | Responsibility |
 |---|---|
 | Data Manager | Resolve the project root, preserve pinned local sources, validate records, retain task-local label mappings, and apply the existing Arabic preprocessing. |
-| Input Agent (Shaza) | Accept text or local audio, run the established ASR path when initialized, and require confirmation before handing off a transcript. |
-| Evidence Retrieval (Jana) | Build and query the local partition-aware corpus, rank source-linked passages, and report retrieval limitations rather than claiming unsupported evidence. |
+| Input Agent (Shaza) | Accept text or local audio, run the established ASR path when initialized, check transcript reliability automatically, retry/fall back, and abstain when input stays unreliable. No confirmation step. |
+| Evidence Retrieval (Jana) | Build and query the local partition-aware corpus, rank source-linked passages (TF-IDF by default; optional BM25, dense and rank-fusion rankers with a Validation-only comparison), and report retrieval limitations rather than claiming unsupported evidence. |
 | Analysis Engine (Haneen) | Keep AraStance stance, frozen NLI relations, factual verification, and context integrity semantically distinct; abstain where the available evidence does not justify a verdict. |
 | Orchestrator | Call input, retrieval, and analysis in sequence, handle retrieval failure explicitly, and return the components' status and report. |
 | Reporting and Evaluation | Provide opt-in retrieval, ASR, and model evaluation and preserve their evaluation boundaries. |
+| Agentic AI Integration | Autonomous Supervisor with a registry of real tools; Jana's hybrid retrieval (internal corpus first, real online web search when inadequate); query reformulation, provider switching, loop prevention and automatic abstention; mocked tests, opt-in real online tests and agentic metrics. |
 
 The notebook defines the runtime in cells rather than importing project-local
-implementation modules. Run Modules 01–06 in order for inference, then stop
+implementation modules. Run Modules 01–07 in order for inference, then stop
 before `supporting-model-training`. Use
 `build_evidence_corpus(PROJECT_ROOT, Partition.VALIDATION)` once and pass the
-same corpus to `run_notebook_verification`. This excludes evidence linked to
+same corpus to `run_agentic_verification` (or the fixed internal-only
+`run_notebook_verification`). This excludes evidence linked to
 upstream Test without modifying stored assignments. The gated retrieval
 evaluation separately keeps the full historical judged-pool protocol.
-For audio, pass the pending `shaza_message` and the confirmed or corrected text
-to `resume_notebook_verification` to continue without rerunning ASR.
+Audio is handled by `run_input_agent_autonomous`: an unreliable transcript ends in
+`ABSTAINED_UNRELIABLE_INPUT`; there is no confirmation or resume step.
 
 ## Safe execution and training
 
@@ -79,7 +81,7 @@ Enabling the stages does not execute them or produce new results.
 by `RUN_FINAL_TEST_EVALUATION=False`; it is not part of model selection or
 routine structural validation. Earlier experiment result directories and
 checkpoints are historical and are not overwritten by notebook organization.
-The previous historical notebook cells are not in the current 151-cell version.
+The previous historical notebook cells are not in the current version.
 
 `haneen-stance-handoff` reads `results/haneen_stance_deployment.json`, verifies
 the completed run, Development selection, checkpoint hashes, split identity,
