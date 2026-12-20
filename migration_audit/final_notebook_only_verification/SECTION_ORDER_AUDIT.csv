@@ -1,0 +1,231 @@
+﻿cell_id,old_position_1_based,old_section,new_position_1_based,new_section,ordering_or_ownership_note
+da7e3da7,1,Front matter,1,Front matter,Cell position and owner unchanged.
+04abc14a,2,Project Overview and Runtime Modules,2,Project Overview and Runtime Modules,Cell position and owner unchanged.
+52d50806,3,Project Overview and Runtime Modules,3,Project Overview and Runtime Modules,Cell position and owner unchanged.
+project-architecture-overview,4,Project Architecture and Safe Execution,4,Project Architecture and Safe Execution,Cell position and owner unchanged.
+explain-6b12eab6,5,Project Architecture and Safe Execution,5,Project Architecture and Safe Execution,Cell position and owner unchanged.
+6b12eab6,6,Project Architecture and Safe Execution,6,Project Architecture and Safe Execution,Cell position and owner unchanged.
+mig-md-contracts,7,Project Architecture and Safe Execution,7,Project Architecture and Safe Execution,Cell position and owner unchanged.
+explain-mig-shared-contracts,8,Project Architecture and Safe Execution,8,Project Architecture and Safe Execution,Cell position and owner unchanged.
+mig-shared-contracts,9,Project Architecture and Safe Execution,9,Project Architecture and Safe Execution,Cell position and owner unchanged.
+notebook-migration-security-section,10,Notebook-only Security and Data Governance,10,Notebook-only Security and Data Governance,Cell position and owner unchanged.
+notebook-migration-safety-policy,11,Notebook-only Security and Data Governance,11,Notebook-only Security and Data Governance,Cell position and owner unchanged.
+module-01-data-manager,12,Module 01 — Data Manager,12,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-mig-project-helpers,13,Module 01 — Data Manager,13,Module 01 — Data Manager,Cell position and owner unchanged.
+mig-project-helpers,14,Module 01 — Data Manager,14,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-mig-dataset-validation,15,Module 01 — Data Manager,15,Module 01 — Data Manager,Cell position and owner unchanged.
+mig-dataset-validation,16,Module 01 — Data Manager,16,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-020bb03e,17,Module 01 — Data Manager,17,Module 01 — Data Manager,Cell position and owner unchanged.
+020bb03e,18,Module 01 — Data Manager,18,Module 01 — Data Manager,Cell position and owner unchanged.
+4e174c83,19,Module 01 — Data Manager,19,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-07b6b414,20,Module 01 — Data Manager,20,Module 01 — Data Manager,Cell position and owner unchanged.
+07b6b414,21,Module 01 — Data Manager,21,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-a7c79d23,22,Module 01 — Data Manager,22,Module 01 — Data Manager,Cell position and owner unchanged.
+a7c79d23,23,Module 01 — Data Manager,23,Module 01 — Data Manager,Cell position and owner unchanged.
+original-source-exploration,24,Module 01 — Data Manager,24,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-original-source-exploration-output,25,Module 01 — Data Manager,25,Module 01 — Data Manager,Cell position and owner unchanged.
+original-source-exploration-output,26,Module 01 — Data Manager,26,Module 01 — Data Manager,Cell position and owner unchanged.
+7da25dfa,27,Module 01 — Data Manager,27,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-29d17911,28,Module 01 — Data Manager,28,Module 01 — Data Manager,Cell position and owner unchanged.
+29d17911,29,Module 01 — Data Manager,29,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-fd870a67,30,Module 01 — Data Manager,30,Module 01 — Data Manager,Cell position and owner unchanged.
+fd870a67,31,Module 01 — Data Manager,31,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-ba04fbf3,32,Module 01 — Data Manager,32,Module 01 — Data Manager,Cell position and owner unchanged.
+ba04fbf3,33,Module 01 — Data Manager,33,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-02ac2d55,34,Module 01 — Data Manager,34,Module 01 — Data Manager,Cell position and owner unchanged.
+02ac2d55,35,Module 01 — Data Manager,35,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-b553b505,36,Module 01 — Data Manager,36,Module 01 — Data Manager,Cell position and owner unchanged.
+b553b505,37,Module 01 — Data Manager,37,Module 01 — Data Manager,Cell position and owner unchanged.
+existing-split-exploration,38,Module 01 — Data Manager,38,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-existing-split-exploration-output,39,Module 01 — Data Manager,39,Module 01 — Data Manager,Cell position and owner unchanged.
+existing-split-exploration-output,40,Module 01 — Data Manager,40,Module 01 — Data Manager,Cell position and owner unchanged.
+e7468925,41,Module 01 — Data Manager,41,Module 01 — Data Manager,Cell position and owner unchanged.
+a69b573f,42,Module 01 — Data Manager,42,Module 01 — Data Manager,Cell position and owner unchanged.
+explain-9a253897,43,Module 01 — Data Manager,43,Module 01 — Data Manager,Cell position and owner unchanged.
+9a253897,44,Module 01 — Data Manager,44,Module 01 — Data Manager,Cell position and owner unchanged.
+module-02-input-agent,45,Module 02 — Input Agent (Shaza),45,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+module-02-passage-input-heading,46,Module 02 — Input Agent (Shaza),46,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+notebook-migration-passage-input,47,Module 02 — Input Agent (Shaza),47,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+cacc2faf,48,Module 02 — Input Agent (Shaza),48,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+mig-md-speech,49,Module 02 — Input Agent (Shaza),49,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-mig-speech-pipeline,50,Module 02 — Input Agent (Shaza),50,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+mig-speech-pipeline,51,Module 02 — Input Agent (Shaza),51,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-e273566c,52,Module 02 — Input Agent (Shaza),52,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+e273566c,53,Module 02 — Input Agent (Shaza),53,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-a952f79c,54,Module 02 — Input Agent (Shaza),54,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+a952f79c,55,Module 02 — Input Agent (Shaza),55,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-5b954820,56,Module 02 — Input Agent (Shaza),56,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+5b954820,57,Module 02 — Input Agent (Shaza),57,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-f99bb1a5,58,Module 02 — Input Agent (Shaza),58,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+f99bb1a5,59,Module 02 — Input Agent (Shaza),59,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-ab8c7fb3,60,Module 02 — Input Agent (Shaza),60,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+ab8c7fb3,61,Module 02 — Input Agent (Shaza),61,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-b20757a6,62,Module 02 — Input Agent (Shaza),62,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+b20757a6,63,Module 02 — Input Agent (Shaza),63,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-d41db457,64,Module 02 — Input Agent (Shaza),64,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+d41db457,65,Module 02 — Input Agent (Shaza),65,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-582b00cc,66,Module 02 — Input Agent (Shaza),66,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+582b00cc,67,Module 02 — Input Agent (Shaza),67,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-a1bf5209,68,Module 02 — Input Agent (Shaza),68,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+a1bf5209,69,Module 02 — Input Agent (Shaza),69,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-294cca73,70,Module 02 — Input Agent (Shaza),70,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+294cca73,71,Module 02 — Input Agent (Shaza),71,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-5f20ac14,72,Module 02 — Input Agent (Shaza),72,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+5f20ac14,73,Module 02 — Input Agent (Shaza),73,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-eb7baef4,74,Module 02 — Input Agent (Shaza),74,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+eb7baef4,75,Module 02 — Input Agent (Shaza),75,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-5e30a67b,76,Module 02 — Input Agent (Shaza),76,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+5e30a67b,77,Module 02 — Input Agent (Shaza),77,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-a5a6cefa,78,Module 02 — Input Agent (Shaza),78,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+a5a6cefa,79,Module 02 — Input Agent (Shaza),79,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-b1914d8d,80,Module 02 — Input Agent (Shaza),80,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+b1914d8d,81,Module 02 — Input Agent (Shaza),81,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-b4fccad7,82,Module 02 — Input Agent (Shaza),82,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+b4fccad7,83,Module 02 — Input Agent (Shaza),83,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+mig-md-shaza,84,Module 02 — Input Agent (Shaza),84,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-mig-shaza-input-agent,85,Module 02 — Input Agent (Shaza),85,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+mig-shaza-input-agent,86,Module 02 — Input Agent (Shaza),86,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+agentic-shaza-task,87,Module 02 — Input Agent (Shaza),87,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+agentic-shaza-autonomous,88,Module 02 — Input Agent (Shaza),88,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+explain-8763cf96,89,Module 02 — Input Agent (Shaza),89,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+8763cf96,90,Module 02 — Input Agent (Shaza),90,Module 02 — Input Agent (Shaza),Cell position and owner unchanged.
+module-03-evidence-retrieval,91,Module 03 — Evidence Retrieval (Jana),91,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+260061ec,92,Module 03 — Evidence Retrieval (Jana),92,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+phase-a-evidence-guide,93,Module 03 — Evidence Retrieval (Jana),93,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+explain-phase-a-evidence-api,94,Module 03 — Evidence Retrieval (Jana),94,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+phase-a-evidence-api,95,Module 03 — Evidence Retrieval (Jana),95,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+agentic-rankers-doc,96,Module 03 — Evidence Retrieval (Jana),96,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+agentic-rankers-task,97,Module 03 — Evidence Retrieval (Jana),97,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+module-03-e5-retrieval-heading,98,Module 03 — Evidence Retrieval (Jana),98,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+phase-k1-e5-baseline-docs,99,Module 03 — Evidence Retrieval (Jana),99,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+notebook-migration-e5-adapter,100,Module 03 — Evidence Retrieval (Jana),100,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+agentic-rankers,101,Module 03 — Evidence Retrieval (Jana),101,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+agentic-ranker-checks-task,102,Module 03 — Evidence Retrieval (Jana),102,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+agentic-ranker-checks,103,Module 03 — Evidence Retrieval (Jana),103,Module 03 — Evidence Retrieval (Jana),Cell position and owner unchanged.
+phase-k5-retrieval-finetuning-readiness,143,Supporting Subsystem — Model Training and Checkpoint Management,104,Module 03 — Evidence Retrieval (Jana),Moved from Supporting Subsystem to Module 03; retrieval E5 ownership aligned and prior helper dependencies are defined before this cell.
+phase-k5-supervision-audit,144,Supporting Subsystem — Model Training and Checkpoint Management,105,Module 03 — Evidence Retrieval (Jana),Moved from Supporting Subsystem to Module 03; retrieval E5 ownership aligned and prior helper dependencies are defined before this cell.
+module-04-analysis-engine,104,Module 04 — Analysis Engine (Haneen),106,Module 04 — Analysis Engine (Haneen),Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-stance-handoff,105,Module 04 — Analysis Engine (Haneen),107,Module 04 — Analysis Engine (Haneen),Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-stance-handoff,106,Module 04 — Analysis Engine (Haneen),108,Module 04 — Analysis Engine (Haneen),Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+supporting-model-training,107,Supporting Subsystem — Model Training and Checkpoint Management,109,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-stance-deployment-publication,108,Supporting Subsystem — Model Training and Checkpoint Management,110,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+stance-deployment-publication,109,Supporting Subsystem — Model Training and Checkpoint Management,111,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-phase2-guide,110,Supporting Subsystem — Model Training and Checkpoint Management,112,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-stance-prepare,111,Supporting Subsystem — Model Training and Checkpoint Management,113,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-stance-prepare,112,Supporting Subsystem — Model Training and Checkpoint Management,114,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-audit,113,Supporting Subsystem — Model Training and Checkpoint Management,115,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-audit,114,Supporting Subsystem — Model Training and Checkpoint Management,116,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-augmentation-md,115,Supporting Subsystem — Model Training and Checkpoint Management,117,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-augmentation,116,Supporting Subsystem — Model Training and Checkpoint Management,118,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-tokenization,117,Supporting Subsystem — Model Training and Checkpoint Management,119,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-tokenization,118,Supporting Subsystem — Model Training and Checkpoint Management,120,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-trainer,119,Supporting Subsystem — Model Training and Checkpoint Management,121,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-trainer,120,Supporting Subsystem — Model Training and Checkpoint Management,122,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-baseline-tools,121,Supporting Subsystem — Model Training and Checkpoint Management,123,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-baseline-tools,122,Supporting Subsystem — Model Training and Checkpoint Management,124,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-baseline,123,Supporting Subsystem — Model Training and Checkpoint Management,125,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-baseline,124,Supporting Subsystem — Model Training and Checkpoint Management,126,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-run-standard-history,125,Supporting Subsystem — Model Training and Checkpoint Management,127,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-run-standard,126,Supporting Subsystem — Model Training and Checkpoint Management,128,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-run-standard,127,Supporting Subsystem — Model Training and Checkpoint Management,129,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-select-and-plot,128,Supporting Subsystem — Model Training and Checkpoint Management,130,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-select-and-plot,129,Supporting Subsystem — Model Training and Checkpoint Management,131,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-calibration-md,130,Supporting Subsystem — Model Training and Checkpoint Management,132,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-calibration,131,Supporting Subsystem — Model Training and Checkpoint Management,133,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-embedding-md,132,Supporting Subsystem — Model Training and Checkpoint Management,134,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-embedding,133,Supporting Subsystem — Model Training and Checkpoint Management,135,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-arm-comparison-md,134,Supporting Subsystem — Model Training and Checkpoint Management,136,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-arm-comparison,135,Supporting Subsystem — Model Training and Checkpoint Management,137,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-pre-post-comparison,136,Supporting Subsystem — Model Training and Checkpoint Management,138,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-pre-post-comparison,137,Supporting Subsystem — Model Training and Checkpoint Management,139,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-interpretation-boundary,138,Supporting Subsystem — Model Training and Checkpoint Management,140,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-finalization-guide,139,Supporting Subsystem — Model Training and Checkpoint Management,141,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+explain-haneen-full-data-comparison-and-test,140,Supporting Subsystem — Model Training and Checkpoint Management,142,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+overnight-test-statement,141,Supporting Subsystem — Model Training and Checkpoint Management,143,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+haneen-full-data-comparison-and-test,142,Supporting Subsystem — Model Training and Checkpoint Management,144,Supporting Subsystem — Model Training and Checkpoint Management,Absolute position shifted because the K.5 section moved; this cell itself was not relocated.
+module-05-orchestrator,145,Module 05 — Orchestrator,145,Module 05 — Orchestrator,Cell position and owner unchanged.
+explain-runtime-orchestrator,146,Module 05 — Orchestrator,146,Module 05 — Orchestrator,Cell position and owner unchanged.
+runtime-orchestrator,147,Module 05 — Orchestrator,147,Module 05 — Orchestrator,Cell position and owner unchanged.
+module-06-reporting-evaluation,148,Module 06 — Reporting and Evaluation,148,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+module-06-user-report-heading,149,Module 06 — Reporting and Evaluation,149,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+notebook-migration-user-report,150,Module 06 — Reporting and Evaluation,150,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+mig-md-eval,151,Module 06 — Reporting and Evaluation,151,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-mig-retrieval-evaluation,152,Module 06 — Reporting and Evaluation,152,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+mig-retrieval-evaluation,153,Module 06 — Reporting and Evaluation,153,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+validation-retrieval-protocol,154,Module 06 — Reporting and Evaluation,154,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-validation-retrieval-corpus,155,Module 06 — Reporting and Evaluation,155,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+validation-retrieval-corpus,156,Module 06 — Reporting and Evaluation,156,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+validation-retrieval-sampling,157,Module 06 — Reporting and Evaluation,157,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-validation-retrieval-examples,158,Module 06 — Reporting and Evaluation,158,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+validation-retrieval-examples,159,Module 06 — Reporting and Evaluation,159,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+55420099,160,Module 06 — Reporting and Evaluation,160,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+1aaf2703,161,Module 06 — Reporting and Evaluation,161,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+validation-retrieval-metrics-guide,162,Module 06 — Reporting and Evaluation,162,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-validation-retrieval-metrics,163,Module 06 — Reporting and Evaluation,163,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+validation-retrieval-metrics,164,Module 06 — Reporting and Evaluation,164,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+agentic-retrieval-comparison-doc,165,Module 06 — Reporting and Evaluation,165,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+agentic-retrieval-comparison-task,166,Module 06 — Reporting and Evaluation,166,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+agentic-retrieval-comparison,167,Module 06 — Reporting and Evaluation,167,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+phase-k2-k3-review,168,Module 06 — Reporting and Evaluation,168,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+phase-k2-k3-implementation,169,Module 06 — Reporting and Evaluation,169,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+phase-k4-comparison-doc,170,Module 06 — Reporting and Evaluation,170,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+phase-k4-comparison-implementation,171,Module 06 — Reporting and Evaluation,171,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+phase-k2-artifact-gates-doc,172,Module 06 — Reporting and Evaluation,172,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+phase-k2-artifact-gates,173,Module 06 — Reporting and Evaluation,173,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-fa286d8a,174,Module 06 — Reporting and Evaluation,174,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+fa286d8a,175,Module 06 — Reporting and Evaluation,175,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-731e5541,176,Module 06 — Reporting and Evaluation,176,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+731e5541,177,Module 06 — Reporting and Evaluation,177,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-eeeabfa0,178,Module 06 — Reporting and Evaluation,178,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+eeeabfa0,179,Module 06 — Reporting and Evaluation,179,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-e14e2885,180,Module 06 — Reporting and Evaluation,180,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+e14e2885,181,Module 06 — Reporting and Evaluation,181,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+saved-asr-examples,182,Module 06 — Reporting and Evaluation,182,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+explain-saved-asr-examples-output,183,Module 06 — Reporting and Evaluation,183,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+saved-asr-examples-output,184,Module 06 — Reporting and Evaluation,184,Module 06 — Reporting and Evaluation,Cell position and owner unchanged.
+agentic-section,185,Agentic AI Integration — Autonomous Supervisor,185,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-env-task,186,Agentic AI Integration — Autonomous Supervisor,186,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-env,187,Agentic AI Integration — Autonomous Supervisor,187,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-config-task,188,Agentic AI Integration — Autonomous Supervisor,188,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-config,189,Agentic AI Integration — Autonomous Supervisor,189,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-jana-doc,190,Agentic AI Integration — Autonomous Supervisor,190,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-jana-task,191,Agentic AI Integration — Autonomous Supervisor,191,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-jana-online,192,Agentic AI Integration — Autonomous Supervisor,192,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-supervisor-doc,193,Agentic AI Integration — Autonomous Supervisor,193,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-registry-task,194,Agentic AI Integration — Autonomous Supervisor,194,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-registry,195,Agentic AI Integration — Autonomous Supervisor,195,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-supervisor-task,196,Agentic AI Integration — Autonomous Supervisor,196,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-supervisor,197,Agentic AI Integration — Autonomous Supervisor,197,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+module-04-verdict-layer-heading,198,Agentic AI Integration — Autonomous Supervisor,198,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+notebook-migration-verdict-layer,199,Agentic AI Integration — Autonomous Supervisor,199,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-report-task,200,Agentic AI Integration — Autonomous Supervisor,200,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-report,201,Agentic AI Integration — Autonomous Supervisor,201,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+phase-l-final-evaluation-framework,202,Agentic AI Integration — Autonomous Supervisor,202,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+phase-l-evaluation-report-generator,203,Agentic AI Integration — Autonomous Supervisor,203,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+phase-l-manual-result-gates,204,Agentic AI Integration — Autonomous Supervisor,204,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+integration-runtime-verification,205,Agentic AI Integration — Autonomous Supervisor,205,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+explain-haneen-stance-live-demo,206,Agentic AI Integration — Autonomous Supervisor,206,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+haneen-stance-live-demo,207,Agentic AI Integration — Autonomous Supervisor,207,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+e5-report-integration-task,208,Agentic AI Integration — Autonomous Supervisor,208,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+e5-report-integration,209,Agentic AI Integration — Autonomous Supervisor,209,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-interfaces-task,210,Agentic AI Integration — Autonomous Supervisor,210,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-interfaces,211,Agentic AI Integration — Autonomous Supervisor,211,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-testing-doc,212,Agentic AI Integration — Autonomous Supervisor,212,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-fixtures-task,213,Agentic AI Integration — Autonomous Supervisor,213,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-fixtures,214,Agentic AI Integration — Autonomous Supervisor,214,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-tests-task,215,Agentic AI Integration — Autonomous Supervisor,215,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-tests,216,Agentic AI Integration — Autonomous Supervisor,216,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-eval-doc,217,Agentic AI Integration — Autonomous Supervisor,217,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-metrics-task,218,Agentic AI Integration — Autonomous Supervisor,218,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-metrics,219,Agentic AI Integration — Autonomous Supervisor,219,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-escalation-task,220,Agentic AI Integration — Autonomous Supervisor,220,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-escalation,221,Agentic AI Integration — Autonomous Supervisor,221,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-integration-task,222,Agentic AI Integration — Autonomous Supervisor,222,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-integration,223,Agentic AI Integration — Autonomous Supervisor,223,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-live-task,224,Agentic AI Integration — Autonomous Supervisor,224,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-live,225,Agentic AI Integration — Autonomous Supervisor,225,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+agentic-results,226,Agentic AI Integration — Autonomous Supervisor,226,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+overnight-arafacts-md,227,Agentic AI Integration — Autonomous Supervisor,227,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+overnight-arafacts,228,Agentic AI Integration — Autonomous Supervisor,228,Agentic AI Integration — Autonomous Supervisor,Cell position and owner unchanged.
+notebook-only-migration-audit,229,Notebook-only Migration and Verification Audit,229,Notebook-only Migration and Verification Audit,Cell position and owner unchanged.
+notebook-migration-e5-verdict-section,230,Notebook-only Migration and Verification Audit,230,Notebook-only Migration and Verification Audit,Cell position and owner unchanged.

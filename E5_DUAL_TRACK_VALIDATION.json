@@ -1,0 +1,22 @@
+{
+  "scope": "source_and_mock_only",
+  "notebook": "D:\\term 7\\NLP\\Final project\\submission-consolidated-20261220-outputs-cleared-37cf6348\\clean_submission_20261220T124916Z\\Arabic_Misinformation_Agentic_Pipeline_overnight.ipynb",
+  "notebook_json_validation": "PASS",
+  "mock_tests": "PASS",
+  "mock_test_count": 7,
+  "authorization_registry_modified": false,
+  "test_data_accessed": false,
+  "model_loaded": false,
+  "embeddings_generated": false,
+  "fine_tuning_performed": false,
+  "comparative_evaluation_performed": false,
+  "checks": [
+    "frozen and fine-tuned track names",
+    "fine-tuned checkpoint requirement",
+    "ranked passage model metadata",
+    "report retrieval metadata",
+    "notebook JSON structure",
+    "unauthorized E5 behavior",
+    "Arabic Unicode report behavior"
+  ]
+}

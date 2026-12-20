@@ -1,0 +1,16 @@
+{
+  "test_type": "MOCK_ONLY",
+  "result": "PASS",
+  "tests_run": 2,
+  "tests": [
+    "structured JSON report",
+    "Markdown report",
+    "Arabic Unicode preservation",
+    "verdict vocabulary",
+    "invalid verdict rejection",
+    "invalid input-type rejection",
+    "missing E5/backend limitation",
+    "synthetic evidence source rendering"
+  ],
+  "location": "tests/test_e5_adapter_and_report.py"
+}

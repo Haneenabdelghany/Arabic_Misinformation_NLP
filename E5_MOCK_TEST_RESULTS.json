@@ -1,0 +1,19 @@
+{
+  "test_type": "MOCK_ONLY_STATIC",
+  "model_loaded": false,
+  "embeddings_generated": false,
+  "retrieval_evaluated": false,
+  "result": "PASS",
+  "tests_run": 4,
+  "tests": [
+    "E5 adapter query/passage/batch contracts",
+    "embedding dimension mismatch",
+    "similarity ranking with synthetic vectors",
+    "empty and invalid retrieval inputs",
+    "contradictory evidence ranking",
+    "missing source metadata",
+    "missing/unauthorized E5 backend",
+    "supervisor-style unavailable status"
+  ],
+  "location": "tests/test_e5_adapter_and_report.py"
+}

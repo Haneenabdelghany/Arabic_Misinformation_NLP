@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Arabic misinformation agent report",
+  "type": "object",
+  "required": ["claim_information", "final_assessment", "explanation", "evidence_sources", "uncertainty_and_limitations", "processing_summary", "retrieval_metadata"],
+  "properties": {
+    "claim_information": {
+      "type": "object",
+      "required": ["original_claim", "detected_input_type"],
+      "properties": {
+        "original_claim": {"type": "string"},
+        "detected_input_type": {"enum": ["text", "audio"]},
+        "transcribed_text": {"type": ["string", "null"]},
+        "language": {"type": ["string", "null"]}
+      }
+    },
+    "final_assessment": {
+      "type": "object",
+      "required": ["verdict", "explanation"],
+      "properties": {
+        "verdict": {"enum": ["SUPPORTED", "REFUTED", "MISLEADING_CONTEXT", "INSUFFICIENT_EVIDENCE"]},
+        "explanation": {"type": "string"}
+      }
+    },
+    "explanation": {"type": "object", "required": ["text"]},
+    "evidence_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source_name": {"type": ["string", "null"]},
+          "source_url": {"type": ["string", "null"]},
+          "source_identifier": {"type": ["string", "null"]},
+          "passage": {"type": "string"},
+          "semantic_similarity": {"type": ["number", "null"]},
+          "retrieval_rank": {"type": ["integer", "null"]},
+          "relationship_to_claim": {"type": ["string", "null"]},
+          "provenance": {"type": "object"}
+        }
+      }
+    },
+    "uncertainty_and_limitations": {
+      "type": "object",
+      "required": ["evidence_sufficiency", "conflicting_evidence", "similarity_interpretation"],
+      "properties": {
+        "evidence_sufficiency": {"type": "string"},
+        "conflicting_evidence": {"type": "boolean"},
+        "missing_context": {"type": ["string", "null"]},
+        "retrieval_failures": {"type": "array", "items": {"type": "string"}},
+        "unavailable_components": {"type": "array", "items": {"type": "string"}},
+        "abstention_reason": {"type": ["string", "null"]},
+        "similarity_interpretation": {"type": "string"}
+      }
+    },
+    "processing_summary": {"type": "array", "items": {"type": "object"}},
+    "retrieval_metadata": {
+      "type": "object",
+      "required": ["model_track", "retrieval_status"],
+      "properties": {
+        "model_track": {"type": "string"},
+        "model_name": {"type": ["string", "null"]},
+        "model_revision": {"type": ["string", "null"]},
+        "checkpoint_id": {"type": ["string", "null"]},
+        "retrieval_status": {"type": "string"}
+      }
+    }
+  }
+}
