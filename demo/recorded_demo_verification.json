@@ -1,0 +1,193 @@
+{
+  "publication_note": "Recorded against the author's local Master notebook (243 cells; demo cells at indices 232-242, execution counts shown below belong to that local kernel session). In the branch Master that ships with this file the same 11 demo cells are at indices 231-241 (242 cells in total, 41 code cells with saved outputs). The counts original_source_cells_preserved, appended_cells and code_cells_with_saved_outputs below describe the local copy. Local absolute paths (notebook, video.path) were replaced by repository-relative names; every other value is unchanged.",
+  "notebook": "Arabic_Misinformation_Agentic_Pipeline_overnight.ipynb",
+  "kernel": "arabic-misinformation-py312",
+  "original_source_cells_preserved": 239,
+  "appended_cells": 4,
+  "code_cells_with_saved_outputs": 38,
+  "demo_execution_counts": {
+    "236": 31,
+    "238": 29,
+    "240": 30,
+    "242": 34
+  },
+  "speech": {
+    "searches": [
+      {
+        "candidates": 0,
+        "elapsed_seconds": 2.823,
+        "error": null,
+        "provider": "ddgs:text",
+        "query": "تشكلت في المحيط الأطلسي اليوم عشر عاصفة مسمى لموسم الأعاصير الأطلسية العاصفة شبه الاستوائية جيري",
+        "status": "NO_RESULTS"
+      },
+      {
+        "candidates": 0,
+        "elapsed_seconds": 2.945,
+        "error": null,
+        "provider": "ddgs:text",
+        "query": "تشكلت المحيط الأطلسي اليوم عشر عاصفة مسمى لموسم",
+        "status": "NO_RESULTS"
+      },
+      {
+        "candidates": 7,
+        "elapsed_seconds": 2.811,
+        "error": null,
+        "provider": "ddgs:text",
+        "query": "تشكلت المحيط الأطلسي اليوم عشر عاصفة تحقق حقيقة",
+        "status": "OK"
+      }
+    ],
+    "pages": [
+      {
+        "error": null,
+        "extraction_method": "trafilatura 2.4.0",
+        "final_url": "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A",
+        "http_status": 200,
+        "published_date": "2004-05-04",
+        "retrieved_at": "2026-12-22T21:04:58+00:00",
+        "site_name": "مؤسسة ويكيميديا",
+        "status": "EXTRACTED",
+        "text_sha256": "3582f80e4260d0b2a91b5351594b55ce5476a2c34a0819b1f115019cb10cf7e7",
+        "title": "المحيط الأطلسي",
+        "url": "https://ar.wikipedia.org/wiki/المحيط_الأطلسي"
+      },
+      {
+        "error": null,
+        "extraction_method": "trafilatura 2.4.0",
+        "final_url": "https://ar.wikipedia.org/wiki/%D9%85%D9%88%D8%B3%D9%85_%D8%A3%D8%B9%D8%A7%D8%B5%D9%8A%D8%B1_%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A_2025",
+        "http_status": 200,
+        "published_date": "2025-08-18",
+        "retrieved_at": "2026-12-22T21:05:00+00:00",
+        "site_name": "مؤسسة ويكيميديا",
+        "status": "EXTRACTED",
+        "text": "موسم أعاصير المحيط الأطلسي 2025\nموسم أعاصير المحيط الأطلسي 2025 هو موسم الأعاصير في المحيط الأطلسي الجاري حاليا في نصف الكرة الشمالي . بدأ الموسم رسميًا في 1 يونيو ، وسوف ينتهي في 30 نوفمبر . تصف هذه التواريخ، التي تم اعتمادها بالاتفاق، تاريخيًا الفترة التي يحدث فيها معظم تكوّن الأعاصير الاستوائية أو شبه المدارية في المحيط الأطلسي (أكثر من 97%) في كل عام. تشكل النظام الأول، وهو العاصفة الاستوائية أندريا، في 23 يونيو، مسجلاً بذلك أحدث بداية لموسم من العواصف في المحيط الأطلسي منذ عام 2014 . بعد فترة وجيزة، تشكلت العاصفة الاستوائية باري ووصلت بسرعة إلى فيراكروز . في يوليو/تموز، أثرت العاصفة الاستوائية شانتال على الساحل الشرقي للولايات المتحدة . في أغسطس/آب، أصبح إعصار إيرين أقوى نظام إعصاري لهذا العام حتى الآن، حيث بلغت قوته الفئة 5 قوة .",
+        "text_sha256": "f2a39d72b2a1469cd9bd1dcf83d4309738aa6c8da837c7b831095de685c96533",
+        "title": "موسم أعاصير المحيط الأطلسي 2025",
+        "url": "https://ar.wikipedia.org/wiki/موسم_أعاصير_المحيط_الأطلسي_2025"
+      },
+      {
+        "error": null,
+        "extraction_method": "trafilatura 2.4.0",
+        "final_url": "https://www.youtube.com/watch?v=wAmmZ12f0zI",
+        "http_status": 200,
+        "published_date": "2023-06-17",
+        "retrieved_at": "2026-12-22T21:05:01+00:00",
+        "site_name": "YouTube",
+        "status": "EXTRACTED",
+        "text": "آلية عمل YouTube\nالأحكام\nالخصوصية\nالمزيد\nحول\nالصحافة\nحقوق الطبع والنشر\nالتواصل معنا\nصنّاع المحتوى\nالإعلان\nمطوّرو البرامج\nالسياسة والأمان\nتجربة الميزات الجديدة",
+        "text_sha256": "9573d32936309c98f5e565066919580958733a50bcb5611f09c41c00144bd645",
+        "title": "ابتلعها المحيط بعد عاصفة قوية محتها من على وجه الأرض ..العثور على مدينة أثرية غرقت منذ مئات السنين .",
+        "url": "https://www.youtube.com/watch?v=wAmmZ12f0zI"
+      },
+      {
+        "error": "ConnectionError: HTTPSConnectionPool(host='www.aljazeera.net', port=443): Max retries exceeded with url: /science/2026/9/1/%D9%85%D9%81%D8%A7%D8%AC%D8%A3%D8%A9-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A-%D8%AD%D9%84-%D9%84%D8%BA%D8%B2-%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9 (Caused by NameResolutionError(\"HTTPSConnection(host='www.aljazeera.net', port=443): Failed to resolve 'www.aljazeera.net' ([Errno 11001] getaddrinfo failed)\"))",
+        "extraction_method": null,
+        "final_url": null,
+        "http_status": null,
+        "published_date": null,
+        "retrieved_at": "2026-12-22T21:05:02+00:00",
+        "site_name": null,
+        "status": "FETCH_FAILED",
+        "text": null,
+        "text_sha256": null,
+        "title": null,
+        "url": "https://www.aljazeera.net/science/2026/9/1/مفاجأة-تحت-الأطلسي-حل-لغز-المدينة"
+      },
+      {
+        "error": null,
+        "extraction_method": "trafilatura 2.4.0",
+        "final_url": "https://aawsat.com/%D9%8A%D9%88%D9%85%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%B1%D9%82/5090543-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%85%D9%81%D9%82%D9%88%D8%AF%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7-%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A-%D9%84%D8%A7-%D8%AA%D8%B4%D8%A8%D9%87-%D8%B4%D9%8A%D8%A6%D8%A7%D9%8B-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%B1%D8%B6",
+        "http_status": 200,
+        "published_date": "2024-12-11",
+        "retrieved_at": "2026-12-22T21:05:02+00:00",
+        "site_name": "الشرق الأوسط",
+        "status": "EXTRACTED",
+        "text_sha256": "4eafc96054c211f84016b3c638fd3d13a5f46e1081b79d2b11718773e78df1e6",
+        "title": "«مدينة مفقودة» في المحيط الأطلسي «لا تشبه شيئاً على الأرض»",
+        "url": "https://aawsat.com/يوميات-الشرق/5090543-مدينة-مفقودة-في-المحيط-الأطلسي-لا-تشبه-شيئاً-على-الأرض"
+      },
+      {
+        "error": null,
+        "extraction_method": "trafilatura 2.4.0",
+        "final_url": "https://www.youtube.com/watch?v=WNgTbCZOWtg",
+        "http_status": 200,
+        "published_date": "2019-04-17",
+        "retrieved_at": "2026-12-22T21:05:04+00:00",
+        "site_name": "YouTube",
+        "status": "EXTRACTED",
+        "text": "آلية عمل YouTube\nالأحكام\nالخصوصية\nالمزيد\nحول\nالصحافة\nحقوق الطبع والنشر\nالتواصل معنا\nصنّاع المحتوى\nالإعلان\nمطوّرو البرامج\nالسياسة والأمان\nتجربة الميزات الجديدة",
+        "text_sha256": "9573d32936309c98f5e565066919580958733a50bcb5611f09c41c00144bd645",
+        "title": "أساطير أطلنتس | إكتشاف عالم المحيطات | ناشونال جيوغرافيك أبوظبي",
+        "url": "https://www.youtube.com/watch?v=WNgTbCZOWtg"
+      }
+    ],
+    "ranked_passages": 6,
+    "verdict": "INSUFFICIENT_EVIDENCE",
+    "processing": {
+      "human_confirmation_used": false,
+      "normalized_claim": "تشكلت في المحيط الأطلسي اليوم عشر عاصفة مسمى لموسم الأعاصير الأطلسية العاصفة شبه الاستوائية جيري",
+      "reason": "Transcription passed reliability checks.",
+      "status": "READY"
+    },
+    "analysis_errors": [],
+    "asr_backend": {
+      "model": "large-v3",
+      "device": "cuda",
+      "compute_type": "float16",
+      "hardware_fallback_used": false
+    }
+  },
+  "internal": {
+    "run_id": "deb338d3-8bf3-4ed6-bc34-5401bcac0645",
+    "stance": [
+      {
+        "id": "d4dd5644656dfb1889b133f643b0618680f4569183401b0b858cd4e3b359171f:536:802",
+        "origin": "INTERNAL_CORPUS",
+        "prediction": {
+          "checkpoint": "results/haneen_arastance_full_data_20261222T013914192232Z/standard_cross_entropy/best_checkpoint",
+          "label": "Unrelated",
+          "scores": {
+            "Agree": 0.01847088895738125,
+            "Disagree": 0.040676299482584,
+            "Discuss": 0.04003645107150078,
+            "Unrelated": 0.9008163213729858
+          }
+        }
+      }
+    ],
+    "nli": [
+      {
+        "id": "d4dd5644656dfb1889b133f643b0618680f4569183401b0b858cd4e3b359171f:536:802",
+        "status": "ASSESSED_TEXT_RELATION",
+        "relation": "contradiction",
+        "scores": {
+          "contradiction": 0.9899699091911316,
+          "entailment": 0.0008558552362956107,
+          "neutral": 0.009174201637506485
+        },
+        "checkpoint": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli"
+      }
+    ],
+    "verdict": "INSUFFICIENT_EVIDENCE",
+    "analysis_errors": [
+      {
+        "error": "RuntimeError: LOOP_GUARD: repeated action blocked (internal_evidence_analysis)",
+        "source": "INTERNAL_CORPUS"
+      }
+    ]
+  },
+  "video": {
+    "path": "demo/arabic-pipeline-end-to-end.webm",
+    "duration_seconds": 53.76,
+    "bytes": 5489911,
+    "width": 1280,
+    "height": 850,
+    "decoded_frames": 1344
+  },
+  "text": {
+    "analysis_errors": []
+  },
+  "clean_end_to_end_success": false,
+  "notebook_reopened_with_visible_saved_outputs": true
+}
